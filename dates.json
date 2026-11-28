@@ -54,6 +54,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "jasper-vs-rytr": {
+  "hash": "07ba6cc2d968",
+  "modified": "2026-11-28",
+  "published": "2026-11-28"
+ },
  "og:best-ai-meeting-note-takers": {
   "sig": "6a960f7939"
  },
@@ -92,6 +97,9 @@
  },
  "og:home": {
   "sig": "a1ab562594"
+ },
+ "og:jasper-vs-rytr": {
+  "sig": "7cb5d7afb4"
  },
  "og:synthesia-vs-heygen": {
   "sig": "409160a2b1"
