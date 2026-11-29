@@ -49,6 +49,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "elevenlabs-vs-speechify": {
+  "hash": "62c1e84655ef",
+  "modified": "2026-11-29",
+  "published": "2026-11-29"
+ },
  "fireflies-vs-fathom": {
   "hash": "ad84b79c3cb8",
   "modified": "2026-11-27",
@@ -96,6 +101,9 @@
  },
  "og:elevenlabs-vs-murf": {
   "sig": "d60ab2f109"
+ },
+ "og:elevenlabs-vs-speechify": {
+  "sig": "0cd5823cf9"
  },
  "og:fireflies-vs-fathom": {
   "sig": "c2947c0360"
