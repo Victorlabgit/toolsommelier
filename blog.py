@@ -21,6 +21,65 @@ Fields:
 
 POSTS = [
 {
+"slug": "what-is-rytr-used-for",
+"title": "What Is Rytr Used For? Writing and Client Follow-Up",
+"h1": "What is Rytr used for? From quick copy to client follow-ups",
+"description": "What is Rytr used for? Short copy like emails, posts and ads, plus a newer role as an AI relationship assistant for follow-ups. What it does and who it suits.",
+"date": "2026-11-29",
+"category": "Writing",
+"read": 5,
+"guide": "best-ai-writing-tools",
+"tools": ["Rytr", "Jasper", "Grammarly"],
+"answer": "<p>Rytr is used for two things. Its original job is writing short texts with AI (emails, social posts, ads, product descriptions) across 40+ use cases and 30+ languages. More recently, Rytr describes itself as an AI relationship manager that pulls context from Gmail, Outlook, Slack, your calendar and meeting notes to prepare meetings and draft follow-ups, which you approve before anything is sent.</p>",
+"body": """
+<p>Many people know Rytr as a low-cost AI writer for quick marketing copy. If you visit its website today, though, the headline talks about clients, conversations and commitments. So what is Rytr used for now? Based on Rytr's own homepage and pricing page, it covers two jobs: writing everyday texts, and helping professionals keep track of the people they work with. Here is what each part does, and who it suits.</p>
+
+<h2>1. Writing short texts (Rytr "Create")</h2>
+<p>This is the writing Rytr has long been known for, and Rytr now calls it Create. You pick a use case, give a few details, and it drafts the text. According to Rytr, Create offers around 40 use cases "from emails to ads", your own voice or one of 22 tones, 38 languages, and up to three drafts at once. Typical uses:</p>
+<ul>
+<li><strong>Emails and outreach messages</strong>, including replies and cold emails.</li>
+<li><strong>Social media posts</strong> and short captions.</li>
+<li><strong>Ads, landing page snippets and product descriptions</strong> for small online shops.</li>
+<li><strong>Blog outlines and first drafts</strong> for short articles, which you then edit and fact-check yourself.</li>
+</ul>
+<p>Rytr is at its best on short, structured texts where speed matters more than depth. For long, research-heavy articles or content that must follow a detailed brand style guide, a team platform such as {{tool:Jasper}} is built for that work; we compare the two in <a href="/jasper-vs-rytr.html">Jasper vs Rytr</a>.</p>
+
+<h2>2. Managing client relationships (Rytr "Engage")</h2>
+<p>The newer side of Rytr is Engage. Rytr's homepage describes the product as "an AI relationship manager for professionals" that brings client context from Gmail, Outlook, Slack, calendars and meeting notes into one brief. Listed integrations include Google Calendar, Google Meet, Granola and text messaging. In practice, Rytr says it can:</p>
+<ul>
+<li><strong>Send daily briefings</strong> (morning and evening on the Pro plan), in the app or by text.</li>
+<li><strong>Prepare you for meetings</strong> with context on the person and past conversations.</li>
+<li><strong>Draft follow-ups in your voice</strong> that "wait for your approval". Rytr states that nothing sends until you approve it.</li>
+<li><strong>Research people</strong> before a call, within a monthly number of "person research runs".</li>
+</ul>
+<p>Rytr answers the question "Is Rytr a CRM?" itself: it calls Engage an assistant "that works like a personal CRM that fills itself in". It is aimed at founders, salespeople, recruiters and client-service professionals, rather than at teams that already run a full CRM. If your main need is notes from the meetings themselves, a dedicated note taker is a better starting point; see <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> for one option.</p>
+
+<h2>Where you can use it</h2>
+<p>Besides the web app, Rytr offers a browser extension. Per Rytr, you can use Engage inside Gmail, Slack and LinkedIn, and Create "in any text box", so you can draft a reply or a post without switching tabs. Rytr's pages say "browser extension" rather than naming a specific browser, so check compatibility with yours on the {{tool:Rytr|official Rytr website}}.</p>
+
+<h2>What the free plan covers</h2>
+<p>Rytr has a Free plan labelled "free forever", and its pricing page says no credit card is needed to start. It includes 10,000 characters a month of writing, 40+ writing use cases, 30+ languages, and a small taste of Engage: one connected source, a daily briefing, 25 active relationships, 25 Engage actions a month and 3 person research runs. Paid plans are Lite (unlimited characters), Personal (more connected sources, relationships and research runs) and Pro (all connected sources, morning and evening briefings, and custom use cases). Rytr says yearly billing saves 20% and that you can cancel anytime. Prices change, so see the current figures on the {{tool:Rytr|Rytr pricing page}}.</p>
+
+<h2>Who Rytr is (and isn't) for</h2>
+<p>Rytr suits solo professionals and small businesses who write lots of short texts and want a cheap, simple tool, and people who juggle many client conversations and want reminders and draft follow-ups in one place. It is a lighter pour than enterprise suites, and that is the point.</p>
+<p>It is less suited to:</p>
+<ul>
+<li><strong>Marketing teams</strong> that need shared brand voices, approvals and admin controls; look at Jasper or the other team tools in our <a href="/best-ai-writing-tools.html">guide to the best AI writing tools</a>.</li>
+<li><strong>Long-form SEO content</strong>, where depth, sources and structure matter more than speed.</li>
+<li><strong>Proofreading and polishing</strong> text you wrote yourself; an editing tool such as {{tool:Grammarly}} is designed for that.</li>
+<li><strong>Companies with strict data rules</strong>: Engage connects to your inbox, chats and calendar, so review Rytr's security and privacy information before connecting work accounts.</li>
+</ul>
+<p>As with any AI writer, read every draft before you use it, and check facts, names and numbers yourself. If you are still choosing between tools, our <a href="/best-ai-writing-tools.html">AI writing tools comparison</a> sets Rytr next to its main alternatives.</p>
+""",
+"faq": [
+("Is Rytr still an AI writing tool?", "Yes. Rytr's writing features, now called Create, cover around 40 use cases such as emails, social posts and ads. Rytr has added Engage, a relationship assistant, alongside them."),
+("Is Rytr free to use?", "Rytr has a Free plan labelled free forever, with 10,000 characters a month and limited Engage features, and no credit card is needed to start. Lite removes the character limit."),
+("Does Rytr send emails on my behalf?", "Rytr drafts follow-ups, but it states that nothing sends until you approve it, so you stay in control of what goes out."),
+("Which apps does Rytr connect to?", "Rytr lists Gmail, Outlook, Slack, Google Calendar, Google Meet, Granola and text messaging, plus a browser extension for Gmail, Slack, LinkedIn and other text boxes. The number of connected sources depends on your plan."),
+("Is Rytr good for long blog posts?", "It can draft outlines and short articles, but it is strongest on short texts. For long, research-heavy content, a more specialised writing or SEO tool is usually a better fit."),
+],
+},
+{
 "slug": "is-synthesia-free",
 "title": "Is Synthesia Free? What the Free Plan Includes",
 "h1": "Is Synthesia free? What the free plan includes and where it stops",

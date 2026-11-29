@@ -39,6 +39,11 @@
   "modified": "2026-11-28",
   "published": "2026-11-28"
  },
+ "blog/what-is-rytr-used-for": {
+  "hash": "8d666a7e3ea4",
+  "modified": "2026-11-29",
+  "published": "2026-11-29"
+ },
  "elevenlabs-vs-murf": {
   "hash": "198df475d853",
   "modified": "2026-11-27",
@@ -85,6 +90,9 @@
  },
  "og:blog-is-synthesia-free": {
   "sig": "8dadec16df"
+ },
+ "og:blog-what-is-rytr-used-for": {
+  "sig": "45ebf62632"
  },
  "og:elevenlabs-vs-murf": {
   "sig": "d60ab2f109"
