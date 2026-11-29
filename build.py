@@ -188,6 +188,7 @@ def page(title, description, path, body, schema=None, og=None, ptype="website", 
 {FONTS}
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VERSION}">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="ad65cc86-b768-4880-a7d9-c9a12f0486d1"></script>
+<script defer src="/assets/consent-ga.js" data-ga="G-2YFN8YQ9WY" data-lang="en" data-privacy="/privacy.html"></script>
 {ld}
 </head>
 <body>
@@ -204,7 +205,7 @@ def page(title, description, path, body, schema=None, og=None, ptype="website", 
   <div class="cols">
     <div><p class="brand">The Tool Sommelier</p><p>{TAGLINE}<br>Independent comparisons of AI software, written for people who have a job to do.</p><p class="follow">Follow the cellar</p>{social_links()}</div>
     <div><a href="/#guides">All guides</a><a href="/blog/">The Journal</a><a href="/about.html">How we pick</a><a href="mailto:contact@toolsommelier.com">Contact</a></div>
-    <div><a href="/disclosure.html">Affiliate disclosure</a><a href="/privacy.html">Privacy</a><a href="/legal.html">Legal notice</a></div>
+    <div><a href="/disclosure.html">Affiliate disclosure</a><a href="/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookies</a><a href="/legal.html">Legal notice</a></div>
   </div>
   <p class="fine">Some links are affiliate links; they never change our rankings. Product names belong to their respective owners; ElevenLabs is a trademark of Eleven Labs Inc. &copy; {TODAY.year} {NAME}.</p>
 </div></footer>
@@ -533,10 +534,12 @@ PRIVACY = """
 <p>If you subscribe to The Weekly Pairing, your email address is collected and stored by our newsletter provider, beehiiv (Beehiiv Inc., United States), which sends the emails on our behalf. We use it only to send you the newsletter. The legal basis is your consent (GDPR art. 6(1)(a)): you confirm your subscription by clicking a link in a confirmation email (double opt-in), and you can unsubscribe at any time with the link at the bottom of every email, after which your address is no longer used for sending. beehiiv may record whether emails are opened and links clicked, to help us understand what readers find useful. See <a href="https://www.beehiiv.com/privacy" rel="nofollow noopener" target="_blank">beehiiv's privacy policy</a>. The signup form on our pages is loaded from beehiiv's servers.</p>
 <h2>Audience measurement</h2>
 <p>We count visits and clicks on outbound links with Umami Cloud (Umami Software, data hosted in the EU), a privacy-friendly analytics service that uses no cookies, does not track you across websites and does not collect personal data such as your IP address in a way that identifies you. We use these aggregated statistics only to understand which pages and recommendations are useful. See <a href="https://umami.is/privacy" rel="nofollow noopener" target="_blank">Umami's privacy policy</a>.</p>
+
+<p>Only if you accept it (the small banner at the bottom of the page), we also measure our audience with Google Analytics 4 (Google Ireland Ltd / Google LLC). Google Analytics sets cookies ("_ga…", up to 13 months) and receives the address of the page you visit (without search parameters), information about your browser and an approximate location; Google Analytics 4 does not store your IP address. Data may be transferred to the United States under the EU-US Data Privacy Framework. If you decline, nothing is loaded from Google. Your choice is kept for 13 months (accept) or 6 months (decline); you can change it at any time with the "Cookies" link at the bottom of every page. See <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">Google's privacy policy</a>.</p>
 <h2>Fonts</h2>
 <p>Our typefaces are served by Bunny Fonts (BunnyWay d.o.o., EU), a privacy-focused font service that does not use cookies or track visitors.</p>
 <h2>Cookies</h2>
-<p>We do not set advertising or tracking cookies. When you click an outbound link to a software vendor, that vendor's own website may set cookies (including affiliate tracking cookies) under its own privacy policy.</p>
+<p>Apart from Google Analytics when you accept it, we do not set advertising or tracking cookies. When you click an outbound link to a software vendor, that vendor's own website may set cookies (including affiliate tracking cookies) under its own privacy policy.</p>
 <h2>Your rights</h2>
 <p>Under the GDPR you have the right to access, correct and delete personal data about you. For newsletter subscribers, you can unsubscribe at any time or write to <a href="mailto:contact@toolsommelier.com">contact@toolsommelier.com</a> to have your address deleted. See our <a href="/legal.html">legal notice</a> for publisher and hosting details.</p>
 """
