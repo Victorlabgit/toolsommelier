@@ -620,4 +620,58 @@ ARTICLES = [
  ("Can I just use ChatGPT for SEO content?", "ChatGPT can draft and outline, but it doesn't analyse the current search results for your keyword or score your draft against them. SEO content tools add that layer."),
 ],
 },
+# ---------------------------------------------------------------------------
+{
+"slug": "best-ai-transcription-software-for-interviews",
+"category": "Productivity",
+"title": "Best AI Transcription Software for Interviews (2026)",
+"h1": "The best AI transcription software for interviews, paired to your work",
+"description": "The best AI transcription software for interviews compared: Sonix, Happy Scribe, Descript and Fireflies.ai for journalists, researchers and podcasters.",
+"read": 7,
+"intro": """<p>Looking for the best AI transcription software for interviews? Whether you're a journalist quoting a source, a researcher coding qualitative interviews or a podcaster cutting a conversation, you need the same three things: an accurate transcript, clear speaker labels and a quick way to jump from a line of text back to the audio.</p>
+<p>Live meeting bots are only part of the story here: interviews are often recorded on a phone or recorder and uploaded afterwards, sometimes in another language. We compared four tools from their official sites and plans, without inventing accuracy tests. If your interviews happen mostly on Zoom, Meet or Teams calls, see also our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a> guide and our <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a> pairing.</p>""",
+"verdict": """<ul>
+<li><strong>Best all-round interview transcription, with translation:</strong> Sonix.</li>
+<li><strong>Best when you need near-perfect accuracy (human option) or many languages:</strong> Happy Scribe.</li>
+<li><strong>Best for podcast and video interviews you'll edit:</strong> Descript.</li>
+<li><strong>Best free plan, for interviews held on video calls:</strong> Fireflies.ai.</li>
+</ul>""",
+"picks": [
+ {"tool": "Sonix", "label": "Best overall", "best_for": "Journalists and researchers who upload recordings and need clean, searchable transcripts", "free": "Free trial: 30 minutes, no card (per Sonix)",
+  "note": "Clean and precise, a dependable house pour for every interview.",
+  "body": "Sonix is a straightforward upload-and-transcribe tool: drop in an audio or video file and you get a transcript with speaker diarization (who said what) in its browser editor, where clicking a word plays the matching audio. Per Sonix, it transcribes and translates in 54+ languages, and it connects to Zoom, Microsoft Teams, Google Meet, Webex, Zapier and Adobe Premiere, with an API for larger projects. That combination suits reporters checking quotes and researchers working across languages.",
+  "pros": ["Speaker labels and an audio-synced editor", "Transcription and translation in 54+ languages (per Sonix)", "Free trial without a credit card"],
+  "cons": ["AI accuracy depends on audio quality; always check quotes against the recording", "No human transcription option"]},
+ {"tool": "Happy Scribe", "label": "Best for accuracy and languages", "best_for": "Interviews that must be quoted exactly, or recorded in less common languages", "free": "Free to try, no card (per Happy Scribe)",
+  "note": "Meticulous and well-travelled, with a long, exact finish.",
+  "body": "Happy Scribe offers both AI transcription and a human-made option that it says delivers 99%+ accuracy, which matters when an interview will be published or used as evidence. Per Happy Scribe, AI transcription covers 150+ languages and translation 80+, and it is also a full subtitle tool (SRT/VTT export, professional subtitling). It is a good fit for newsrooms, academic projects and multilingual interviews where a wrong word has a cost.",
+  "pros": ["Human transcription option for publication-grade accuracy", "150+ transcription languages (per Happy Scribe)", "Subtitles and translation in the same tool"],
+  "cons": ["Human transcription costs more and takes longer than AI", "Free AI transcription is only a short trial"]},
+ {"tool": "Descript", "label": "Best for podcast interviews", "best_for": "Podcasters and video creators who edit their interviews", "free": "Yes, 1 media hour a month (per Descript)",
+  "note": "Lively and versatile, made for the studio.",
+  "body": "Descript turns your interview into a document you edit: delete a sentence in the transcript and it disappears from the audio or video. It also removes filler words, adds captions and translates transcripts, which makes it the natural pick when the interview is content you'll publish rather than notes you'll read. Per Descript, the free plan includes one media hour a month with watermarked 720p exports.",
+  "pros": ["Edit audio and video by editing text", "Filler-word removal and captions", "Free plan to try it on a real episode"],
+  "cons": ["Fewer transcription languages than Sonix or Happy Scribe", "More tool than you need if you only want a transcript"]},
+ {"tool": "Fireflies.ai", "label": "Best free plan", "best_for": "Interviews held on Zoom, Google Meet or Teams, plus occasional uploads", "free": "Yes, free forever plan (per Fireflies)",
+  "note": "Rich and well-connected, generous by the glass.",
+  "body": "Fireflies is first a meeting note taker: it joins your video calls, transcribes them and writes a summary. For interviews it also accepts uploaded audio and video files on the free plan, and per Fireflies it transcribes in 100+ languages. The free plan has limited storage and AI summaries, but it is the easiest way to transcribe remote interviews at no cost. Read our <a href=\"/blog/is-fireflies-ai-free.html\">Is Fireflies.ai free?</a> note for the details.",
+  "pros": ["Free forever plan with file uploads", "Joins video calls automatically", "Searchable library of every interview"],
+  "cons": ["Built for meetings more than for quote-checking", "Free plan storage is limited"]},
+],
+"how_to_choose": """<ul>
+<li><strong>You upload recordings and need speaker labels and quotes you can check fast?</strong> Sonix.</li>
+<li><strong>The transcript will be published or cited, or the language is uncommon?</strong> Happy Scribe, with its human option.</li>
+<li><strong>The interview becomes a podcast or video?</strong> Descript.</li>
+<li><strong>Interviews happen on video calls and budget is zero?</strong> Fireflies.ai (compare it with Otter in our <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a> pairing).</li>
+<li><strong>Record clean audio:</strong> a close microphone and a quiet room improve any AI transcript more than switching tools.</li>
+<li><strong>Get consent</strong> before recording an interview, and check how each tool stores your files if your sources are confidential.</li>
+</ul>""",
+"faq": [
+ ("What is the best AI transcription software for interviews?", "For most interviews recorded and uploaded afterwards, Sonix is a strong all-rounder with speaker labels and translation. Choose Happy Scribe if you need human-verified accuracy, Descript if you'll edit the interview into a podcast, and Fireflies.ai for free transcription of video-call interviews."),
+ ("Can AI transcription tell speakers apart?", "Yes. Sonix, Happy Scribe, Descript and Fireflies.ai all label speakers, though overlapping voices and poor audio still cause mistakes, so check labels before quoting."),
+ ("Is AI transcription accurate enough for journalism or research?", "AI transcripts are a fast first draft but can mishear names, numbers and accents. Check every quote against the audio, or use a human transcription service such as Happy Scribe's when exact wording matters."),
+ ("Is there free AI transcription software for interviews?", "Fireflies.ai and Descript have free plans (Descript's includes one media hour a month), and Sonix and Happy Scribe offer free trials. Limits change, so check each official pricing page."),
+ ("Can I transcribe interviews in other languages?", "Yes. Per the vendors, Happy Scribe covers 150+ languages, Fireflies.ai 100+ and Sonix 54+, with translation available in Sonix and Happy Scribe."),
+],
+},
 ]
