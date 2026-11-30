@@ -449,6 +449,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "rytr-vs-copy-ai",
+"category": "Head-to-head",
+"title": "Rytr vs Copy.ai: Which AI Writing Tool to Pick?",
+"h1": "Rytr vs Copy.ai: which AI writing tool should you pick?",
+"description": "Rytr vs Copy.ai compared on free plans, seats, workflows, languages and everyday writing, so you can pick the AI writing tool that fits how you work.",
+"read": 6,
+"intro": """<p>Rytr and Copy.ai started out in the same cellar: both were popular, affordable AI copywriters for emails, ads and social posts, and "Rytr vs Copy.ai" is still a common search. Since then, they have moved in opposite directions.</p>
+<p>Rytr stayed small and personal. Per Rytr, it offers a free-forever plan with 10,000 characters a month, 40+ writing use cases and 30+ languages, plus a newer relationship assistant (Engage) that drafts follow-ups for you to approve. Copy.ai went big: it now calls itself a "GTM AI platform" for sales, marketing and operations teams, with chat on OpenAI, Anthropic and Gemini models, team seats and credit-based workflows for jobs like prospecting, CRM enrichment and content at scale.</p>""",
+"verdict": """<p><strong>Choose Rytr</strong> if you write on your own or run a small business, mostly short texts like emails, social posts and product descriptions, and you want a free plan or a low-cost plan with unlimited characters.</p>
+<p><strong>Choose Copy.ai</strong> if you are a sales or marketing team that wants shared AI chat across several models and repeatable workflows (prospect research, outreach, content production) rather than one-off texts.</p>""",
+"picks": [
+ {"tool": "Rytr", "label": "Pick for solo writers", "best_for": "Freelancers and small businesses writing short texts", "free": "Yes, 10,000 characters a month (per Rytr)",
+  "note": "An easy-drinking table wine at a friendly price.",
+  "body": "Rytr is a simple AI writing assistant for everyday texts. Per Rytr, its writing side (Create) offers around 40 use cases, your own voice or one of 22 tones, and up to three drafts at once. The free plan stays free with 10,000 characters a month, and the Lite plan removes the character cap. Higher plans (Personal and Pro) add Engage, an assistant that pulls context from Gmail, Outlook, Slack and your calendar to prepare meetings and draft follow-ups, which Rytr says never send without your approval. A browser extension brings it into Gmail, Slack, LinkedIn and other text boxes.",
+  "pros": ["Free plan that stays free", "Low-cost entry plan with unlimited characters (per Rytr)", "Browser extension for writing where you already work"],
+  "cons": ["Built for individuals, not for team workflows or admin controls", "Best for short texts; long articles need more editing"]},
+ {"tool": "Copy.ai", "label": "Pick for sales and marketing teams", "best_for": "Go-to-market teams automating sales and content work", "free": "Check the pricing page; it leads with paid plans",
+  "note": "A large-format bottle, poured for the whole table.",
+  "body": "Copy.ai has grown from a copywriter into what it calls a GTM AI platform. Per its pricing page, the entry Chat plan includes 5 seats, unlimited words in chat, unlimited chat projects and access to OpenAI, Anthropic and Gemini models. Higher plans (Growth, Expansion, Scale) add up to 200 seats and monthly workflow credits, and Enterprise adds API access, bulk workflow runs and 20+ tech integrations. Its workflows cover sales prospecting, inbound lead processing, account-based marketing, content creation, translation and CRM enrichment.",
+  "pros": ["Several seats even on the entry Chat plan", "Chat across OpenAI, Anthropic and Gemini models", "Workflows for sales, marketing and operations at scale"],
+  "cons": ["More platform than a solo writer needs", "Workflows run on credits, and API access is an Enterprise feature"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Rytr</th><th>Copy.ai</th></tr>
+<tr><td>Built for</td><td>Individuals and small businesses</td><td>Sales, marketing and ops teams</td></tr>
+<tr><td>Free plan</td><td>Yes, 10,000 characters a month</td><td>Not listed on the current pricing page</td></tr>
+<tr><td>Writing limits</td><td>Unlimited characters from Lite</td><td>Unlimited words in chat; workflows use credits</td></tr>
+<tr><td>Team seats</td><td>Aimed at one user</td><td>5 seats on Chat, up to 200 on Scale</td></tr>
+<tr><td>Automation</td><td>40+ use cases, custom use cases on Pro, Engage follow-ups</td><td>Workflows for prospecting, CRM enrichment, content and more</td></tr>
+<tr><td>AI models</td><td>Rytr's own writing assistant</td><td>OpenAI, Anthropic and Gemini models in chat</td></tr>
+<tr><td>API access</td><td>Not listed on its pricing page</td><td>Enterprise plan</td></tr>
+</table></div>
+<p class="small-note">Sources: Rytr's pricing page and homepage, Copy.ai's pricing page and platform pages. Plans change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>Freelancer writing emails, posts and product blurbs:</strong> Rytr, starting on the free plan.</li>
+<li><strong>Consultant or founder juggling many client conversations:</strong> Rytr, for Engage briefings and draft follow-ups. See <a href="/blog/what-is-rytr-used-for.html">what Rytr is used for</a>.</li>
+<li><strong>Small team that wants shared AI chat on several models:</strong> Copy.ai's Chat plan.</li>
+<li><strong>Sales team automating prospect research and outreach:</strong> Copy.ai workflows.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question first: <strong>are you buying a writing assistant or a team platform?</strong> A writing assistant for your own emails, posts and descriptions → Rytr, and you can test it on the free plan. A platform that runs repeatable sales and marketing processes for a whole team → Copy.ai. Try both on the same brief before paying.</p>
+<p>Comparing more writing tools? Our <a href="/best-ai-writing-tools.html">guide to the best AI writing tools</a> also covers Jasper, Writesonic and Grammarly. Weighing Rytr against a marketing-team platform? Read <a href="/jasper-vs-rytr.html">Jasper vs Rytr</a>.</p>""",
+"faq": [
+ ("Is Rytr free?", "Yes. Per Rytr, its free plan is free forever, with 10,000 characters a month, 40+ writing use cases and 30+ languages, and no credit card is needed to start. Lite removes the character limit."),
+ ("Is Copy.ai still a copywriting tool?", "It still writes content, but Copy.ai now positions itself as a GTM AI platform: team chat on several AI models plus workflows for sales, marketing and operations. Copywriting is one use among many."),
+ ("Is Rytr a good Copy.ai alternative?", "For a solo writer who wants short texts on a small budget, yes. For a team that needs shared seats, workflows and integrations with its sales stack, Rytr is not a like-for-like replacement."),
+ ("Does Copy.ai have a free plan?", "Copy.ai's current pricing page leads with paid plans, starting with Chat. Older Copy.ai material mentions a free tier, so check the official pricing page for what is offered today."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",

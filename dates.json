@@ -133,11 +133,19 @@
  "og:jasper-vs-rytr": {
   "sig": "7cb5d7afb4"
  },
+ "og:rytr-vs-copy-ai": {
+  "sig": "ebd5cdeb8a"
+ },
  "og:synthesia-vs-heygen": {
   "sig": "409160a2b1"
  },
  "og:tldv-vs-fireflies": {
   "sig": "88187f50c4"
+ },
+ "rytr-vs-copy-ai": {
+  "hash": "24721391be67",
+  "modified": "2026-11-30",
+  "published": "2026-11-30"
  },
  "synthesia-vs-heygen": {
   "hash": "fd85f7a6c301",
