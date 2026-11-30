@@ -43,7 +43,7 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 |---|---|
 | Tool Sommelier — article de blog du jour (9 h 41) | Un article du Journal + indexation |
 | Tool Sommelier — page comparative du jour (16 h 43) | Une page « X vs Y » + indexation |
-| The Tool Sommelier — suivi des nouvelles affiliations (18 h 47) | InVideo, Speechify (VEED refusé) ; intègre les liens acceptés |
+| The Tool Sommelier — suivi des nouvelles affiliations (18 h 47) | InVideo, Speechify uniquement (VEED et Jasper retirés du prompt le 30/11) ; intègre les liens acceptés |
 | Tool Sommelier — nouveau guide SEO (dim/mer/ven 20 h 17) | Un guide « best… » |
 | Tool Sommelier — réponses aux commentaires (15 h 37, 21 h 37) | Réponses sur nos posts |
 | Tool Sommelier — newsletter « The Weekly Pairing » (jeu 8 h 13) | Édition hebdo via beehiiv (si abonnés) |
@@ -54,11 +54,10 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 Désactivées : « The Tool Sommelier – post du jour », « suivi des validations d'affiliation ».
 
 ## Reste à faire
-1. Synthesia : connexion au portail Rewardful impossible ; les emails de réinitialisation et de confirmation demandés le 29/11 ne sont pas arrivés (message « not able to register you for that campaign »). Vérifier s'ils sont arrivés, sinon écrire à hello@getrewardful.com.
+1. Synthesia : connexion au portail Rewardful impossible ; au 30/11, toujours aucun email de réinitialisation ni de confirmation depuis le 29/11 (seul un fil « Please confirm your email address » du 26/11 existe). Message à hello@getrewardful.com rédigé le 30/11, en attente de validation puis d'envoi par le propriétaire.
 2. Umami : se reconnecter avec le compte contact@toolsommelier.com dans le navigateur intégré (il était sur le compte Ateliers W).
-3. Mettre à jour le prompt de la tâche « suivi des nouvelles affiliations » (retirer VEED et Jasper).
-4. Emailing des 286 contacts pro : choisir la boîte d'envoi (Zoho gratuit sur domaine secondaire recommandé, ou SMTP ImprovMX).
-5. Idées non lancées : obtention de liens (≈20 sites), Meta Ads ciblées audiovisuel/gaming, partage du lien newsletter (WhatsApp, Discord, LinkedIn).
+3. Emailing des 286 contacts pro : choisir la boîte d'envoi (Zoho gratuit sur domaine secondaire recommandé, ou SMTP ImprovMX).
+4. Idées non lancées : obtention de liens (≈20 sites), Meta Ads ciblées audiovisuel/gaming, partage du lien newsletter (WhatsApp, Discord, LinkedIn).
 
 ## Problèmes connus
 - La tâche comparatif a affirmé à tort que Jasper avait un programme d'affiliation (29/11).
