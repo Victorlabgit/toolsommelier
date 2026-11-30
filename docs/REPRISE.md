@@ -41,17 +41,18 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 ## Tâches programmées (Europe/Paris)
 | Nom | Rôle |
 |---|---|
-| Tool Sommelier — article de blog du jour (9 h 41) | Un article du Journal + indexation |
-| Tool Sommelier — page comparative du jour (16 h 43) | Une page « X vs Y » + indexation |
-| The Tool Sommelier — suivi des nouvelles affiliations (18 h 47) | InVideo, Speechify uniquement (VEED et Jasper retirés du prompt le 30/11) ; intègre les liens acceptés |
+| Tool Sommelier — article de blog du jour (9 h 41) | Un article du Journal + IndexNow (plus de demande Search Console, sitemap suffit) |
+| Tool Sommelier — page comparative (lun/mar/jeu/sam 16 h 43) | Une page « X vs Y » + indexation Google et IndexNow |
+| The Tool Sommelier — suivi des nouvelles affiliations (lun/mer/ven 18 h 47) | InVideo, Speechify uniquement (VEED et Jasper retirés du prompt le 30/11) ; intègre les liens acceptés |
 | Tool Sommelier — nouveau guide SEO (dim/mer/ven 20 h 17) | Un guide « best… » |
-| Tool Sommelier — réponses aux commentaires (15 h 37, 21 h 37) | Réponses sur nos posts |
+| Tool Sommelier — réponses aux commentaires (21 h 37) | Réponses sur nos posts ; s'arrête tout de suite si les notifications sont vides |
 | Tool Sommelier — newsletter « The Weekly Pairing » (jeu 8 h 13) | Édition hebdo via beehiiv (si abonnés) |
 | Tool Sommelier — rapport du lundi (9 h 07) | Rapport hebdo dans Drive |
 | Tool Sommelier — récap du soir (21 h 53) | Message unique au propriétaire |
 | Réseaux sociaux — production hebdo / contrôle quotidien | Toutes marques, dépôt mon-qg |
 | Rappel — recandidater au réseau PartnerStack (11/12) | Rappel unique |
 Désactivées : « The Tool Sommelier – post du jour », « suivi des validations d'affiliation ».
+Économies du 30/11 : 40 → 26 passages/semaine ; toutes les tâches lisent les pages en texte (captures seulement en dernier recours). Le modèle reste Opus : il ne peut être changé que depuis l'app Claude (tâches liées au PC).
 
 ## Reste à faire
 1. Synthesia : connexion au portail Rewardful impossible ; au 30/11, toujours aucun email de réinitialisation ni de confirmation depuis le 29/11 (seul un fil « Please confirm your email address » du 26/11 existe). Message à hello@getrewardful.com rédigé le 30/11, en attente de validation puis d'envoi par le propriétaire.
