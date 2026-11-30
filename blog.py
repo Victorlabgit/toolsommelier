@@ -21,6 +21,59 @@ Fields:
 
 POSTS = [
 {
+"slug": "is-tldv-free",
+"title": "Is tl;dv Free? What the Free Plan Includes",
+"h1": "Is tl;dv free? What the free plan includes and where it stops",
+"description": "Is tl;dv free? Yes: unlimited recordings on Zoom, Meet and Teams, but AI notes, storage and integrations are capped. What you get and when to pay.",
+"date": "2026-11-30",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["tl;dv", "Fireflies.ai", "Fathom"],
+"answer": "<p>Yes. tl;dv has a Free plan, priced at zero per seat, that records and transcribes an unlimited number of Zoom, Google Meet and Microsoft Teams calls, with video. The catches are elsewhere: according to tl;dv, full AI notes are limited to 10 meetings in total (not per month), recordings are kept for about 3 months, and integrations such as CRM sync need a paid plan.</p>",
+"body": """
+<p>tl;dv is an AI meeting recorder: it joins your calls, records video, writes a transcript and turns the conversation into notes you can search, clip and share. So is tl;dv free? Yes, and more generously than many rivals on recording, but the free plan is closer to a long tasting of the AI features than a full note-taking setup. Here is what it includes according to tl;dv's own pricing page and published plan details, where it stops, and who should upgrade.</p>
+
+<h2>Yes, tl;dv has a real free plan</h2>
+<p>tl;dv lists three self-serve plans on its pricing page: Free, Pro and Business, all priced per seat, with Enterprise on request for larger organizations. The Free plan costs nothing and is promoted as "forever free", so it is a lasting plan rather than a trial that expires after a week. Paid plans can be billed monthly or annually, with a lower monthly rate on annual billing. Prices change, so check the current figures on the {{tool:tl;dv|official tl;dv website}}.</p>
+
+<h2>What the free plan includes</h2>
+<p>Based on tl;dv's published plan details (checked against its pricing page in November 2026), the Free plan gives you:</p>
+<ul>
+<li><strong>Unlimited recordings and transcripts</strong> on Zoom, Google Meet and Microsoft Teams, including video, which several competing free plans do not offer.</li>
+<li><strong>Many languages.</strong> tl;dv's pages cite figures from 30+ to 100+ languages with automatic detection; the exact number depends on the page, so check if you need a rarer language.</li>
+<li><strong>AI notes on 10 meetings</strong>, a lifetime allowance rather than a monthly one.</li>
+<li><strong>10 "Ask tl;dv" questions</strong>, also lifetime, to query your meetings instead of rewatching them.</li>
+<li><strong>5 uploads</strong> of existing recordings.</li>
+<li><strong>A desktop app</strong> that records without a bot joining the call, handy when a visible bot would feel awkward.</li>
+</ul>
+
+<h2>The limits that matter</h2>
+<p>The free plan records everything, but three limits shape how useful it is day to day:</p>
+<ul>
+<li><strong>AI notes run out.</strong> Ten meetings with full AI notes is enough to judge quality, not to cover a busy calendar. After that you still have recordings and transcripts, but not the summaries most people install a note taker for.</li>
+<li><strong>Short memory.</strong> Free recordings are kept for about three months, so the free plan is not an archive. Download or move anything you must keep.</li>
+<li><strong>No integrations.</strong> tl;dv's 5,000+ integrations, including CRM sync with tools like HubSpot and Salesforce, sit on paid plans. If you want notes flowing into your CRM automatically, budget for Pro or Business.</li>
+</ul>
+<p>As with every AI note taker, read the summary before you act on it. Action items and owners can be wrong when speakers are not clearly identified, a point tl;dv's own review content acknowledges.</p>
+
+<h2>What Pro and Business add</h2>
+<p>Pro is the individual upgrade: it raises the free plan's caps (check the exact allowances on the pricing page) and adds personal integrations, including CRM connections and access to tl;dv's MCP server, which lets you query past meetings from Claude or ChatGPT. Business is aimed at teams: CRM field mapping across the team and, per tl;dv, unlimited questions across your whole meeting library. Enterprise adds single sign-on, provisioning and admin controls. Plan contents change, so compare the current tiers on the {{tool:tl;dv|tl;dv pricing page}} before you decide.</p>
+
+<h2>Who the free plan suits (and who it doesn't)</h2>
+<p>The free plan is a good pour for freelancers, students and small teams who mainly want a searchable video record of their calls, and for anyone testing whether tl;dv's notes are accurate on their own meetings and languages. It is less suited to sales teams that live in a CRM, heavy meeting schedules that need AI notes on every call, or anyone who needs recordings kept for longer than a few months.</p>
+<p>If tl;dv's free limits don't fit, compare it with {{tool:Fireflies.ai}}, which caps free storage instead and is strong on transcripts and integrations (see <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>), or with {{tool:Fathom}}, whose free AI summaries reset monthly. Our head-to-head <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> covers the trade-offs in detail, and the <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> places all of them side by side.</p>
+<p>A sensible approach: install the free plan, record a week of real meetings, use your 10 AI notes on the calls that matter most, and upgrade only if the notes earn their place. If they don't, our <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> will point you to a different vintage.</p>
+""",
+"faq": [
+("Is tl;dv free forever?", "tl;dv describes its Free plan as forever free, with no time limit. The limits are on AI notes, Ask tl;dv questions, uploads and how long recordings are kept, not on how long you can use the plan."),
+("How many meetings can I record on tl;dv for free?", "Recording and transcription are unlimited on the Free plan, according to tl;dv. What is limited is AI notes: 10 meetings in total, not 10 per month."),
+("Does tl;dv's free plan work with Zoom, Google Meet and Teams?", "Yes. The Free plan records and transcribes calls on all three platforms, and the desktop app can record without a bot joining the meeting."),
+("Does tl;dv's free plan include CRM integrations?", "No. Integrations, including CRM sync with tools such as HubSpot and Salesforce, require a paid plan. Pro covers personal integrations; Business adds team-wide field mapping."),
+("How long does tl;dv keep free recordings?", "tl;dv states that recordings on the Free plan are kept for up to 3 months, so save anything you need for longer or upgrade to a paid plan."),
+],
+},
+{
 "slug": "what-is-rytr-used-for",
 "title": "What Is Rytr Used For? Writing and Client Follow-Up",
 "h1": "What is Rytr used for? From quick copy to client follow-ups",

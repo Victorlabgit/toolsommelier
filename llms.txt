@@ -18,6 +18,7 @@
 - [The best AI transcription software for interviews, paired to your work](https://toolsommelier.com/best-ai-transcription-software-for-interviews.html): The best AI transcription software for interviews compared: Sonix, Happy Scribe, Descript and Fireflies.ai for journalists, researchers and podcasters.
 
 ## Journal (quick answers)
+- [Is tl;dv free? What the free plan includes and where it stops](https://toolsommelier.com/blog/is-tldv-free.html): Is tl;dv free? Yes: unlimited recordings on Zoom, Meet and Teams, but AI notes, storage and integrations are capped. What you get and when to pay.
 - [What is Rytr used for? From quick copy to client follow-ups](https://toolsommelier.com/blog/what-is-rytr-used-for.html): What is Rytr used for? Short copy like emails, posts and ads, plus a newer role as an AI relationship assistant for follow-ups. What it does and who it suits.
 - [Is Synthesia free? What the free plan includes and where it stops](https://toolsommelier.com/blog/is-synthesia-free.html): Is Synthesia free? Yes, there is a free plan with no credit card. Here is what it includes, the watermark and length limits, and when a paid plan is worth it.
 - [Can you use ElevenLabs commercially? What the free and paid plans allow](https://toolsommelier.com/blog/can-you-use-elevenlabs-commercially.html): Can you use ElevenLabs commercially? Only on a paid plan. Here is what the free plan allows, the attribution rule, and the catches to know before you publish.

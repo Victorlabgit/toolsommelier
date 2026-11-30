@@ -44,6 +44,11 @@
   "modified": "2026-11-28",
   "published": "2026-11-28"
  },
+ "blog/is-tldv-free": {
+  "hash": "6765e1e9e562",
+  "modified": "2026-11-30",
+  "published": "2026-11-30"
+ },
  "blog/what-is-rytr-used-for": {
   "hash": "8d666a7e3ea4",
   "modified": "2026-11-29",
@@ -103,6 +108,9 @@
  },
  "og:blog-is-synthesia-free": {
   "sig": "8dadec16df"
+ },
+ "og:blog-is-tldv-free": {
+  "sig": "40916326e6"
  },
  "og:blog-what-is-rytr-used-for": {
   "sig": "45ebf62632"
