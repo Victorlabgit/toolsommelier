@@ -34,6 +34,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "blog/how-to-clone-your-voice-with-elevenlabs": {
+  "hash": "21cfd5cd5ee5",
+  "modified": "2026-12-01",
+  "published": "2026-12-01"
+ },
  "blog/is-fireflies-ai-free": {
   "hash": "05174862ce23",
   "modified": "2026-11-26",
@@ -102,6 +107,9 @@
  },
  "og:blog-can-you-use-elevenlabs-commercially": {
   "sig": "657ea1c18d"
+ },
+ "og:blog-how-to-clone-your-voice-with-elevenlabs": {
+  "sig": "8050c965f5"
  },
  "og:blog-is-fireflies-ai-free": {
   "sig": "cf9bb8c2ee"

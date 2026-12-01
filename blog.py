@@ -21,6 +21,73 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-clone-your-voice-with-elevenlabs",
+"title": "How to Clone Your Voice With ElevenLabs (IVC vs PVC)",
+"h1": "How to clone your voice with ElevenLabs: Instant vs Professional cloning",
+"description": "How to clone your voice with ElevenLabs: Instant vs Professional cloning, how much audio you need, which plan includes it, and recording tips that matter.",
+"date": "2026-12-01",
+"category": "Voice",
+"read": 6,
+"guide": "best-ai-voice-generators",
+"tools": ["ElevenLabs", "Murf AI", "Descript"],
+"answer": "<p>To clone your voice with ElevenLabs, open Voices, click the plus icon and choose Instant Voice Clone (about 1-2 minutes of clean audio, ready in moments) or Professional Voice Clone (30 minutes to 3 hours of audio, a voice verification step and a few hours of training). ElevenLabs' pricing page lists Instant cloning from the Starter plan and Professional cloning from the Creator plan up.</p>",
+"body": """
+<p>Cloning your own voice is one of the main reasons people sign up for ElevenLabs: you record yourself once, then generate narration, course audio or video voiceovers from text. Learning how to clone your voice with ElevenLabs takes a few minutes, but the result depends far more on the audio you feed it than on any setting. Here is how the process works according to ElevenLabs' own documentation, which of the two cloning methods to choose, and the mistakes that make a clone sound off.</p>
+
+<h2>Instant or Professional: two different kinds of clone</h2>
+<p>ElevenLabs offers two methods, and they are not the same technology:</p>
+<ul>
+<li><strong>Instant Voice Cloning (IVC)</strong> creates a clone "near instantaneously" from a short sample. ElevenLabs explains that it does not train a custom model; it leans on what its existing models already know about voices. That makes it fast, but it can miss very distinctive voices or accents the AI has rarely heard.</li>
+<li><strong>Professional Voice Cloning (PVC)</strong> fine-tunes a dedicated model on a much larger set of your recordings. It takes longer and asks more of you, and ElevenLabs describes it as the higher-fidelity option. Its FAQ suggests trying PVC if an Instant clone does not capture your voice or accent.</li>
+</ul>
+<p>A sensible path for most people: start with an Instant clone to hear how close it gets, and move to Professional only if you will publish a lot of audio in your own voice.</p>
+
+<h2>Which ElevenLabs plan includes voice cloning?</h2>
+<p>On ElevenLabs' pricing page, Instant Voice Cloning appears in the Starter plan's features, and higher plans inherit it; the Free plan's feature list does not include it. Professional Voice Cloning is "available on our Creator plan or above", with a limited number of PVC slots per plan. Plans and allowances change regularly, so confirm the current details on the {{tool:ElevenLabs|official ElevenLabs pricing page}}. Also remember that publishing audio for anything that earns money needs a paid plan; we cover that in <a href="/blog/can-you-use-elevenlabs-commercially.html">can you use ElevenLabs commercially?</a></p>
+
+<h2>How to create an Instant Voice Clone</h2>
+<ol>
+<li>In the ElevenLabs app, open <strong>Voices</strong> in the left sidebar and click the <strong>plus</strong> icon.</li>
+<li>Choose <strong>Instant Voice Clone</strong>.</li>
+<li>Upload a recording or record directly in the browser. ElevenLabs recommends about 1-2 minutes of clear audio in total, and warns that going beyond 3 minutes brings little improvement and can even make things worse.</li>
+<li>Name and label the voice, confirm that you have the right and consent to clone it, then click <strong>Save voice</strong>.</li>
+<li>Find it under <strong>My Voices</strong> and click <strong>Use voice</strong> to start generating speech.</li>
+</ol>
+
+<h2>How to create a Professional Voice Clone</h2>
+<ol>
+<li>Click the plus button next to <strong>Voices</strong>, then <strong>Create new</strong> under Professional Voice Clone.</li>
+<li>Upload samples or use <strong>Record yourself</strong>, which offers sample scripts in narrative, conversational and advertising styles. ElevenLabs asks for at least 30 minutes of audio and says results are best closer to 2-3 hours. Spoken voice only: singing is not supported.</li>
+<li>Use the audio settings on each clip to remove background noise or separate speakers if needed.</li>
+<li>Verify your voice. ElevenLabs asks you to read short lines aloud, ideally with the same microphone and a similar delivery. If verification fails, its help pages say you can retry after 24 hours or contact support.</li>
+<li>Wait for training. ElevenLabs says it usually takes a few hours and can take longer when many clones are queued; you get a notification and an email when it is ready.</li>
+</ol>
+<p>One rule surprises people: a Professional clone can only be made of your own voice. ElevenLabs states that even with consent, you cannot create a PVC of someone else's voice. They can make one on their own account and share it with you instead.</p>
+
+<h2>Recording tips that make the biggest difference</h2>
+<p>ElevenLabs notes that the AI "will attempt to mimic everything it hears", including breaths, pauses, "uhm"s and room echo. So:</p>
+<ul>
+<li><strong>One speaker, no music, no background noise</strong>, and no long silences.</li>
+<li><strong>Record the style you want back.</strong> A clone trained on a relaxed chat will not read an energetic ad well.</li>
+<li><strong>Tame the room.</strong> A quiet, soft-furnished space beats an expensive microphone in an echoing kitchen; ElevenLabs even suggests a duvet as a temporary fix.</li>
+<li><strong>Keep a steady distance</strong> (about 20 cm) and use a pop filter.</li>
+<li><strong>Export as MP3 at 192 kbps or higher</strong>, the format ElevenLabs recommends. It says WAV files usually don't improve quality and can cause upload problems.</li>
+<li><strong>Keep your originals.</strong> You cannot change a clone's accent or tone afterwards; you re-record or swap samples and create it again.</li>
+</ul>
+
+<h2>Who should look elsewhere</h2>
+<p>If you only need a pleasant stock narrator and have no reason to sound like yourself, cloning is extra work for little gain; a library voice in ElevenLabs or a studio-style tool such as {{tool:Murf AI}} may be enough, and our <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf comparison</a> explains the trade-offs. If your goal is mainly to fix words in recordings you already made, {{tool:Descript}} is built around editing audio and video as text. For a wider tasting of the field, see our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a>.</p>
+<p>For creators who want their own voice on demand, though, the recipe is simple: clean audio, an Instant clone to test, a Professional clone once you are sure. Compare it with the alternatives in our <a href="/best-ai-voice-generators.html">voice generator guide</a> before you commit to a plan.</p>
+""",
+"faq": [
+("Can I clone my voice on the ElevenLabs free plan?", "ElevenLabs' pricing page lists Instant Voice Cloning from the Starter plan, not the Free plan, and Professional Voice Cloning from the Creator plan up. Check the official pricing page, as plan contents change."),
+("How much audio do I need to clone my voice with ElevenLabs?", "About 1-2 minutes of clean audio for an Instant clone (more than 3 minutes rarely helps), and at least 30 minutes, ideally 2-3 hours, for a Professional clone."),
+("Can I clone someone else's voice on ElevenLabs?", "Not as a Professional clone: ElevenLabs only allows a PVC of your own voice, even with consent. For Instant clones you must confirm you have the right and consent to clone the voice, and follow its terms and prohibited use policy."),
+("Can I download my cloned voice as a file?", "No. ElevenLabs says clones cannot be exported as standalone files; you use them inside ElevenLabs or through its API."),
+("How long does Professional Voice Cloning take?", "ElevenLabs says training usually takes a few hours and can take longer when many clones are queued. You get an in-app notification and an email when it is ready."),
+],
+},
+{
 "slug": "is-tldv-free",
 "title": "Is tl;dv Free? What the Free Plan Includes",
 "h1": "Is tl;dv free? What the free plan includes and where it stops",
