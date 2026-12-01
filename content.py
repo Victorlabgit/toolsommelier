@@ -501,6 +501,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "tldv-vs-otter",
+"category": "Head-to-head",
+"title": "tl;dv vs Otter: Which AI Meeting Assistant Fits You?",
+"h1": "tl;dv vs Otter.ai: video clips or a live transcript?",
+"description": "tl;dv vs Otter.ai compared on free plans, live transcription, video clips, languages, bot-free recording and CRM sync, so you pick the right meeting assistant.",
+"read": 6,
+"intro": """<p>tl;dv and Otter.ai both join your Zoom, Google Meet and Microsoft Teams calls, write AI notes and let you ask questions about what was said. Both have a free plan and both connect to HubSpot and Salesforce. The difference is in what each one puts at the centre of the glass.</p>
+<p>Otter is transcript-first: its signature is the live transcript you can read, highlight and comment on while people are still talking, on your laptop or your phone. tl;dv is recording-first: it keeps the video of your calls, lets you clip and share key moments, and leans on AI reports across many meetings, with a free plan it describes as free forever.</p>""",
+"verdict": """<p><strong>Choose tl;dv</strong> if you want video recordings, shareable clips of key moments, notes in many languages and a free plan you can keep using long term.</p>
+<p><strong>Choose Otter.ai</strong> if you want to follow a live transcript during the conversation, record lectures or interviews from your phone, and you mostly meet in English or one of the few other languages Otter transcribes.</p>""",
+"picks": [
+ {"tool": "tl;dv", "label": "Pick for video and clips", "best_for": "Teams who share recordings and work across languages", "free": "Yes, described as free forever",
+  "note": "Lively and sociable, made to be poured for the whole team.",
+  "body": "tl;dv records your calls, transcribes them and writes AI notes, then lets you clip and share the moments that matter. Its homepage cites AI summaries in 100+ languages, auto-detected, plus multi-meeting insights, dashboards and sales coaching. Recording is flexible: a bot that joins Zoom, Meet or Teams, a desktop app that records without a bot, a Chrome extension and a mobile app for in-person meetings. Paid plans add more AI features, CRM updates for HubSpot, Salesforce and Pipedrive, and admin controls, per tl;dv.",
+  "pros": ["Video recordings with clips you can share", "Bot-free desktop recording", "Free plan meant for ongoing use"],
+  "cons": ["No live transcript to follow during the call, as Otter offers", "Deeper AI reports and CRM sync sit on paid plans"]},
+ {"tool": "Otter.ai", "label": "Pick for live transcription", "best_for": "Live transcripts, lectures, interviews and in-person meetings", "free": "Yes, monthly minutes capped",
+  "note": "A dependable classic, best served in the moment.",
+  "body": "Otter shows the transcript as the conversation happens, and its AI Chat answers questions within and across meetings. Its iOS and Android apps make it easy to record a class or an interview in person. Per Otter's pricing page, the free Basic plan includes 300 transcription minutes a month, up to 30 minutes per conversation and your 25 most recent conversations; AI transcription covers English, Spanish, French, German, Japanese and Chinese. Paid plans raise those limits and add Salesforce, HubSpot and Zapier integrations.",
+  "pros": ["Live transcript you can follow and annotate", "Mobile apps for in-person recording", "AI Chat across your meetings"],
+  "cons": ["Free plan caps minutes, conversation length and history", "Only six transcription languages listed"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>tl;dv</th><th>Otter.ai</th></tr>
+<tr><td>Zoom, Google Meet, Teams</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Core strength</td><td>Video recordings, clips, multi-meeting reports</td><td>Live transcript during the conversation</td></tr>
+<tr><td>Languages</td><td>AI summaries in 100+ languages (per tl;dv)</td><td>English, Spanish, French, German, Japanese, Chinese (per Otter)</td></tr>
+<tr><td>Recording without a bot</td><td>Yes, desktop app</td><td>Yes, in-app recording on desktop and mobile</td></tr>
+<tr><td>Mobile app</td><td>Yes</td><td>Yes, iOS and Android</td></tr>
+<tr><td>CRM sync</td><td>HubSpot, Salesforce, Pipedrive</td><td>Salesforce and HubSpot on paid plans</td></tr>
+<tr><td>Free plan</td><td>Yes, described as free forever</td><td>Yes, 300 minutes a month, 30 minutes per conversation (per Otter)</td></tr>
+</table></div>
+<p class="small-note">Sources: tl;dv's official website and Otter.ai's official pricing page. Plans and limits change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>Customer calls you want to share with product or leadership:</strong> tl;dv, for clips of the exact moment.</li>
+<li><strong>Students, journalists and researchers:</strong> Otter, for the live transcript and the phone app.</li>
+<li><strong>International team meeting in Italian, Dutch or Portuguese:</strong> tl;dv, because Otter's language list is short.</li>
+<li><strong>Long meetings on a zero budget:</strong> tl;dv, since Otter's free plan stops at 30 minutes per conversation.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>do you need to read the conversation while it happens, or to rewatch and share it afterwards?</strong> While it happens → Otter. Afterwards, with video and clips → tl;dv. Both are free to start, so record the same call with each, and always tell participants they are being recorded.</p>
+<p>Comparing more tools? Our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> also covers Fireflies and Fathom. Weighing tl;dv against another rival? Read <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>, or see <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a>.</p>""",
+"faq": [
+ ("Is tl;dv better than Otter?", "Neither is better overall. tl;dv suits teams who want video, clips and many languages; Otter suits people who want a live transcript and mobile recording in one of its supported languages."),
+ ("Is Otter.ai free?", "Yes, with limits. Per Otter's pricing page, the free Basic plan includes 300 transcription minutes a month, up to 30 minutes per conversation and access to your 25 most recent conversations."),
+ ("Can tl;dv or Otter record without a bot joining the call?", "Yes. tl;dv offers a desktop app that records calls without a bot, and Otter can record from its desktop and mobile apps; both can also send a bot to Zoom, Google Meet and Teams."),
+ ("Which supports more languages?", "tl;dv: its homepage cites AI summaries in 100+ languages. Otter lists AI transcription in English, Spanish, French, German, Japanese and Chinese."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",
