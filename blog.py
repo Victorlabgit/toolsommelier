@@ -21,6 +21,65 @@ Fields:
 
 POSTS = [
 {
+"slug": "synthesia-languages",
+"title": "Synthesia Languages: How Many and How to Translate",
+"h1": "Synthesia languages: how many it supports and how to translate your videos",
+"description": "Synthesia languages explained: how many voices and languages it offers, how 1-click translation and dubbing work, which plans include them, and what to check.",
+"date": "2026-12-02",
+"category": "Video",
+"read": 6,
+"guide": "best-ai-video-generators",
+"tools": ["Synthesia", "HeyGen", "ElevenLabs"],
+"answer": "<p>Synthesia's pricing and product pages list stock voices in 140+ languages and accents, available on every plan including the free one. Translating a finished video is a separate matter: Synthesia's help center says one-click translation and the multilingual video player are on Team and Enterprise plans, while AI dubbing of existing videos counts against the usage limits of the self-serve plans.</p>",
+"body": """
+<p>Multilingual video is one of the main reasons companies look at Synthesia: write a training module once, then serve it in Spanish, German or Japanese without booking a studio. But "Synthesia languages" covers three different things that people often mix up: the languages an avatar can speak, the ability to translate a finished video, and dubbing of videos you made elsewhere. Here is how each works according to Synthesia's own help center and documentation, and which plan you need for which.</p>
+
+<h2>How many languages does Synthesia support?</h2>
+<p>Synthesia's pricing page lists "140+ languages &amp; voices" on its plans, and its help center says stock voices cover "more than 140 languages and accents". That count includes regional variants: English, for instance, appears as separate US and UK options in the editor's language dropdown. Older Synthesia pages and third-party reviews quote lower figures (80 or 120), because the list keeps growing, so trust the current {{tool:Synthesia|Synthesia languages page}} over any number in a review, including this one.</p>
+<p>In practice, choosing a language is simple. In the editor you pick the language and accent from the dropdown, then filter voices by language, accent or gender and preview them before using one. You write the script directly in the target language; Synthesia reads it aloud with text-to-speech and the avatar lip-syncs to it.</p>
+<p>Two caveats worth knowing. First, voice choice is uneven: widely spoken languages have far more voices than smaller ones, so listen to the options for your language before committing. Second, the languages page states that personal avatars (an avatar of yourself) support fewer languages than the stock voice library, so check the list if you plan to appear on screen in several languages.</p>
+
+<h2>Writing in a language vs translating a video</h2>
+<p>Every plan, including the free Basic plan, lets you write a script in any supported language and generate a video in it. What the free and cheaper plans do not include, according to Synthesia's help center, is one-click translation of an existing video: "One-click translation and the multilingual video player are available on Team and Enterprise plans," and on Team, translation uses credits. Synthesia's pricing table has changed several times this year, so if translation matters to you, confirm the current plan line-up on the {{tool:Synthesia|official pricing page}} before you subscribe.</p>
+<p>If you are on a smaller plan, the workaround is manual: duplicate the video, paste in a translated script (from a translator or a translation tool you trust) and regenerate. It is slower, but you control every word.</p>
+
+<h2>How Synthesia's 1-click translation works</h2>
+<p>The help center describes the process like this:</p>
+<ol>
+<li>Open the video and select <strong>Translate</strong>.</li>
+<li>Choose target languages from the dropdown, or upload an .xliff file if you work with professional translators.</li>
+<li>Decide whether to translate only the script (on-screen text stays in the original language) and whether to generate all translated videos automatically.</li>
+<li>Pick a formality setting: Auto, Formal or Informal. It applies to the whole translation, which matters for languages such as German, French or Japanese.</li>
+<li>Select <strong>Translate</strong>. The versions land in a folder named after your video, followed by "translations".</li>
+</ol>
+<p>To publish, open the original video's sharing panel, turn on <strong>Include translations</strong> and copy the link or embed code. Viewers then get a language selector in the bottom-right corner of the player, so one link serves every language.</p>
+
+<h2>What to check after translating</h2>
+<p>Machine translation saves time, not review. Synthesia's own documentation flags the weak spots:</p>
+<ul>
+<li><strong>Text length.</strong> Translated text is scaled down to fit existing text boxes, and text without a defined box (animated text, for example) is shortened instead. Check every slide for cramped or cut text.</li>
+<li><strong>Brand terms and pronunciation.</strong> Use the Glossary so product names and jargon stay consistent and are pronounced correctly.</li>
+<li><strong>Tone.</strong> Make sure the formality suits your audience: a casual "tu" in a compliance course will grate.</li>
+</ul>
+<p>Have a native speaker watch at least the first video in each language. Avatars deliver a mistranslation with total confidence, which is exactly why it slips through.</p>
+
+<h2>Dubbing videos you did not make in Synthesia</h2>
+<p>Dubbing is a separate feature. Synthesia's documentation says it "works on any video file or YouTube link, including videos made outside Synthesia": it translates the spoken audio, replaces the voiceover while preserving the speaker's voice and delivery, and can optionally sync lip movements (at twice the credit cost, and not on the free plan). On Basic, Starter and Pro, dubbing is deducted from the plan's usage limits; on Enterprise it is a paid add-on. Uploads are limited to .mp4, .webm and .mov, up to 5GB or 2.5 hours, and Synthesia notes that self-serve plans get a shorter list of dubbing languages than Enterprise.</p>
+<p>That makes dubbing the route for an existing webinar or product demo, and translation the route for a video built in Synthesia's editor.</p>
+
+<h2>Who this suits, and the alternatives</h2>
+<p>Synthesia is a strong fit for training, onboarding and internal communication teams that need the same content in many languages and value a single multilingual link. It is a weaker fit if you only need one or two languages on a tight budget, since the polished translation workflow sits on higher tiers.</p>
+<p>{{tool:HeyGen}} is the closest alternative and also offers video translation; we weigh the two in <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a>. If you only need translated audio, a voice tool such as {{tool:ElevenLabs}}, which also offers AI dubbing, may be enough; see our note on <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">cloning your voice with ElevenLabs</a>. Before paying, read <a href="/blog/is-synthesia-free.html">is Synthesia free?</a> to see how far the free plan takes you, and compare the whole field in our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a>. A good multilingual video, like a good wine list, is judged by the bottles you actually check, so test your languages first; the <a href="/best-ai-video-generators.html">AI video generator comparison</a> covers the rest.</p>
+""",
+"faq": [
+("Can I use Synthesia in my language on the free plan?", "Yes. Synthesia's pricing page lists 140+ languages and voices on every plan, including the free Basic plan, so you can write a script in any supported language and generate a video in it. The free plan's watermark and limits still apply."),
+("Which Synthesia plan includes video translation?", "Synthesia's help center says one-click translation and the multilingual video player are available on Team and Enterprise plans, with translation using credits on Team. Plans change, so confirm on the official pricing page."),
+("Does Synthesia translate on-screen text?", "Yes, by default it translates both the script and on-screen text. You can choose to translate only the script, which leaves on-screen text in the original language."),
+("Can Synthesia dub a video I made somewhere else?", "Yes. Synthesia's dubbing works on any video file or YouTube link, including videos made outside Synthesia, with uploads up to 5GB or 2.5 hours. Lip sync is optional, costs twice the credits and is not available on the free plan."),
+("Can my personal avatar speak several languages?", "Yes, but Synthesia's languages page indicates personal avatars support fewer languages than the full stock voice library, so check the current list before planning."),
+],
+},
+{
 "slug": "how-to-clone-your-voice-with-elevenlabs",
 "title": "How to Clone Your Voice With ElevenLabs (IVC vs PVC)",
 "h1": "How to clone your voice with ElevenLabs: Instant vs Professional cloning",

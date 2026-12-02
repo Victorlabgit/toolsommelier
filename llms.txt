@@ -20,6 +20,7 @@
 - [The best AI transcription software for interviews, paired to your work](https://toolsommelier.com/best-ai-transcription-software-for-interviews.html): The best AI transcription software for interviews compared: Sonix, Happy Scribe, Descript and Fireflies.ai for journalists, researchers and podcasters.
 
 ## Journal (quick answers)
+- [Synthesia languages: how many it supports and how to translate your videos](https://toolsommelier.com/blog/synthesia-languages.html): Synthesia languages explained: how many voices and languages it offers, how 1-click translation and dubbing work, which plans include them, and what to check.
 - [How to clone your voice with ElevenLabs: Instant vs Professional cloning](https://toolsommelier.com/blog/how-to-clone-your-voice-with-elevenlabs.html): How to clone your voice with ElevenLabs: Instant vs Professional cloning, how much audio you need, which plan includes it, and recording tips that matter.
 - [Is tl;dv free? What the free plan includes and where it stops](https://toolsommelier.com/blog/is-tldv-free.html): Is tl;dv free? Yes: unlimited recordings on Zoom, Meet and Teams, but AI notes, storage and integrations are capped. What you get and when to pay.
 - [What is Rytr used for? From quick copy to client follow-ups](https://toolsommelier.com/blog/what-is-rytr-used-for.html): What is Rytr used for? Short copy like emails, posts and ads, plus a newer role as an AI relationship assistant for follow-ups. What it does and who it suits.
