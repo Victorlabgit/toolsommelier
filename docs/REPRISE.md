@@ -15,7 +15,7 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 - Actives (LINKS `"aff": True`) : ElevenLabs, Synthesia (`?via=toolsommelier`, Rewardful), Fireflies.ai (`?fpr=toolsommelier`, FirstPromoter), tl;dv (Cello), Rytr (`?via=toolsommelier`, Rewardful, email confirmé le 29/11).
 - En attente : InVideo AI (Impact, « In Review »), Speechify (formulaire, réponse par email).
 - Refusés / fermés : VEED (29/11, critère 1 000 pages vues/mois ; recandidater plus tard), Pictory, Writesonic, réseau PartnerStack (27/11), Jasper (pas de programme public).
-- Murf AI et Descript passent par PartnerStack → recandidater au réseau à partir du 11/12/2026 (corriger le nom d'équipe « rThe Tool Sommelier »).
+- Murf AI : accepté le 02/12/2026 (PartnerStack), lien get.murf.ai en ligne. Descript : toujours via PartnerStack, recandidater au réseau à partir du 11/12/2026 (corriger le nom d'équipe « rThe Tool Sommelier »).
 
 ## Décisions prises
 - Buffer abandonné le 28/11 : plus de « post du jour ». Posts préparés chaque semaine dans le dépôt `Victorlabgit/mon-qg` (social/file.json) ; Facebook + Instagram publiés par un robot API Meta (GitHub Actions) à partir du 07/12, LinkedIn programmé via le navigateur.
