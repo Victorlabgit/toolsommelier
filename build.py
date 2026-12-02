@@ -91,7 +91,7 @@ def og_image(key, kicker, title):
 # ---------------------------------------------------------------------------
 LINKS = {
     "ElevenLabs":  {"url": "https://try.elevenlabs.io/q2j4i44qw31b", "aff": True},
-    "Murf AI":     {"url": "https://murf.ai",         "aff": False},
+    "Murf AI":     {"url": "https://get.murf.ai/789fnpd8czps", "aff": True},
     "Descript":    {"url": "https://www.descript.com","aff": False},
     "Speechify":   {"url": "https://speechify.com",   "aff": False},
     "Synthesia":   {"url": "https://www.synthesia.io/?via=toolsommelier", "aff": True},
