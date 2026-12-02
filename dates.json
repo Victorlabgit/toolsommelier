@@ -9,6 +9,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "best-ai-tools-for-youtube-creators": {
+  "hash": "ea769ed4ced3",
+  "modified": "2026-12-02",
+  "published": "2026-12-02"
+ },
  "best-ai-transcription-software-for-interviews": {
   "hash": "eb8ed08e218c",
   "modified": "2026-11-29",
@@ -94,6 +99,9 @@
  },
  "og:best-ai-seo-content-tools": {
   "sig": "09e82589e6"
+ },
+ "og:best-ai-tools-for-youtube-creators": {
+  "sig": "679e612d81"
  },
  "og:best-ai-transcription-software-for-interviews": {
   "sig": "6bd2dda396"
