@@ -96,6 +96,7 @@ LINKS = {
     "Speechify":   {"url": "https://speechify.com",   "aff": False},
     "Synthesia":   {"url": "https://www.synthesia.io/?via=toolsommelier", "aff": True},
     "HeyGen":      {"url": "https://www.heygen.com",  "aff": False},
+    "Colossyan":   {"url": "https://www.colossyan.com", "aff": False},
     "Runway":      {"url": "https://runwayml.com",    "aff": False},
     "Otter.ai":    {"url": "https://otter.ai",        "aff": False},
     "Fireflies.ai":{"url": "https://fireflies.ai/?fpr=toolsommelier", "aff": True},

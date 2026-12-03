@@ -553,6 +553,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "synthesia-vs-colossyan",
+"category": "Head-to-head",
+"title": "Synthesia vs Colossyan: Which AI Training Video Tool?",
+"h1": "Synthesia vs Colossyan: polished studio or interactive classroom?",
+"description": "Synthesia vs Colossyan compared on free plans, avatars, languages, translation, interactive quizzes and SCORM export, so you pick the right AI video tool.",
+"read": 6,
+"intro": """<p>Synthesia and Colossyan both turn a script into a video presented by an AI avatar, and both sell mainly to companies that make training, onboarding and internal communication videos. Both have a free plan, both translate videos into many languages, and both export to a learning management system (LMS) on the right plan.</p>
+<p>The difference is in what each one puts at the centre of the glass. Synthesia is the polished business studio: expressive avatars, a 140+ language voice library, one multilingual player and team workspaces built for large companies. Colossyan describes itself as a platform for training teams: it turns PDFs, Word files and slide decks into narrated scenes, and leans on interactive quizzes, branching and SCORM tracking for e-learning.</p>""",
+"verdict": """<p><strong>Choose Synthesia</strong> if you produce communication and training videos at scale across many languages, want one link that serves every language, and need enterprise collaboration and governance.</p>
+<p><strong>Choose Colossyan</strong> if you build e-learning courses from existing documents and slides, and want quizzes, branching and SCORM tracking without moving to the top tier.</p>""",
+"picks": [
+ {"tool": "Synthesia", "label": "Pick for scale and languages", "best_for": "Large teams producing multilingual training and communication videos", "free": "Yes, Basic plan with a watermark",
+  "note": "A polished grand cru, made for the company cellar.",
+  "body": "Synthesia's pricing page lists 140+ languages and voices on every plan, 180+ stock avatars on Pro and personal avatars of yourself. Pro adds interactive videos with quizzes and branching, 1-click translation, AI dubbing and brand kits. According to Synthesia's help center, the Team plan adds a shared workspace, the multilingual video player and SCORM export, while Enterprise adds unlimited Studio video, SSO and multiple workspaces. Synthesia says it is SOC 2 Type II, GDPR and ISO 42001 compliant.",
+  "pros": ["Largest language and voice library of the two", "Multilingual player: one link for every language", "Enterprise governance, workspaces and SSO"],
+  "cons": ["SCORM export and team workspace sit on the Team plan and above", "Free plan adds a Synthesia watermark and caps usage"]},
+ {"tool": "Colossyan", "label": "Pick for interactive e-learning", "best_for": "L&D teams turning documents and slides into LMS courses", "free": "Yes, monthly minutes capped",
+  "note": "Bright and educational, poured straight into the LMS.",
+  "body": "Colossyan's AI agent drafts videos from PDFs, Word documents, PowerPoint decks with speaker notes, URLs or a pasted script, and you approve each step. Its site cites 300+ avatars, including instant avatars recorded from your webcam, and 120+ languages with translated voiceover and on-screen text. You add quizzes, branching and click-to-continue prompts in the editor, and Colossyan says SCORM export with completion and score tracking is included from its Professional plan. It states that it does not train AI models on customer content.",
+  "pros": ["Document and slide-to-video workflow", "Interactive quizzes and branching, trackable in an LMS", "SCORM export from the mid-tier Professional plan"],
+  "cons": ["Fewer languages listed than Synthesia", "Monthly limits on minutes, interactive videos and translations on self-serve plans"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Synthesia</th><th>Colossyan</th></tr>
+<tr><td>Core strength</td><td>Polished avatar videos at scale, multilingual player</td><td>Training courses from documents, quizzes and branching</td></tr>
+<tr><td>Languages</td><td>140+ languages and voices (per Synthesia)</td><td>120+ languages (per Colossyan)</td></tr>
+<tr><td>Stock avatars</td><td>180+ on Pro (per Synthesia)</td><td>300+ (per Colossyan)</td></tr>
+<tr><td>Interactive quizzes and branching</td><td>Yes, from Pro</td><td>Yes, limited number per month on self-serve plans</td></tr>
+<tr><td>SCORM export</td><td>Team and Enterprise (per Synthesia's help center)</td><td>From Professional (per Colossyan)</td></tr>
+<tr><td>Video translation</td><td>1-click translation from Pro, multilingual player on Team</td><td>Auto-translations with a monthly allowance</td></tr>
+<tr><td>Free plan</td><td>Yes, Basic with watermark and capped credits</td><td>Yes, capped minutes, no credit card required</td></tr>
+</table></div>
+<p class="small-note">Sources: Synthesia's official pricing page and help center, Colossyan's official pricing and feature pages. Plans and limits change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>Company-wide announcements in ten languages:</strong> Synthesia, for the voice library and the multilingual player.</li>
+<li><strong>Compliance course with a quiz, tracked in your LMS:</strong> Colossyan, for quizzes, branching and SCORM on its mid-tier plan.</li>
+<li><strong>Turning an existing slide deck into a narrated lesson:</strong> Colossyan, which builds scenes from slides and speaker notes.</li>
+<li><strong>Large enterprise with SSO and several departments:</strong> Synthesia, for workspaces and enterprise governance.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>is your video the message, or the lesson?</strong> If it is the message, polished, branded and in many languages, start with Synthesia. If it is a lesson that learners must complete and be scored on in your LMS, start with Colossyan. Both have a free plan, so build the same two-minute video in each before you commit, and check the current limits on each official pricing page.</p>
+<p>Comparing more tools? Our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a> also covers HeyGen, Runway and Descript. Weighing Synthesia against another avatar tool? Read <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a>, and see <a href="/blog/synthesia-languages.html">how Synthesia handles languages and translation</a>.</p>""",
+"faq": [
+ ("Is Colossyan better than Synthesia?", "Neither is better overall. Synthesia suits large teams that want polished, multilingual videos at scale; Colossyan suits L&D teams that build interactive, LMS-tracked courses from documents and slides."),
+ ("Do Synthesia and Colossyan have free plans?", "Yes. Synthesia's Basic plan is free with a watermark and limited credits. Colossyan's free Starter plan needs no credit card and caps monthly minutes. Check both official pricing pages for current limits."),
+ ("Which one exports SCORM for an LMS?", "Both. Synthesia's help center lists SCORM export on the Team plan and above; Colossyan says SCORM export with completion and score tracking is included from its Professional plan."),
+ ("Which supports more languages?", "Synthesia lists 140+ languages and voices on every plan. Colossyan lists 120+ supported languages."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",
