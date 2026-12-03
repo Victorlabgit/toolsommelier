@@ -39,6 +39,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "blog/does-rytr-have-a-plagiarism-checker": {
+  "hash": "7bcc34fb43b7",
+  "modified": "2026-12-03",
+  "published": "2026-12-03"
+ },
  "blog/how-to-clone-your-voice-with-elevenlabs": {
   "hash": "21cfd5cd5ee5",
   "modified": "2026-12-01",
@@ -120,6 +125,9 @@
  },
  "og:blog-can-you-use-elevenlabs-commercially": {
   "sig": "657ea1c18d"
+ },
+ "og:blog-does-rytr-have-a-plagiarism-checker": {
+  "sig": "39fba79aef"
  },
  "og:blog-how-to-clone-your-voice-with-elevenlabs": {
   "sig": "8050c965f5"
