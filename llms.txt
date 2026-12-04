@@ -20,6 +20,7 @@
 - [The best AI SEO tools for content writers, paired to how you work](https://toolsommelier.com/best-ai-seo-content-tools.html): The best AI SEO tools for content writers compared: Surfer, Frase, NeuronWriter and Semrush Content Toolkit for briefs, optimization and AI search visibility.
 - [The best AI transcription software for interviews, paired to your work](https://toolsommelier.com/best-ai-transcription-software-for-interviews.html): The best AI transcription software for interviews compared: Sonix, Happy Scribe, Descript and Fireflies.ai for journalists, researchers and podcasters.
 - [The best AI tools for YouTube creators, paired to each step of a video](https://toolsommelier.com/best-ai-tools-for-youtube-creators.html): The best AI tools for YouTube creators compared: Descript, ElevenLabs, Synthesia and Rytr for editing, voiceovers, faceless videos, ideas and descriptions.
+- [The best AI automation tools, paired to how technical you are](https://toolsommelier.com/best-ai-automation-tools.html): The best AI automation tools compared: Zapier, Make, n8n and Pabbly Connect. Free plans, how each counts usage, AI agents and who each one suits best.
 
 ## Journal (quick answers)
 - [Does Fireflies.ai work with Microsoft Teams? How to set it up](https://toolsommelier.com/blog/does-fireflies-work-with-microsoft-teams.html): Does Fireflies.ai work with Microsoft Teams? Yes: its notetaker joins Teams calls as a guest. The admin settings it needs, how to invite it, and the limits.

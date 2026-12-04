@@ -1,4 +1,9 @@
 {
+ "best-ai-automation-tools": {
+  "hash": "033181187407",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "best-ai-meeting-note-takers": {
   "hash": "c6127140ed21",
   "modified": "2026-11-26",
@@ -103,6 +108,9 @@
   "hash": "07ba6cc2d968",
   "modified": "2026-11-28",
   "published": "2026-11-28"
+ },
+ "og:best-ai-automation-tools": {
+  "sig": "1d5c3a3b1a"
  },
  "og:best-ai-meeting-note-takers": {
   "sig": "6a960f7939"
