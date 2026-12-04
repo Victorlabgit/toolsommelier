@@ -39,6 +39,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "blog/does-fireflies-work-with-microsoft-teams": {
+  "hash": "61dadd306645",
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
+ },
  "blog/does-rytr-have-a-plagiarism-checker": {
   "hash": "7bcc34fb43b7",
   "modified": "2026-12-03",
@@ -125,6 +130,9 @@
  },
  "og:blog-can-you-use-elevenlabs-commercially": {
   "sig": "657ea1c18d"
+ },
+ "og:blog-does-fireflies-work-with-microsoft-teams": {
+  "sig": "05a9047586"
  },
  "og:blog-does-rytr-have-a-plagiarism-checker": {
   "sig": "39fba79aef"

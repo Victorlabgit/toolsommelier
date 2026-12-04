@@ -22,6 +22,7 @@
 - [The best AI tools for YouTube creators, paired to each step of a video](https://toolsommelier.com/best-ai-tools-for-youtube-creators.html): The best AI tools for YouTube creators compared: Descript, ElevenLabs, Synthesia and Rytr for editing, voiceovers, faceless videos, ideas and descriptions.
 
 ## Journal (quick answers)
+- [Does Fireflies.ai work with Microsoft Teams? How to set it up](https://toolsommelier.com/blog/does-fireflies-work-with-microsoft-teams.html): Does Fireflies.ai work with Microsoft Teams? Yes: its notetaker joins Teams calls as a guest. The admin settings it needs, how to invite it, and the limits.
 - [Does Rytr have a plagiarism checker? How it works and what to check](https://toolsommelier.com/blog/does-rytr-have-a-plagiarism-checker.html): Does Rytr have a plagiarism checker? Yes: a built-in check powered by Copyscape. How to run it, what it can and cannot catch, and how plans and limits apply.
 - [Synthesia languages: how many it supports and how to translate your videos](https://toolsommelier.com/blog/synthesia-languages.html): Synthesia languages explained: how many voices and languages it offers, how 1-click translation and dubbing work, which plans include them, and what to check.
 - [How to clone your voice with ElevenLabs: Instant vs Professional cloning](https://toolsommelier.com/blog/how-to-clone-your-voice-with-elevenlabs.html): How to clone your voice with ElevenLabs: Instant vs Professional cloning, how much audio you need, which plan includes it, and recording tips that matter.

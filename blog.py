@@ -21,6 +21,66 @@ Fields:
 
 POSTS = [
 {
+"slug": "does-fireflies-work-with-microsoft-teams",
+"title": "Does Fireflies.ai Work With Microsoft Teams? Setup",
+"h1": "Does Fireflies.ai work with Microsoft Teams? How to set it up",
+"description": "Does Fireflies.ai work with Microsoft Teams? Yes: its notetaker joins Teams calls as a guest. The admin settings it needs, how to invite it, and the limits.",
+"date": "2026-12-04",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["Fireflies.ai", "tl;dv", "Otter.ai"],
+"answer": "<p>Yes. Fireflies.ai works with Microsoft Teams: its notetaker, Fred, joins a Teams meeting as a participant, records and transcribes it, then sends the notes to your email, your Fireflies notebook or a Teams channel. In most companies a Teams administrator must first allow guest and anonymous access and let guests bypass the lobby, or the bot will be stuck outside the meeting.</p>",
+"body": """
+<p>Microsoft Teams is where many companies hold their calls, so before choosing an AI note taker the first question is simple: does Fireflies.ai work with Microsoft Teams? It does, and Fireflies documents the setup in its help center. The catch is not Fireflies itself but Teams' security settings, which often block meeting bots by default. Here is what Fireflies' official guides say, step by step.</p>
+
+<h2>How Fireflies works with Microsoft Teams</h2>
+<p>Fireflies' Teams integration page says the notetaker "joins your Microsoft Teams meetings as a participant" and records and transcribes the discussion. In the meeting it appears as Fireflies.ai Notetaker, often called Fred. When the call ends, you get a transcript, an AI summary and action items in {{tool:Fireflies.ai}}, and the recap can be sent by email, kept in your Fireflies notebook or posted to a Teams channel.</p>
+<p>There are really two separate things here. The meeting bot captures the call. The optional Microsoft Teams app, which you add from the Apps section of Teams, only posts meeting notes and notifications to a channel; Fireflies' help center says it does not support chat or @mentions.</p>
+
+<h2>The Teams admin settings Fireflies needs</h2>
+<p>Fireflies' guide to Teams meetings says most of these settings require a Microsoft Teams administrator, and that they are one-time changes. If you are not an admin, send the guide to your IT team.</p>
+<ul>
+<li><strong>Guest access.</strong> In the Teams admin center, under External collaboration, turn on "Allow guest access". Fireflies joins as a guest, and the guide notes that guest access is off by default.</li>
+<li><strong>Lobby.</strong> In the meeting policy (usually Global), set "Who can bypass the lobby" to people in your org and guests, or everyone, and leave the verification check set to "Not required".</li>
+<li><strong>Anonymous users.</strong> Turn on "Anonymous users can join a meeting unverified".</li>
+<li><strong>Bot detection.</strong> Teams can flag Fireflies under "Suspected threats" as "Unverified". The organizer can still click Admit, or an admin can set "Manage external bots and their access to meetings" to "Do not detect bots".</li>
+</ul>
+<p>Fireflies warns that these changes can take up to 24 hours to apply. Whether loosening them fits your company's security policy is a decision for your IT team, not for the note taker.</p>
+
+<h2>How to invite Fireflies to a Teams meeting</h2>
+<p>Once Teams lets the bot in, Fireflies' help center lists several ways to bring it into a call:</p>
+<ol>
+<li><strong>Auto-join.</strong> Connect your Outlook calendar, then pick an auto-join option in the meeting settings, such as all meetings with a web-conference link or only meetings you own.</li>
+<li><strong>Calendar invite.</strong> Add fred@fireflies.ai as a guest to a Teams meeting in your calendar. It has to be added before the meeting starts.</li>
+<li><strong>From the dashboard.</strong> Switch on the toggle next to an upcoming meeting.</li>
+<li><strong>Add to live meeting.</strong> For a call already under way, paste the Teams link into "Add to live meeting"; Fireflies says the notetaker takes two to three minutes to join.</li>
+</ol>
+<p>If there is a lobby, someone must admit the bot. Fireflies says it waits up to 15 minutes on platforms other than Google Meet, and that it must stay in a Teams meeting for at least three minutes for the call to be processed.</p>
+
+<h2>Sending notes to a Teams channel</h2>
+<p>To post recaps automatically, open Integrations in Fireflies, connect Microsoft Teams, choose a team and channel, then add the Fireflies AI app in Teams. According to the help center, you need a Microsoft Teams business account to pick a team and channel, and the channel must be public or shared. Integration Rules, which filter which meetings are posted (by title, host, participants or duration), are listed for Business plans and above. Meetings recorded before you connect are not sent unless you use "Push Past Meetings".</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>No admin, no bot.</strong> If your IT team will not allow guests or anonymous joins, the notetaker cannot attend your Teams meetings.</li>
+<li><strong>A visible participant.</strong> Fred shows up in the attendee list. Some clients and colleagues dislike that, so say up front that the call is recorded.</li>
+<li><strong>Bot-free capture is narrower.</strong> Fireflies' Chrome extension records without a bot, but its help center describes it for Google Meet only. Fireflies also has a desktop app that can capture conversations with or without the notetaker; check its current requirements before counting on it for Teams.</li>
+<li><strong>Some features are plan-dependent.</strong> Fireflies' FAQ says video recording needs a Business plan or higher and only works when the bot joins. Check the {{tool:Fireflies.ai|official Fireflies pricing page}} for what your plan includes; our note on <a href="/blog/is-fireflies-ai-free.html">whether Fireflies.ai is free</a> covers the free plan's limits.</li>
+</ul>
+
+<h2>Alternatives for Teams users</h2>
+<p>{{tool:tl;dv}} also records Microsoft Teams meetings and documents its own Teams setup; we compare the two in <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>, and our post <a href="/blog/is-tldv-free.html">is tl;dv free?</a> explains its free plan. {{tool:Otter.ai}} is the other well-known option, weighed in <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a>.</p>
+<p>For a full tasting of the field, including which note taker pairs best with sales, research or small teams, see our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>. If Teams is your main platform, ask your admin about guest and lobby settings first: whichever tool you pick, the <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> only helps once the bot can get through the door.</p>
+""",
+"faq": [
+("Does Fireflies.ai need admin rights in Microsoft Teams?", "Usually yes. Fireflies' guide says most of the required settings (guest access, lobby bypass, anonymous join, bot detection) are changed by a Microsoft Teams administrator. Installing the Fireflies AI app also requires permission to install apps in Teams."),
+("Why is Fireflies stuck in the Teams lobby?", "Teams sends guests to the lobby unless the meeting policy lets them bypass it. Admit the notetaker manually, or ask your admin to let guests bypass the lobby. Fireflies waits up to 15 minutes before leaving."),
+("Can Fireflies record Teams meetings without a bot?", "Fireflies' bot-free Chrome extension is described for Google Meet only. Fireflies also offers a desktop app that can capture conversations with or without the notetaker; check its current requirements for Teams in the Fireflies help center."),
+("Can Fireflies post meeting notes to a Teams channel?", "Yes. Connect Microsoft Teams in the Fireflies integrations, pick a public or shared channel, and add the Fireflies AI app in Teams. A Teams business account is required to choose the channel."),
+],
+},
+{
 "slug": "does-rytr-have-a-plagiarism-checker",
 "title": "Does Rytr Have a Plagiarism Checker? How It Works",
 "h1": "Does Rytr have a plagiarism checker? How it works and what to check",
