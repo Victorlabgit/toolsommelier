@@ -21,6 +21,69 @@ Fields:
 
 POSTS = [
 {
+"slug": "is-murf-ai-free",
+"title": "Is Murf AI Free? What the Free Trial Includes",
+"h1": "Is Murf AI free? What the free trial includes, and what it doesn't",
+"description": "Is Murf AI free? Murf offers a free trial with all voices and 10 minutes of voice generation, but no downloads. What it includes, its limits and when to pay.",
+"date": "2026-12-05",
+"category": "Voice",
+"read": 5,
+"guide": "best-ai-voice-generators",
+"tools": ["Murf AI", "ElevenLabs", "Speechify"],
+"answer": "<p>Partly. Murf AI gives every new account a free trial, with no credit card, that unlocks its full voice library plus 10 minutes of voice generation and 10 minutes of transcription. The catch: Murf's help center says the free trial does not support downloads, and commercial rights come with paid plans, so the trial is for testing voices, not for publishing voiceovers.</p>",
+"body": """
+<p>Murf is one of the best-known AI voiceover studios, so the question comes up before anyone commits: is Murf AI free? The short answer is that Murf has a free trial, not a free plan you can publish with. It is generous for tasting the voices and stingy on everything that comes after. Here is what Murf's own help center says the free trial includes, what it leaves out, and who should move to a paid plan.</p>
+
+<h2>What Murf's free trial includes</h2>
+<p>According to Murf's help center, "all first-time users/signups are automatically assigned a Free Trial", and no credit card is required. The free trial includes:</p>
+<ul>
+<li><strong>The full voice library.</strong> Murf says the trial gives access to all of its voices (300+ across 33 languages, in its own words), so you can audition every voice, not a sample.</li>
+<li><strong>10 minutes of voice generation.</strong> Enough to render a few short scripts and compare voices on your own text.</li>
+<li><strong>10 minutes of transcription.</strong> Useful if you want to start from existing audio rather than typing a script.</li>
+<li><strong>Sharing.</strong> You can share a project preview and create an embed link, which is handy for getting feedback from a colleague or client.</li>
+</ul>
+<p>In practice, that is enough to answer the one question that matters at this stage: does a {{tool:Murf AI}} voice sound right for your training module, explainer or presentation?</p>
+
+<h2>The big limit: no downloads on the free trial</h2>
+<p>This is where most people are surprised. Murf's help center is explicit: "The free trial does not support downloads", and "the ability to download and export projects is only available with a paid plan." You can listen, tweak and share a preview link, but you cannot export an MP3 or WAV file to put in your video editor, course platform or podcast.</p>
+<p>So if your plan was to produce one finished voiceover for free, the trial will not get you there. It is built as a try-before-you-buy, not as a permanent free tier.</p>
+
+<h2>Can you use Murf commercially for free?</h2>
+<p>Murf's help center says that "all paid plans offer commercial rights over the voiceovers generated in the Studio". It does not list the free trial among them, and since the trial cannot download files anyway, commercial use effectively starts with a paid plan. Murf adds two points worth knowing:</p>
+<ul>
+<li>Voiceovers can be uploaded and monetized on YouTube, as long as your script is original and free of copyright conflicts. Murf also reminds users that platform policies on AI voices keep changing, so check them directly.</li>
+<li>Registered businesses are pointed to Murf's Business License, and broadcasting rights for TV networks or commercial radio are, according to Murf, exclusive to Enterprise plans.</li>
+</ul>
+<p>We cover the same question for a rival in <a href="/blog/can-you-use-elevenlabs-commercially.html">can you use ElevenLabs commercially?</a></p>
+
+<h2>What needs a paid plan</h2>
+<ul>
+<li><strong>Downloads and exports</strong> of your voiceovers, as above.</li>
+<li><strong>Commercial rights</strong> over the audio you generate.</li>
+<li><strong>Voice cloning.</strong> Murf's help center says voice cloning is currently available exclusively through the Murf API for Enterprise customers, via a request to its sales team. It is not a self-serve Studio feature.</li>
+<li><strong>More generation time</strong> than the trial's 10 minutes.</li>
+</ul>
+<p>Murf's AI dubbing product has its own plans: its help center lists a Free Trial with 200 free credits, watermarked downloads and one project at a time, then a Pay-as-you-go plan with watermark-free downloads. Plans and prices change, so check the {{tool:Murf AI|official Murf pricing page}} before deciding; we do not quote prices here.</p>
+
+<h2>Who Murf's free trial is not for</h2>
+<ul>
+<li><strong>Anyone who needs a finished file today.</strong> No downloads means no voiceover in your final video.</li>
+<li><strong>Hobbyists hoping for a forever-free tool.</strong> Murf's trial is a test drive; if you only need a few seconds of audio from time to time, a tool with a usable free plan may suit you better.</li>
+<li><strong>People who want to clone their own voice cheaply.</strong> On Murf, cloning sits with Enterprise API customers. ElevenLabs offers cloning on its paid self-serve plans, as explained in <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a>.</li>
+</ul>
+
+<h2>How to get the most out of the trial</h2>
+<p>Write one real script of about a minute, the kind you will actually produce, and render it in three or four voices. Adjust pitch, speed and pauses, then share the preview link with whoever signs off on the audio. Ten minutes of generation goes quickly if you re-render long texts, so test on short passages. If the voices pass, a paid plan unlocks the download; if not, compare with {{tool:ElevenLabs}} or {{tool:Speechify}} on the same script.</p>
+<p>For the side-by-side tasting, read <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf AI</a>, and for the wider field see our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a>. If Murf's studio workflow suits your team, the <a href="/best-ai-voice-generators.html">AI voice generator comparison</a> also explains where it pairs best: training, presentations and explainers.</p>
+""",
+"faq": [
+("Is Murf AI free to use?", "Murf offers a free trial to every new account, with no credit card required. It includes all voices, 10 minutes of voice generation and 10 minutes of transcription, but no downloads."),
+("Can I download audio on Murf's free trial?", "No. Murf's help center says the free trial does not support downloads and that downloading and exporting projects requires a paid plan. You can share a preview or an embed link instead."),
+("Can I use Murf voices commercially without paying?", "Murf says all paid plans include commercial rights over Studio voiceovers. The free trial is not listed, and it cannot export audio, so commercial use starts with a paid plan."),
+("Does Murf's free trial include voice cloning?", "No. According to Murf's help center, voice cloning is currently available only through the Murf API for Enterprise customers, on request to its sales team."),
+],
+},
+{
 "slug": "does-fireflies-work-with-microsoft-teams",
 "title": "Does Fireflies.ai Work With Microsoft Teams? Setup",
 "h1": "Does Fireflies.ai work with Microsoft Teams? How to set it up",

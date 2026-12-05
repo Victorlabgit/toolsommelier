@@ -64,6 +64,11 @@
   "modified": "2026-11-26",
   "published": "2026-11-26"
  },
+ "blog/is-murf-ai-free": {
+  "hash": "9e6b6403aeff",
+  "modified": "2026-12-05",
+  "published": "2026-12-05"
+ },
  "blog/is-synthesia-free": {
   "hash": "0a0395f68f0e",
   "modified": "2026-11-28",
@@ -150,6 +155,9 @@
  },
  "og:blog-is-fireflies-ai-free": {
   "sig": "cf9bb8c2ee"
+ },
+ "og:blog-is-murf-ai-free": {
+  "sig": "f2e6a0dd22"
  },
  "og:blog-is-synthesia-free": {
   "sig": "8dadec16df"
