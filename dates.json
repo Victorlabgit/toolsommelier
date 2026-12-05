@@ -114,6 +114,11 @@
   "modified": "2026-11-28",
   "published": "2026-11-28"
  },
+ "murf-vs-wellsaid": {
+  "hash": "ae5a3c5daeb5",
+  "modified": "2026-12-05",
+  "published": "2026-12-05"
+ },
  "og:best-ai-automation-tools": {
   "sig": "1d5c3a3b1a"
  },
@@ -188,6 +193,9 @@
  },
  "og:jasper-vs-rytr": {
   "sig": "7cb5d7afb4"
+ },
+ "og:murf-vs-wellsaid": {
+  "sig": "c840e99ffd"
  },
  "og:rytr-vs-copy-ai": {
   "sig": "ebd5cdeb8a"

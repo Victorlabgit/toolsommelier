@@ -605,6 +605,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "murf-vs-wellsaid",
+"category": "Head-to-head",
+"title": "Murf AI vs WellSaid: Which AI Voiceover Tool to Pick?",
+"h1": "Murf AI vs WellSaid: self-serve studio or governed voice platform?",
+"description": "Murf AI vs WellSaid compared on voices, languages, pronunciation control, free options, commercial rights and team review, to pick the right AI voiceover tool.",
+"read": 6,
+"intro": """<p>Murf AI and WellSaid are both AI voiceover tools aimed at work rather than entertainment: training modules, product explainers, presentations and marketing videos. Both let you paste a script, pick a voice, adjust delivery line by line and export audio with commercial rights on paid plans.</p>
+<p>The difference is in who they pour for. Murf is a self-serve studio you can open today: a free trial, a large voice library, word-level control over pitch, speed and pauses, and plug-ins for Canva, Google Slides and PowerPoint. WellSaid presents itself as an enterprise voice platform: voices built from licensed actor recordings, shared pronunciation libraries, review and approval workflows, and plans scoped to each team.</p>""",
+"verdict": """<p><strong>Choose Murf AI</strong> if you want to start on your own, today, and produce narrations for slides, courses and videos with fine control over each word.</p>
+<p><strong>Choose WellSaid</strong> if you are a larger team that needs consistent pronunciation across many projects, a review and sign-off process, and a vendor that documents where its voices come from.</p>""",
+"picks": [
+ {"tool": "Murf AI", "label": "Pick for self-serve production", "best_for": "Creators and small teams narrating slides, courses and explainers", "free": "Yes, free trial without downloads",
+  "note": "Clean and precise, ready to pour by the glass.",
+  "body": "Murf's text-to-speech page lists 200+ voices in 35+ languages, with pitch, speed and pause length adjustable per sentence or per word, word-level emphasis and a pronunciation editor. It integrates with Canva, Google Slides, PowerPoint and Adobe Captivate. Murf's help center says the free trial needs no credit card and includes all voices and 10 minutes of voice generation, but no downloads, and that all paid plans include commercial rights. Voice cloning is currently offered only through the Murf API to Enterprise customers.",
+  "pros": ["Self-serve: sign up and start without a sales call", "Word-level control over pitch, speed, pauses and emphasis", "Plug-ins for Canva, Google Slides and PowerPoint"],
+  "cons": ["Free trial cannot download audio", "Voice cloning limited to Enterprise API customers"]},
+ {"tool": "WellSaid", "label": "Pick for enterprise teams", "best_for": "L&D, marketing and product teams that need governed, consistent voiceovers", "free": "Varies by page: check WellSaid's site",
+  "note": "A structured, cellar-aged pour, built for the whole house.",
+  "body": "WellSaid's pricing page lists 300 licensed voices across 55 languages and accents and says every voice is cleared for commercial use, with a license record on each file. Its Studio lets you direct pacing, pitch and emotion line by line, saves custom pronunciations to a workspace library, and adds review comments and approval sign-off. WellSaid says it is SOC 2 Type II and GDPR compliant and does not train on customer data. Plans are custom-scoped to each team, and its pages describe the free option differently, so confirm what is on offer before you sign up.",
+  "pros": ["Voices built from licensed actor recordings", "Shared pronunciation library across a workspace", "Review and approval workflow for teams"],
+  "cons": ["Custom-scoped plans: less transparent for a solo buyer", "Free option described inconsistently across its official pages"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Murf AI</th><th>WellSaid</th></tr>
+<tr><td>Core strength</td><td>Self-serve voiceover studio with word-level control</td><td>Governed voice platform for teams</td></tr>
+<tr><td>Voices and languages</td><td>200+ voices, 35+ languages (per Murf's text-to-speech page)</td><td>300 voices across 55 languages and accents (per WellSaid's pricing page)</td></tr>
+<tr><td>Pronunciation control</td><td>Pronunciation editor, set once per word</td><td>Custom pronunciations shared across the workspace</td></tr>
+<tr><td>Team review</td><td>Share a preview or an embed link</td><td>Review comments and approval sign-off</td></tr>
+<tr><td>Commercial rights</td><td>All paid plans (per Murf's help center)</td><td>Every voice cleared for commercial use (per WellSaid)</td></tr>
+<tr><td>Voice cloning</td><td>Enterprise API customers only</td><td>Not offered as self-serve cloning; WellSaid says its voices are never cloned from public data</td></tr>
+<tr><td>Free option</td><td>Free trial: all voices, 10 minutes of generation, no downloads</td><td>Described differently across WellSaid's pages; its pricing page offers a demo</td></tr>
+</table></div>
+<p class="small-note">Sources: Murf's official text-to-speech page and help center, WellSaid's official pricing, Studio and comparison pages. Plans and limits change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>A narrated slide deck for next week's training:</strong> Murf, for its Google Slides and PowerPoint plug-ins and self-serve sign-up.</li>
+<li><strong>A library of compliance courses with product names that must be pronounced the same everywhere:</strong> WellSaid, for its shared pronunciation library.</li>
+<li><strong>Marketing videos that legal must approve before release:</strong> WellSaid, for its review and sign-off workflow.</li>
+<li><strong>A solo creator testing AI voices before paying:</strong> Murf, whose free trial includes every voice. See <a href="/blog/is-murf-ai-free.html">is Murf AI free?</a> for its limits.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>are you buying a tool or a process?</strong> If you need a tool you can open today and drive yourself, start with Murf's free trial and render the same one-minute script in a few voices. If you need a process, with shared pronunciations, reviewers and a licence record on every file, book a WellSaid demo with a real script, as its pricing page suggests.</p>
+<p>Comparing more voice tools? Our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a> also covers ElevenLabs, Descript and Speechify. Weighing Murf against the realism benchmark? Read <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf AI</a>.</p>""",
+"faq": [
+ ("Is WellSaid better than Murf?", "Neither is better overall. Murf suits creators and small teams who want a self-serve studio with fine control; WellSaid suits larger teams that need shared pronunciation rules, review workflows and governed, licensed voices."),
+ ("Do Murf and WellSaid have free plans?", "Murf gives every new account a free trial with all voices and 10 minutes of generation, but no downloads. WellSaid's official pages describe its free option differently, from a limited free plan to demos only, so check its site."),
+ ("Can I use Murf and WellSaid voices commercially?", "Yes. Murf says all paid plans include commercial rights over Studio voiceovers, and WellSaid says every voice is cleared for commercial use, with a license record on each file."),
+ ("Can I clone my own voice on Murf or WellSaid?", "Not as a self-serve feature. Murf's help center says voice cloning is available only through its API for Enterprise customers. WellSaid's pages focus on licensed actor voices and do not describe self-serve cloning."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",
