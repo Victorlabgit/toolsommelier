@@ -29,6 +29,11 @@
   "modified": "2026-11-26",
   "published": "2026-11-26"
  },
+ "best-ai-video-translation-tools": {
+  "hash": "a6afacc6e2f1",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "best-ai-voice-generators": {
   "hash": "558110338ac0",
   "modified": "2026-11-27",
@@ -141,6 +146,9 @@
  },
  "og:best-ai-video-generators": {
   "sig": "af195efd63"
+ },
+ "og:best-ai-video-translation-tools": {
+  "sig": "3dffb116bf"
  },
  "og:best-ai-voice-generators": {
   "sig": "ed59a79b65"

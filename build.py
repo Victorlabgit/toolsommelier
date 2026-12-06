@@ -97,6 +97,7 @@ LINKS = {
     "Speechify":   {"url": "https://speechify.com",   "aff": False},
     "Synthesia":   {"url": "https://www.synthesia.io/?via=toolsommelier", "aff": True},
     "HeyGen":      {"url": "https://www.heygen.com",  "aff": False},
+    "Rask AI":     {"url": "https://www.rask.ai",     "aff": False},
     "Colossyan":   {"url": "https://www.colossyan.com", "aff": False},
     "Runway":      {"url": "https://runwayml.com",    "aff": False},
     "Otter.ai":    {"url": "https://otter.ai",        "aff": False},

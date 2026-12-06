@@ -22,6 +22,7 @@
 - [The best AI transcription software for interviews, paired to your work](https://toolsommelier.com/best-ai-transcription-software-for-interviews.html): The best AI transcription software for interviews compared: Sonix, Happy Scribe, Descript and Fireflies.ai for journalists, researchers and podcasters.
 - [The best AI tools for YouTube creators, paired to each step of a video](https://toolsommelier.com/best-ai-tools-for-youtube-creators.html): The best AI tools for YouTube creators compared: Descript, ElevenLabs, Synthesia and Rytr for editing, voiceovers, faceless videos, ideas and descriptions.
 - [The best AI automation tools, paired to how technical you are](https://toolsommelier.com/best-ai-automation-tools.html): The best AI automation tools compared: Zapier, Make, n8n and Pabbly Connect. Free plans, how each counts usage, AI agents and who each one suits best.
+- [The best AI video translation tools, paired to the video you need to localize](https://toolsommelier.com/best-ai-video-translation-tools.html): The best AI video translation tools compared: HeyGen, ElevenLabs, Rask AI and Synthesia for dubbing, voice cloning, lip sync and multilingual training videos.
 
 ## Journal (quick answers)
 - [How to turn a PowerPoint into a video with Synthesia](https://toolsommelier.com/blog/synthesia-powerpoint-to-video.html): How to turn PowerPoint into video with Synthesia: the import steps, what carries over (speaker notes, fonts, tables), the file limits and what gets lost.
