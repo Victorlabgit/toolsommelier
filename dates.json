@@ -84,6 +84,11 @@
   "modified": "2026-12-02",
   "published": "2026-12-02"
  },
+ "blog/synthesia-powerpoint-to-video": {
+  "hash": "b2d127ac425a",
+  "modified": "2026-12-06",
+  "published": "2026-12-06"
+ },
  "blog/what-is-rytr-used-for": {
   "hash": "8d666a7e3ea4",
   "modified": "2026-11-29",
@@ -172,6 +177,9 @@
  },
  "og:blog-synthesia-languages": {
   "sig": "4b19c1fe96"
+ },
+ "og:blog-synthesia-powerpoint-to-video": {
+  "sig": "f1baab40d1"
  },
  "og:blog-what-is-rytr-used-for": {
   "sig": "45ebf62632"

@@ -21,6 +21,65 @@ Fields:
 
 POSTS = [
 {
+"slug": "synthesia-powerpoint-to-video",
+"title": "How to Turn PowerPoint Into Video With Synthesia",
+"h1": "How to turn a PowerPoint into a video with Synthesia",
+"description": "How to turn PowerPoint into video with Synthesia: the import steps, what carries over (speaker notes, fonts, tables), the file limits and what gets lost.",
+"date": "2026-12-06",
+"category": "Video",
+"read": 6,
+"guide": "best-ai-video-generators",
+"tools": ["Synthesia", "HeyGen", "Colossyan"],
+"answer": "<p>To turn PowerPoint into video with Synthesia, select <strong>Import PowerPoint</strong> on the home screen and upload a .pptx file of up to 1 GB or 150 slides. According to Synthesia's help center, each slide becomes an editable scene and your speaker notes become the avatar's script. Your original PowerPoint animations are not imported, and the newer Syren option can redesign the deck instead of keeping your slides.</p>",
+"body": """
+<p>Most training and onboarding content already exists as slide decks, so the question comes up quickly: how do you turn PowerPoint into video with Synthesia without rebuilding everything by hand? Synthesia has a dedicated import for exactly this. Here is how it works according to Synthesia's own help center and documentation, what carries over from your deck, what does not, and when another route makes more sense.</p>
+
+<h2>How to import a PowerPoint into Synthesia, step by step</h2>
+<p>Synthesia's help center describes four steps:</p>
+<ol>
+<li>On the home screen, select <strong>Import PowerPoint</strong>.</li>
+<li>Upload or drag and drop your file. If a "How should we convert this?" prompt appears, choose whether to keep your slides as editable scenes or let Syren redesign the deck (more on that below). The prompt only appears if Syren is available on your account.</li>
+<li>Pick the options you want, such as adding animations with AI.</li>
+<li>Select <strong>Import</strong>.</li>
+</ol>
+<p>The import accepts <strong>.pptx files only</strong>, up to <strong>1 GB or 150 slides</strong>, whichever comes first. If your deck lives in Google Slides or Keynote, export it as a .pptx file first, and split very long decks into modules: a 150-slide video is rarely one anyone finishes anyway.</p>
+
+<h2>What carries over from your deck</h2>
+<ul>
+<li><strong>Slides become scenes.</strong> Text, shapes, images, videos and tables are imported as editable elements, so you can move, animate or replace them in {{tool:Synthesia}} without re-importing. Synthesia's documentation adds that tables come in as motion graphics.</li>
+<li><strong>Speaker notes become the script.</strong> This is the most useful part of the import: whatever you wrote in the notes field is what the avatar reads aloud. For slides without notes, Synthesia generates a script from the slide text.</li>
+<li><strong>Fonts are detected.</strong> If a font is missing, you can pick a replacement or upload the original font files. The help center notes that Basic and Starter users cannot upload custom fonts, and that font replacement does not apply to tables.</li>
+<li><strong>Aspect ratio.</strong> 4:3 decks are converted to 16:9.</li>
+</ul>
+<p>Because elements stay editable, layouts also hold up better if you later translate the video; we explain that workflow in <a href="/blog/synthesia-languages.html">Synthesia languages and translation</a>.</p>
+
+<h2>What gets lost: animations and the slide look</h2>
+<p>Synthesia's help center is explicit that your original PowerPoint animations are not imported. The "Add animations with AI" toggle adds AI-selected animations to key elements instead, which is not the same as your carefully timed builds. If a step-by-step reveal matters to your explanation, plan to rebuild it in the editor.</p>
+<p>The other limit is visual. Synthesia's own product update admits that importing a deck slide by slide meant "your video still looked like slides". That is fine for internal training, less so for a customer-facing video.</p>
+
+<h2>Keep my slides or redesign with Syren?</h2>
+<p>Synthesia now offers two conversion options when you import from the home page. <strong>Keep my slides</strong> imports each slide as an editable scene, as described above. <strong>Redesign with Syren</strong> uses Synthesia's AI video agent to turn the deck into a designed video; according to Synthesia, Syren can keep your design, make a short version or redesign it with new visuals.</p>
+<p>Keep your slides when the content is approved and must stay as it is (compliance, product specs, anything legal has signed off). Try Syren when the deck is a starting point and you care more about a watchable video than a faithful copy. Synthesia's pricing page lists Syren on the free Basic plan as a limited promotion of one video of up to 3 minutes, which is enough to compare the two results on a short deck.</p>
+
+<h2>Which plan do you need?</h2>
+<p>Synthesia's pricing page lists PowerPoint Import as a plan feature, and its comparison table marks it as included on Team and Enterprise. The page does not make it obvious for every smaller plan, so check the current table on the {{tool:Synthesia|official Synthesia pricing page}} before you count on it; we do not quote prices here. The free Basic plan gives 10 minutes of video per month, and its videos carry a Synthesia watermark. Our note on <a href="/blog/is-synthesia-free.html">whether Synthesia is free</a> covers the rest of the free plan.</p>
+
+<h2>Who this is not for</h2>
+<ul>
+<li><strong>Decks that rely on animation.</strong> If the builds are the explanation, expect to redo them.</li>
+<li><strong>Presenters who want their own face and voice.</strong> Recording yourself over the slides, or a personal avatar on a higher plan, may suit you better than a stock avatar.</li>
+<li><strong>Teams on a tight budget with one deck.</strong> A single conversion rarely justifies a subscription. {{tool:Colossyan}} and {{tool:HeyGen}} are the usual alternatives; see <a href="/synthesia-vs-colossyan.html">Synthesia vs Colossyan</a> for training teams.</li>
+</ul>
+<p>Our tasting note: write real speaker notes before you import, since they become the script, and test on a five-slide excerpt first. For the wider field, read our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a>; the <a href="/best-ai-video-generators.html">AI video generator comparison</a> explains where Synthesia pairs best.</p>
+""",
+"faq": [
+("Can Synthesia convert PowerPoint to video?", "Yes. Select Import PowerPoint on the home screen and upload a .pptx file. Each slide becomes an editable scene and speaker notes become the script, according to Synthesia's help center."),
+("What file size can I import into Synthesia?", "Synthesia's help center says you can import .pptx files of up to 1 GB or 150 slides, whichever comes first."),
+("Does Synthesia keep my PowerPoint animations?", "No. Original PowerPoint animations are not imported. You can turn on Add animations with AI, which adds AI-selected animations to key elements instead."),
+("Can I import Google Slides into Synthesia?", "The import accepts .pptx files only, so export your Google Slides or Keynote deck as a .pptx file first, then import it."),
+],
+},
+{
 "slug": "is-murf-ai-free",
 "title": "Is Murf AI Free? What the Free Trial Includes",
 "h1": "Is Murf AI free? What the free trial includes, and what it doesn't",
