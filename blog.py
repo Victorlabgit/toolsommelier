@@ -21,6 +21,58 @@ Fields:
 
 POSTS = [
 {
+"slug": "is-tldv-gdpr-compliant",
+"title": "Is tl;dv GDPR Compliant? Storage, AI and Consent",
+"h1": "Is tl;dv GDPR compliant? Where your meeting data goes",
+"description": "Is tl;dv GDPR compliant? What its official security and privacy pages say about EU storage, AI processing, retention and asking participants for consent.",
+"date": "2026-12-07",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["tl;dv", "Fireflies.ai", "Fathom"],
+"answer": "<p>tl;dv states on its security page that it is \"GDPR-compliant for all users\". The company behind it is based in Aachen, Germany, its privacy policy says data is stored primarily in the EEA, and it says customer content is not used to train AI models. Compliance is shared, though: you still need a legal basis and consent from the people you record, and you should review the documents yourself before rolling it out.</p>",
+"body": """
+<p>An AI note taker hears everything said in a meeting: client names, prices, HR topics, sometimes health or personal details. So before a European team installs one, the question comes up fast: is tl;dv GDPR compliant? Here is what tl;dv's own security page, privacy policy and help center say, what they leave open, and what remains your job as the person pressing record. This is a reading of official documents, not legal advice.</p>
+
+<h2>What tl;dv says about GDPR</h2>
+<p>tl;dv's security page states plainly that it is "GDPR-compliant for all users", not only on paid plans. Its privacy policy names the data controller as Tldx Solutions GmbH, a company registered in Aachen, Germany, and lists the GDPR rights you can exercise: access, rectification, erasure, restriction, portability, objection and withdrawal of consent. The policy (version published on 9 September 2026) also states that the company does not carry out profiling, and that complaints can go to Germany's federal data protection authority.</p>
+<p>A European company is not automatically a compliant one, but it does mean the vendor itself operates under the GDPR, which simplifies the conversation with your data protection officer compared with a vendor outside the EU.</p>
+
+<h2>Where your recordings are stored</h2>
+<p>According to the privacy policy, data is stored primarily in the European Economic Area, in Google Cloud and Wasabi data centers (including in Germany) and Hetzner data centers in Germany and Finland. The security page adds that stored data is encrypted with AES-256 and that all connections use SSL, with HTTP redirected to HTTPS. tl;dv also says it is SOC 2 compliant, with a Type II report available on request through its trust center.</p>
+<p>Retention depends on your plan. The privacy policy lists recordings and transcripts as kept for 3 months for free users and until account deletion for paying users. That matches what we found when we looked at <a href="/blog/is-tldv-free.html">whether tl;dv is free</a>: the free plan is not an archive.</p>
+
+<h2>What happens with AI processing</h2>
+<p>This is the part most privacy reviews focus on. tl;dv's privacy policy says its AI features use large language models from Anthropic, accessed through Google Cloud Vertex AI, and that transcript portions may be processed in the EU or the US depending on the AI hosting location you choose. The security page confirms you can pick Europe or the US for AI hosting, and says metadata is anonymized and meetings are split into chunks in randomized order before being sent.</p>
+<p>On training, the wording is clear: the privacy policy states that tl;dv does not use customer content, including recordings, transcripts and notes, to train its models, and the security page says "No customer data is used to train the AI." If your policy requires data to stay in Europe, check that the EU option is selected for your workspace.</p>
+
+<h2>Consent: the part tl;dv cannot do for you</h2>
+<p>GDPR compliance of the tool does not cover the decision to record. tl;dv's privacy policy says it is your responsibility to make sure the content you record does not infringe on others' privacy, and asks you to collect consent from meeting participants who are not tl;dv clients before the meeting. tl;dv's help center describes two helpers:</p>
+<ul>
+<li>A <strong>welcome notification email</strong>, which admins can enable in settings, sent to participants before each meeting.</li>
+<li>On the <strong>Business plan</strong>, a <strong>consent request email</strong> sent to every participant before each meeting that explicitly asks for recording consent, with a summary of the answers sent to the meeting owner before the call starts.</li>
+</ul>
+<p>Whatever the plan, announce the recording at the start of the call and offer to stop it. That habit costs ten seconds and avoids most awkward moments with clients and candidates.</p>
+
+<h2>What we could not confirm</h2>
+<ul>
+<li><strong>Data processing agreement.</strong> Neither the security page nor the privacy policy we read mentions a DPA. If you process personal data on behalf of clients or employees, ask {{tool:tl;dv}} for one before signing up a team.</li>
+<li><strong>Sub-processors.</strong> The privacy policy lists its main providers inline (Google Cloud, Hetzner, Wasabi and Anthropic via Vertex AI) rather than as a separate maintained list. Check the current version before your review.</li>
+<li><strong>Sensitive meetings.</strong> Nothing in a vendor's documentation makes it appropriate to record medical, legal or HR conversations by default. That is a policy decision for your organization.</li>
+</ul>
+
+<h2>Who tl;dv suits, and who it doesn't</h2>
+<p>tl;dv is a natural shortlist pick for European teams, agencies and freelancers who want an EU-based vendor, storage mainly in the EEA and a clear no-training statement. It is a weaker fit if you need a signed DPA from day one without asking, or if your organization forbids any processing outside the EU and you cannot control the AI hosting setting for every user.</p>
+<p>If privacy is one criterion among others, compare it with {{tool:Fireflies.ai}} and {{tool:Fathom}} on their own security pages. Our head-to-head <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> covers features and plans, and <a href="/blog/does-fireflies-work-with-microsoft-teams.html">our note on Fireflies and Microsoft Teams</a> explains how a bot joins Teams calls. For the full field, read our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>; the <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> links each tool's official pages so you can check their privacy terms yourself.</p>
+""",
+"faq": [
+("Is tl;dv GDPR compliant?", "tl;dv's security page states that it is GDPR-compliant for all users. The data controller is Tldx Solutions GmbH in Aachen, Germany, and its privacy policy lists the GDPR rights users can exercise. You remain responsible for having a legal basis and consent to record."),
+("Where does tl;dv store data?", "According to its privacy policy, primarily in the EEA: Google Cloud and Wasabi data centers including in Germany, and Hetzner data centers in Germany and Finland. AI processing can run in the EU or the US depending on the hosting location you choose."),
+("Does tl;dv use my meetings to train AI?", "No, according to tl;dv. Its privacy policy states that customer content, including recordings, transcripts and notes, is not used to train its models."),
+("Does tl;dv ask participants for consent?", "tl;dv's help center describes a welcome notification email that admins can enable, and on the Business plan a consent request email sent to every participant before each meeting. You should still announce the recording at the start of the call."),
+],
+},
+{
 "slug": "synthesia-powerpoint-to-video",
 "title": "How to Turn PowerPoint Into Video With Synthesia",
 "h1": "How to turn a PowerPoint into a video with Synthesia",

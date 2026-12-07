@@ -25,6 +25,7 @@
 - [The best AI video translation tools, paired to the video you need to localize](https://toolsommelier.com/best-ai-video-translation-tools.html): The best AI video translation tools compared: HeyGen, ElevenLabs, Rask AI and Synthesia for dubbing, voice cloning, lip sync and multilingual training videos.
 
 ## Journal (quick answers)
+- [Is tl;dv GDPR compliant? Where your meeting data goes](https://toolsommelier.com/blog/is-tldv-gdpr-compliant.html): Is tl;dv GDPR compliant? What its official security and privacy pages say about EU storage, AI processing, retention and asking participants for consent.
 - [How to turn a PowerPoint into a video with Synthesia](https://toolsommelier.com/blog/synthesia-powerpoint-to-video.html): How to turn PowerPoint into video with Synthesia: the import steps, what carries over (speaker notes, fonts, tables), the file limits and what gets lost.
 - [Is Murf AI free? What the free trial includes, and what it doesn't](https://toolsommelier.com/blog/is-murf-ai-free.html): Is Murf AI free? Murf offers a free trial with all voices and 10 minutes of voice generation, but no downloads. What it includes, its limits and when to pay.
 - [Does Fireflies.ai work with Microsoft Teams? How to set it up](https://toolsommelier.com/blog/does-fireflies-work-with-microsoft-teams.html): Does Fireflies.ai work with Microsoft Teams? Yes: its notetaker joins Teams calls as a guest. The admin settings it needs, how to invite it, and the limits.
