@@ -657,6 +657,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "fireflies-vs-read-ai",
+"category": "Head-to-head",
+"title": "Fireflies vs Read AI: Which AI Note Taker to Pick?",
+"h1": "Fireflies.ai vs Read AI: which AI meeting assistant fits your team?",
+"description": "Fireflies.ai vs Read AI compared on free plans, languages, video, CRM integrations, search and security, so you can pick the AI meeting assistant that fits.",
+"read": 7,
+"intro": """<p>Fireflies.ai and Read AI are often shortlisted together, and both companies publish pages comparing themselves with the other. Both join your Zoom, Google Meet and Microsoft Teams calls, transcribe them, write a summary and let you ask questions about what was said. Both offer a free plan, mobile apps and integrations with CRMs.</p>
+<p>The difference is in what each one is built around. Fireflies is a meeting memory for teams: a searchable library of every call in more than 100 languages, with notes pushed into the tools your team already uses. Read AI started from meeting reports and coaching, and now positions itself as a search assistant across your meetings, emails and messages. Which of those two jobs matters more to you should decide the pairing.</p>""",
+"verdict": """<p><strong>Choose Fireflies.ai</strong> if your team meets in several languages, needs a growing library of recorded calls it can search, or wants notes and tasks to flow into a CRM, Slack or a project tool.</p>
+<p><strong>Choose Read AI</strong> if you meet mostly in English or another widely spoken language, want feedback on how you run meetings, and would like one assistant that searches your meetings together with your email and messages.</p>""",
+"picks": [
+ {"tool": "Fireflies.ai", "label": "Pick for teams and languages", "best_for": "Teams that meet in many languages and want a searchable call library", "free": "Yes, storage capped (per Fireflies)",
+  "note": "A well-connected blend that keeps every conversation in the cellar.",
+  "body": "Fireflies records and transcribes your calls and turns them into a searchable library with AI summaries, action items and AskFred, its assistant for questioning past meetings. Its official pages cite transcription in 100+ languages with automatic detection; Multi-language Mode, for meetings that switch language mid-call, is on Business and above. The Free plan includes AI summaries but caps storage at 400 minutes per seat, according to the Fireflies help center, and video recording and downloads start on Pro. Fireflies says it is SOC 2 Type II compliant on every plan and that it does not use meeting data to train AI models.",
+  "pros": ["Transcription in 100+ languages, according to Fireflies", "Searchable library of every call, with AskFred", "Integrations with CRMs, Slack and project tools"],
+  "cons": ["Free plan storage fills up, so older calls must be deleted", "Video recording and unlimited storage need paid plans"]},
+ {"tool": "Read AI", "label": "Pick for coaching and search", "best_for": "Professionals who want meeting coaching and one search across meetings, email and messages", "free": "Yes, 5 meetings a month (per Read AI)",
+  "note": "A bright, analytical pour that also reads your inbox.",
+  "body": "Read AI produces a summary, transcript and meeting report for each call, with a Speaker Coach that gives feedback on how you run meetings. Its Ask Read assistant answers from meetings, emails and messages, with connections to tools such as Gmail, Outlook, Google Drive and Slack listed on its site. Read AI's help center lists a Free plan with 5 meetings a month, up to one hour each and no uploads or playback; Pro removes the transcript cap and adds premium integrations such as Salesforce, HubSpot, Notion and Jira, while audio and video playback start on Enterprise. Its home page cites 20+ languages and lists SOC 2 Type 2, GDPR and HIPAA compliance, with no training on your data by default.",
+  "pros": ["Speaker Coach feedback on your meetings", "Ask Read searches meetings, emails and messages together", "Mobile and desktop apps for in-person meetings"],
+  "cons": ["Free plan stops at 5 meetings a month, one hour each", "Fewer transcription languages than Fireflies (20+, per Read AI)"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Fireflies.ai</th><th>Read AI</th></tr>
+<tr><td>Zoom, Google Meet, Teams</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>20+ (per Read AI)</td></tr>
+<tr><td>Free plan</td><td>Yes, 400 minutes of storage per seat</td><td>Yes, 5 meetings a month, up to 1 hour each</td></tr>
+<tr><td>Video recording and playback</td><td>Video recording from Pro</td><td>Audio and video playback from Enterprise</td></tr>
+<tr><td>CRM integrations</td><td>Yes, Salesforce, HubSpot and more</td><td>Salesforce and HubSpot as premium integrations, from Pro</td></tr>
+<tr><td>Ask questions about your work</td><td>AskFred, across your meetings</td><td>Ask Read, across meetings, emails and messages</td></tr>
+<tr><td>Security claims</td><td>SOC 2 Type II, no training on meeting data</td><td>SOC 2 Type 2, GDPR, HIPAA, no training by default</td></tr>
+</table></div>
+<p class="small-note">Sources: the official Fireflies.ai help center and pricing guide, Read AI's help center article on its plans and its home page, checked in December 2026. Limits change often, so check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>Sales team that must log calls in HubSpot or Salesforce:</strong> both can do it; Fireflies adds deal and conversation intelligence on its higher plans.</li>
+<li><strong>International team with calls in Portuguese, Polish or Hindi:</strong> Fireflies, for its much longer language list. Check Read AI's list for your language before choosing it.</li>
+<li><strong>Manager who wants to run better meetings:</strong> Read AI, for its Speaker Coach.</li>
+<li><strong>Solo user who wants free notes on many calls:</strong> Fireflies' free plan is not capped by meeting count, only by storage; Read AI's stops at 5 meetings a month. Also see <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>do you want a library of your meetings, or an assistant across all your work?</strong> A searchable, multilingual meeting library wired into your team's tools → Fireflies. Meeting coaching and one search box over meetings, email and messages → Read AI. Both have free plans, so record the same call with each, compare the summaries, and always tell participants they are being recorded.</p>
+<p>Comparing more than two tools? Our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> also covers Otter, Fathom and tl;dv. Weighing Fireflies against the most popular free option? Read <a href="/fireflies-vs-fathom.html">Fireflies vs Fathom</a>.</p>""",
+"faq": [
+ ("Is Fireflies better than Read AI?", "Neither is better overall. Fireflies suits teams that need many languages, a searchable call library and integrations; Read AI suits people who want meeting coaching and one search across meetings, emails and messages."),
+ ("Is Read AI free?", "Yes, with limits. Read AI's help center lists a Free plan with 5 meetings a month, a one-hour maximum meeting length, no uploads and no playback. Pro removes the transcript cap."),
+ ("Which supports more languages, Fireflies or Read AI?", "Fireflies cites transcription in 100+ languages with automatic detection. Read AI's home page cites 20+ languages. Check each list for your own languages."),
+ ("Do Fireflies and Read AI train AI on my meetings?", "Both say no. Fireflies says it does not use meeting data to train AI models; Read AI says there is no training on your data by default."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",

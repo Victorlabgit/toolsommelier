@@ -124,6 +124,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "fireflies-vs-read-ai": {
+  "hash": "4e669c2002cf",
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
+ },
  "jasper-vs-rytr": {
   "hash": "07ba6cc2d968",
   "modified": "2026-11-28",
@@ -211,6 +216,9 @@
  },
  "og:fireflies-vs-otter": {
   "sig": "3a8f59725d"
+ },
+ "og:fireflies-vs-read-ai": {
+  "sig": "dd727d344c"
  },
  "og:home": {
   "sig": "a1ab562594"
