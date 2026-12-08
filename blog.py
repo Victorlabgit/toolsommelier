@@ -21,6 +21,61 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-dub-a-video-with-elevenlabs",
+"title": "How to Dub a Video With ElevenLabs: Step by Step",
+"h1": "How to dub a video with ElevenLabs, step by step",
+"description": "How to dub a video with ElevenLabs: upload or paste a link, pick languages, check the cost, then edit and export. Limits, watermark and what it can't do.",
+"date": "2026-12-08",
+"category": "Voice",
+"read": 5,
+"guide": "best-ai-video-translation-tools",
+"tools": ["ElevenLabs", "HeyGen", "Rask AI"],
+"answer": "<p>To dub a video with ElevenLabs, open Dubbing in the app, upload your file or paste a link (YouTube, TikTok and other sites), choose the target languages, confirm the cost shown, then review and download the result. ElevenLabs says dubbing covers 90+ languages and is available on every plan, but free-plan dubs carry a watermark and there is no lip sync.</p>",
+"body": """
+<p>You have a video that works in one language and you want it to reach viewers in others, ideally in a voice that still sounds like the original speaker. ElevenLabs is one of the most common answers, so here is how to dub a video with ElevenLabs, based on its own documentation and help center as of December 2026: the steps, the limits, what it costs in principle, and where it falls short. We describe the documented workflow; we did not run a test of our own for this article.</p>
+
+<h2>Before you start: what ElevenLabs dubbing does</h2>
+<p>Per ElevenLabs' documentation, dubbing translates the speech in an audio or video file into another language while aiming to keep each speaker's voice and performance. It supports 90+ languages and is available on all plans, including the free one. The current default model, which ElevenLabs calls Dubbing v2, produces automatic dubs that you can then edit in the web app.</p>
+<p>Two things to know before you upload. First, ElevenLabs states that dubbing does not include lip sync: the mouth movements in your video will not change. Second, the dubbed video it returns is described as a high-quality preview, most often at 1080p, not a production master. For a final export, ElevenLabs recommends replacing the audio track on your original video.</p>
+
+<h2>Step by step: dub your first video</h2>
+<ol>
+<li><strong>Open Dubbing.</strong> Sign in to {{tool:ElevenLabs}} and go to the Dubbing section of the app, which lists your previous dubs.</li>
+<li><strong>Add your source.</strong> Upload an audio or video file, or paste a URL to dub a video from YouTube, TikTok or elsewhere online. The help center lists a wide range of accepted formats, including MP4, MOV, MKV, WEBM, MP3 and WAV, with video input up to 4K.</li>
+<li><strong>Choose your languages.</strong> Use the language selector to pick one or more target languages. Each language is a separate dub, and each one is charged.</li>
+<li><strong>Check the cost and confirm.</strong> The app shows the total cost before the dub starts, so you can adjust the number of languages or trim the source first.</li>
+<li><strong>Review the result.</strong> When processing is done, play the dub, fix what needs fixing in the editor, then download the audio or the video preview.</li>
+</ol>
+<p>On the website, Dubbing v2 accepts uploads up to 2 GB and 180 minutes, and you need to stay under both limits. A long webinar may need to be split.</p>
+
+<h2>How dubbing is charged</h2>
+<p>ElevenLabs' help center says dubbing is charged per minute of source media, for each language you dub into, and that the exact rate depends on the dubbing model you use. Three factors drive the bill: the length of the source, the number of languages and the model. If a dub fails, the help center describes refunds of the charge in most cases. We do not quote prices here because they change; see the {{tool:ElevenLabs|official ElevenLabs pricing page}} for the current rates and plans.</p>
+<p>The free plan lets you try dubbing, but ElevenLabs says free-plan dubs are watermarked with no option to remove the watermark, while paid subscriptions have none. If the dub is for a monetized channel or a client, also read <a href="/blog/can-you-use-elevenlabs-commercially.html">can you use ElevenLabs commercially?</a>: the free plan has no commercial licence.</p>
+
+<h2>Editing the dub: v2 or the legacy Dubbing Studio</h2>
+<p>Automatic dubs made with v2 can be edited in the web app. ElevenLabs also keeps its older Dubbing Studio, now in maintenance mode (critical bug fixes only), which you reach by choosing Dubbing v1 and selecting "Dubbing project" before you create the dub. It cannot convert an existing automatic dub into a project afterwards, so decide first.</p>
+<p>Dubbing Studio gives the finest control: you edit transcripts and translations on speaker cards, drag clips to adjust their length and regenerate the audio, reassign a clip to another speaker, and choose between a clone of the original voice or a voice from the Voice Library. It exports audio files (AAC, MP3, WAV), zipped tracks or clips, AAF timeline data for video editors, and SRT subtitles. If you want a consistent voice of your own across many videos, see <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a>.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>No lip sync.</strong> For talking-head videos where viewers watch the speaker's mouth, a tool with lip-synced translation such as {{tool:HeyGen}} is a better pairing.</li>
+<li><strong>Preview-quality video.</strong> The dubbed video is a 1080p-class preview; for a master, put the dubbed audio back on your original file.</li>
+<li><strong>Stereo at most.</strong> ElevenLabs says v2 audio is at most stereo, so a 5.1 film mix is not preserved.</li>
+<li><strong>Not for free commercial work.</strong> The watermark and the missing commercial licence rule out the free plan for paid projects.</li>
+</ul>
+<p>ElevenLabs suits YouTube channels, podcasts, courses and narrated explainers where the voice carries the video. For subtitles plus dubbing in one place, {{tool:Rask AI}} is another option covered in our <a href="/best-ai-video-translation-tools.html">guide to the best AI video translation tools</a>.</p>
+
+<h2>Our pairing note</h2>
+<p>Start with a two-minute clip in one language, check the translation with a native speaker, then scale up to longer videos and more languages. To weigh ElevenLabs against a studio-style voice tool, read <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf AI</a>, and for every option side by side, see the <a href="/best-ai-video-translation-tools.html">AI video translation tools comparison</a>.</p>
+""",
+"faq": [
+("Can ElevenLabs dub a YouTube video from a link?", "Yes. ElevenLabs' help center says you can paste a URL to dub a video from YouTube, TikTok or elsewhere online, instead of uploading a file. Make sure you have the rights to the video you dub."),
+("Is ElevenLabs dubbing free?", "Dubbing is available on all plans, including the free one, but ElevenLabs says free-plan dubs are watermarked and the watermark cannot be removed. Paid plans remove it and include a commercial licence."),
+("Does ElevenLabs dubbing do lip sync?", "No. ElevenLabs' documentation states that lip sync is not offered in Dubbing. If you need lip-synced translation of a talking head, look at a video tool such as HeyGen."),
+("How long can a video be for ElevenLabs dubbing?", "On the website, Dubbing v2 accepts uploads up to 2 GB and 180 minutes, and the file must stay under both limits, according to ElevenLabs' help center."),
+],
+},
+{
 "slug": "is-tldv-gdpr-compliant",
 "title": "Is tl;dv GDPR Compliant? Storage, AI and Consent",
 "h1": "Is tl;dv GDPR compliant? Where your meeting data goes",

@@ -64,6 +64,11 @@
   "modified": "2026-12-01",
   "published": "2026-12-01"
  },
+ "blog/how-to-dub-a-video-with-elevenlabs": {
+  "hash": "e30274e5a455",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
+ },
  "blog/is-fireflies-ai-free": {
   "hash": "05174862ce23",
   "modified": "2026-11-26",
@@ -180,6 +185,9 @@
  },
  "og:blog-how-to-clone-your-voice-with-elevenlabs": {
   "sig": "8050c965f5"
+ },
+ "og:blog-how-to-dub-a-video-with-elevenlabs": {
+  "sig": "790dae533a"
  },
  "og:blog-is-fireflies-ai-free": {
   "sig": "cf9bb8c2ee"
