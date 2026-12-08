@@ -1,4 +1,4 @@
-# The Tool Sommelier — fichier de reprise (mis à jour le 30/11/2026)
+# The Tool Sommelier — fichier de reprise (mis à jour le 08/12/2026)
 
 > Fichier public (dépôt et GitHub Pages) : aucun nom de personne, aucun mot de passe, jeton ou clé.
 
@@ -13,7 +13,8 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 
 ## Affiliations
 - Actives (LINKS `"aff": True`) : ElevenLabs, Synthesia (`?via=toolsommelier`, Rewardful), Fireflies.ai (`?fpr=toolsommelier`, FirstPromoter), tl;dv (Cello), Rytr (`?via=toolsommelier`, Rewardful, email confirmé le 29/11).
-- En attente : InVideo AI (Impact, « In Review »), Speechify (formulaire, réponse par email).
+- InVideo AI : accepté le 03/12/2026 (Impact), lien à copier dans Impact et à intégrer (Séance PC).
+- En attente : Speechify (formulaire, réponse par email).
 - Refusés / fermés : VEED (29/11, critère 1 000 pages vues/mois ; recandidater plus tard), Pictory, Writesonic, réseau PartnerStack (27/11), Jasper (pas de programme public).
 - Murf AI : accepté le 02/12/2026 (PartnerStack), lien get.murf.ai en ligne. Descript : toujours via PartnerStack, recandidater au réseau à partir du 11/12/2026 (corriger le nom d'équipe « rThe Tool Sommelier »).
 
@@ -38,24 +39,11 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 - Portails affiliés : synthesia.getrewardful.com, affiliates.rytr.me, portail FirstPromoter Fireflies, Cello (tl;dv), app.impact.com (InVideo).
 - IndexNow : clé publique `6569fc83f4f3f0dc3af02b621d2590d1`.
 
-## Tâches programmées (Europe/Paris)
-| Nom | Rôle |
-|---|---|
-| Tool Sommelier — article de blog du jour (9 h 41) | Un article du Journal + IndexNow (plus de demande Search Console, sitemap suffit) |
-| Tool Sommelier — page comparative (lun/mar/jeu/sam 16 h 43) | Une page « X vs Y » + indexation Google et IndexNow |
-| The Tool Sommelier — suivi des nouvelles affiliations (lun/mer/ven 18 h 47) | InVideo, Speechify uniquement (VEED et Jasper retirés du prompt le 30/11) ; intègre les liens acceptés |
-| Tool Sommelier — nouveau guide SEO (dim/mer/ven 20 h 17) | Un guide « best… » |
-| Tool Sommelier — réponses aux commentaires (21 h 37) | Réponses sur nos posts ; s'arrête tout de suite si les notifications sont vides |
-| Tool Sommelier — newsletter « The Weekly Pairing » (jeu 8 h 13) | Édition hebdo via beehiiv (si abonnés) |
-| Tool Sommelier — rapport du lundi (9 h 07) | Rapport hebdo dans Drive |
-| Tool Sommelier — récap du soir (21 h 53) | Message unique au propriétaire |
-| Réseaux sociaux — production hebdo / contrôle quotidien | Toutes marques, dépôt mon-qg |
-| Rappel — recandidater au réseau PartnerStack (11/12) | Rappel unique |
-Désactivées : « The Tool Sommelier – post du jour », « suivi des validations d'affiliation ».
-Économies du 30/11 : 40 → 26 passages/semaine ; toutes les tâches lisent les pages en texte (captures seulement en dernier recours). Le modèle reste Opus : il ne peut être changé que depuis l'app Claude (tâches liées au PC).
+## Tâches programmées
+Depuis le 02/12/2026, tout passe par le QG (dépôt `Victorlabgit/mon-qg`, dossier `ops/`, qui fait foi) : tâche « Matin » (article du jour, page comparative lun/mar/jeu/sam, guide dim/mer/ven), « Suivi » 18 h (commentaires FB/IG, réponses d'affiliation par Gmail), « Séance PC » lun et jeu 14 h (indexation, IndexNow, LinkedIn, affiliations, rapport du lundi), « Soir » (récap). Fiche de la marque : `ops/marques/tool-sommelier.md`. Les anciennes tâches Tool Sommelier sont désactivées. Newsletter « The Weekly Pairing » désactivée (aucun abonné).
 
 ## Reste à faire
-1. Synthesia : connexion au portail Rewardful impossible ; au 30/11, toujours aucun email de réinitialisation ni de confirmation depuis le 29/11 (seul un fil « Please confirm your email address » du 26/11 existe). Message à hello@getrewardful.com rédigé le 30/11, en attente de validation puis d'envoi par le propriétaire.
+1. Synthesia : connexion au portail Rewardful impossible ; au 30/11, toujours aucun email de réinitialisation ni de confirmation depuis le 29/11 (seul un fil « Please confirm your email address » du 26/11 existe). Au 08/12 : toujours rien de nouveau, et le message à hello@getrewardful.com (rédigé le 30/11) n'est pas parti ; envoi par le propriétaire depuis contact@toolsommelier.com.
 2. Umami : se reconnecter avec le compte contact@toolsommelier.com dans le navigateur intégré (il était sur le compte Ateliers W).
 3. Emailing des 286 contacts pro : choisir la boîte d'envoi (Zoho gratuit sur domaine secondaire recommandé, ou SMTP ImprovMX).
 4. Idées non lancées : obtention de liens (≈20 sites), Meta Ads ciblées audiovisuel/gaming, partage du lien newsletter (WhatsApp, Discord, LinkedIn).
