@@ -243,6 +243,9 @@
  "og:synthesia-vs-colossyan": {
   "sig": "a07a01e9b9"
  },
+ "og:synthesia-vs-d-id": {
+  "sig": "20d6ee1dc9"
+ },
  "og:synthesia-vs-heygen": {
   "sig": "409160a2b1"
  },
@@ -261,6 +264,11 @@
   "hash": "17debb022459",
   "modified": "2026-12-03",
   "published": "2026-12-03"
+ },
+ "synthesia-vs-d-id": {
+  "hash": "35207c92809b",
+  "modified": "2026-12-08",
+  "published": "2026-12-08"
  },
  "synthesia-vs-heygen": {
   "hash": "fd85f7a6c301",

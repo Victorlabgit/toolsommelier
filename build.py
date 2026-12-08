@@ -99,6 +99,7 @@ LINKS = {
     "HeyGen":      {"url": "https://www.heygen.com",  "aff": False},
     "Rask AI":     {"url": "https://www.rask.ai",     "aff": False},
     "Colossyan":   {"url": "https://www.colossyan.com", "aff": False},
+    "D-ID":        {"url": "https://www.d-id.com",    "aff": False},
     "Runway":      {"url": "https://runwayml.com",    "aff": False},
     "Otter.ai":    {"url": "https://otter.ai",        "aff": False},
     "Fireflies.ai":{"url": "https://fireflies.ai/?fpr=toolsommelier", "aff": True},

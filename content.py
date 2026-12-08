@@ -709,6 +709,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "synthesia-vs-d-id",
+"category": "Head-to-head",
+"title": "Synthesia vs D-ID: Which AI Avatar Video Tool?",
+"h1": "Synthesia vs D-ID: business studio or talking photo?",
+"description": "Synthesia vs D-ID compared on free plans, avatars, photo-to-video, languages, translation, watermarks and video length, so you pick the right AI avatar tool.",
+"read": 6,
+"intro": """<p>Synthesia and D-ID both turn a script into a video spoken by an AI presenter, and both appear in almost every list of AI avatar tools. Both let you start without paying, both translate videos into other languages, and both offer an API for developers.</p>
+<p>They are built for different tables, though. Synthesia is a business video studio: per Synthesia, 140+ languages and voices, a library of stock avatars, personal avatars, brand kits, interactive videos and team workspaces for training and internal communication. D-ID's Creative Reality Studio starts from a single face: per D-ID, you can bring a still photo to life, choose a stock avatar or create your own, and it adds interactive "visual agents" that answer questions from your documents, all for short videos of up to five minutes.</p>""",
+"verdict": """<p><strong>Choose Synthesia</strong> if you produce training, onboarding or company videos regularly, in several languages, with a team, and want a full editor with brand kits, interactive videos and workspaces.</p>
+<p><strong>Choose D-ID</strong> if you want to animate a photo or portrait into a short talking video, need clips of a few minutes for social or marketing, or want an interactive avatar agent or a streaming API for your own app.</p>""",
+"picks": [
+ {"tool": "Synthesia", "label": "Pick for business video", "best_for": "Teams producing training, onboarding and communication videos at scale", "free": "Yes, Basic plan with a watermark",
+  "note": "A structured grand cru, poured for the whole company.",
+  "body": "Synthesia's pricing page lists 140+ languages and voices on every plan, 180+ stock avatars on Pro and personal avatars of yourself. Pro adds interactive videos with quizzes and branching, 1-click translation, AI dubbing and brand kits. According to Synthesia's help center, the Team plan adds a shared workspace, the multilingual video player and SCORM export, while Enterprise adds unlimited Studio video, SSO and multiple workspaces. Synthesia says it is SOC 2 Type II, GDPR and ISO 42001 compliant.",
+  "pros": ["Full studio editor built for business videos", "Large language and voice library", "Team workspaces, SCORM export and enterprise governance"],
+  "cons": ["More than you need for a single talking photo", "Free plan adds a Synthesia watermark and caps usage"]},
+ {"tool": "D-ID", "label": "Pick for talking photos and agents", "best_for": "Marketers and developers animating a photo or building an interactive avatar", "free": "Trial, with a full-screen watermark",
+  "note": "A lively, short pour: one face, a few minutes, plenty of character.",
+  "body": "D-ID's Creative Reality Studio turns text, audio or a still image into a video with a digital presenter: upload a face photo (JPEG or PNG up to 10 MB), generate a portrait, or pick a stock avatar. Its FAQ lists 119 languages with accents and speaking styles, and its Video Translate feature translates an uploaded video, clones the speaker's voice and adapts lip movements. Studio and API videos are limited to 5 minutes, each credit covers up to 15 seconds and unused credits expire monthly. D-ID also offers visual agents that answer from up to five uploaded documents, and a streaming API. Per its FAQ, Trial and Lite videos carry a D-ID logo watermark, Pro and Advanced a generic AI watermark, and Enterprise can customize but not remove it.",
+  "pros": ["Brings a single photo to life", "Lip-synced video translation with voice cloning", "Interactive avatar agents and a real-time streaming API"],
+  "cons": ["Videos limited to 5 minutes", "A watermark remains on every plan, even if only a generic AI mark on Pro and above"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Synthesia</th><th>D-ID</th></tr>
+<tr><td>Core strength</td><td>Business video studio for training and communication</td><td>Talking photos, short avatar videos and interactive agents</td></tr>
+<tr><td>Start from a photo</td><td>Personal avatars of yourself (per Synthesia)</td><td>Yes, upload a face image or generate a portrait (per D-ID)</td></tr>
+<tr><td>Languages</td><td>140+ languages and voices (per Synthesia)</td><td>119 languages (per D-ID's FAQ)</td></tr>
+<tr><td>Video translation</td><td>1-click translation and AI dubbing from Pro</td><td>Video Translate with voice cloning and lip sync</td></tr>
+<tr><td>API</td><td>Yes, higher rate limits on Enterprise (per Synthesia)</td><td>Yes, including a real-time streaming API; videos up to 5 minutes (per D-ID)</td></tr>
+<tr><td>Watermark</td><td>On the free Basic plan</td><td>D-ID logo on Trial and Lite; generic AI watermark on Pro and Advanced</td></tr>
+<tr><td>Free option</td><td>Yes, Basic plan with capped usage</td><td>Trial with a full-screen watermark</td></tr>
+</table></div>
+<p class="small-note">Sources: Synthesia's official pricing page and help center, D-ID's official Creative Reality Studio, pricing and FAQ pages. Plans and limits change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>A compliance or onboarding course in several languages:</strong> Synthesia, for the editor, interactive videos and SCORM export on Team.</li>
+<li><strong>A historical portrait or mascot photo that talks for a social post:</strong> D-ID, built around animating a still image.</li>
+<li><strong>A 24/7 avatar that answers visitors' questions from your docs:</strong> D-ID, with its visual agents.</li>
+<li><strong>Company-wide videos made by several people with one brand look:</strong> Synthesia, for brand kits and shared workspaces.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>are you making a library of company videos, or bringing one face to life?</strong> For a steady flow of training and communication videos made by a team, start with Synthesia. For short clips from a photo, an interactive avatar or an app built on an API, start with D-ID. Both let you try before paying, so make the same one-minute script in each and compare the result, then check the current limits on each official pricing page.</p>
+<p>Comparing more tools? Our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a> also covers HeyGen, Runway and Descript. Weighing Synthesia against another avatar studio? Read <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a>, and see <a href="/blog/is-synthesia-free.html">what Synthesia's free plan includes</a>.</p>""",
+"faq": [
+ ("Is D-ID better than Synthesia?", "Neither is better overall. Synthesia suits teams producing training and communication videos at scale; D-ID suits short talking-photo videos, interactive avatar agents and developers using its streaming API."),
+ ("Can I make a talking photo with Synthesia or D-ID?", "D-ID is built for it: its Creative Reality Studio animates an uploaded face image (JPEG or PNG up to 10 MB). Synthesia's plans center on stock avatars and personal avatars of yourself; check its avatar page for the current options before you choose it for a photo."),
+ ("Do Synthesia and D-ID have free plans?", "Synthesia has a free Basic plan with a watermark and limited usage. D-ID offers a Trial with a full-screen watermark. Check both official pricing pages for current limits."),
+ ("Does D-ID remove the watermark on paid plans?", "Not entirely. Per D-ID's FAQ, Trial and Lite videos carry a D-ID logo, Pro and Advanced carry a generic AI watermark, and Enterprise customers can customize the watermark but not remove it."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",
