@@ -67,6 +67,7 @@ ARTICLES = [
 <li><strong>Personal avatars and video translation with lip-sync:</strong> HeyGen.</li>
 <li><strong>Creative, generated footage from text or images:</strong> Runway.</li>
 <li><strong>Editing videos you filmed yourself:</strong> Descript.</li>
+<li><strong>A complete faceless video drafted from one prompt:</strong> InVideo AI.</li>
 </ul>""",
 "picks": [
  {"tool": "Synthesia", "label": "Best for business", "best_for": "Training, onboarding and internal communication videos", "free": "Yes, limited free plan",
@@ -89,11 +90,17 @@ ARTICLES = [
   "body": "If you film yourself, Descript is often more useful than any generator: edit the video by editing its transcript, remove filler words, add captions and clean up audio automatically.",
   "pros": ["Edit video like a document", "Captions and clean-up built in", "Good free plan to start"],
   "cons": ["Doesn't generate avatars or footage from scratch", "Full editor has a learning curve"]},
+ {"tool": "InVideo AI", "label": "Best for prompt-to-video", "best_for": "Faceless explainers, social videos and quick drafts built from stock footage", "free": "Plans differ by region: check the official pricing page",
+  "note": "Quick and generous, a crowd-pleasing table wine.",
+  "body": "InVideo AI starts from a prompt: describe the topic, length, platform and voiceover accent, and it drafts a full video with a script, visuals, subtitles, voiceover and music, per InVideo. You then edit by typing commands such as deleting a scene, changing the media in a scene or changing the voiceover, or swap stock clips for your own uploads. InVideo says its library holds more than 16 million stock media. It suits creators who want a publishable first draft fast rather than a presenter on screen.",
+  "pros": ["A whole video drafted from one prompt", "Edit with plain-language commands instead of a timeline", "Large stock library, with your own media as an option"],
+  "cons": ["Generation uses credits, and unused credits don't roll over to the next month (per InVideo)", "Stock-based videos need your own touch to avoid a generic look"]},
 ],
 "how_to_choose": """<ul>
 <li><strong>Do you want a person on screen without filming?</strong> Synthesia for business, HeyGen for personal branding.</li>
 <li><strong>Creative or ad footage?</strong> Runway.</li>
 <li><strong>Already filming?</strong> Descript.</li>
+<li><strong>No camera, no presenter, and you want a full draft fast?</strong> InVideo AI.</li>
 </ul>""",
 "faq": [
  ("What is the best AI video generator for beginners?", "HeyGen and Descript are among the easiest to start with: HeyGen turns a script into an avatar video in minutes, and Descript lets you edit your own footage as easily as a document."),
@@ -1035,6 +1042,7 @@ ARTICLES = [
 <li><strong>You film yourself and editing eats your week?</strong> Start with Descript.</li>
 <li><strong>Your channel is narrated, or you want to reach other languages?</strong> ElevenLabs (compare it with Murf in our <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf</a> pairing).</li>
 <li><strong>You don't want to be on camera but need a presenter?</strong> Synthesia, or HeyGen for a more personal style.</li>
+<li><strong>You want a faceless video drafted from one prompt?</strong> InVideo AI writes the script and assembles stock footage, voiceover and subtitles: see it in our <a href="/best-ai-video-generators.html">AI video generators</a> guide.</li>
 <li><strong>You're stuck on ideas and descriptions?</strong> Rytr's free plan is enough to start.</li>
 <li><strong>Keep your voice.</strong> Viewers subscribe to a person or a point of view; use AI to save time on the steps, not to replace what makes the channel yours.</li>
 </ul>""",

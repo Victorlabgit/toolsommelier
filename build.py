@@ -101,6 +101,7 @@ LINKS = {
     "Colossyan":   {"url": "https://www.colossyan.com", "aff": False},
     "D-ID":        {"url": "https://www.d-id.com",    "aff": False},
     "Runway":      {"url": "https://runwayml.com",    "aff": False},
+    "InVideo AI":  {"url": "https://invideo.sjv.io/m4YLj1", "aff": True},
     "Otter.ai":    {"url": "https://otter.ai",        "aff": False},
     "Fireflies.ai":{"url": "https://fireflies.ai/?fpr=toolsommelier", "aff": True},
     "Fathom":      {"url": "https://www.fathom.ai",   "aff": False},

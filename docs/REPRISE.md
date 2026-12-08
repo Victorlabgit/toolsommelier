@@ -12,8 +12,8 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 - Search Console et Bing Webmaster vérifiés, sitemap envoyé. Trafic encore très faible (lancement novembre 2026).
 
 ## Affiliations
-- Actives (LINKS `"aff": True`) : ElevenLabs, Synthesia (`?via=toolsommelier`, Rewardful), Fireflies.ai (`?fpr=toolsommelier`, FirstPromoter), tl;dv (Cello), Rytr (`?via=toolsommelier`, Rewardful, email confirmé le 29/11).
-- InVideo AI : accepté le 03/12/2026 (Impact), lien à copier dans Impact et à intégrer (Séance PC).
+- Actives (LINKS `"aff": True`) : ElevenLabs, Murf AI, InVideo AI, Synthesia (`?via=toolsommelier`, Rewardful), Fireflies.ai (`?fpr=toolsommelier`, FirstPromoter), tl;dv (Cello), Rytr (`?via=toolsommelier`, Rewardful, email confirmé le 29/11).
+- InVideo AI : accepté le 03/12/2026 (Impact) ; lien https://invideo.sjv.io/m4YLj1 en ligne le 08/12 (pick du guide best-ai-video-generators + mention dans best-ai-tools-for-youtube-creators).
 - En attente : Speechify (formulaire, réponse par email).
 - Refusés / fermés : VEED (29/11, critère 1 000 pages vues/mois ; recandidater plus tard), Pictory, Writesonic, réseau PartnerStack (27/11), Jasper (pas de programme public).
 - Murf AI : accepté le 02/12/2026 (PartnerStack), lien get.murf.ai en ligne. Descript : toujours via PartnerStack, recandidater au réseau à partir du 11/12/2026 (corriger le nom d'équipe « rThe Tool Sommelier »).
