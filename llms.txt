@@ -25,6 +25,7 @@
 - [The best AI tools for YouTube creators, paired to each step of a video](https://toolsommelier.com/best-ai-tools-for-youtube-creators.html): The best AI tools for YouTube creators compared: Descript, ElevenLabs, Synthesia and Rytr for editing, voiceovers, faceless videos, ideas and descriptions.
 - [The best AI automation tools, paired to how technical you are](https://toolsommelier.com/best-ai-automation-tools.html): The best AI automation tools compared: Zapier, Make, n8n and Pabbly Connect. Free plans, how each counts usage, AI agents and who each one suits best.
 - [The best AI video translation tools, paired to the video you need to localize](https://toolsommelier.com/best-ai-video-translation-tools.html): The best AI video translation tools compared: HeyGen, ElevenLabs, Rask AI and Synthesia for dubbing, voice cloning, lip sync and multilingual training videos.
+- [The best AI tools for podcasters, paired to each step of an episode](https://toolsommelier.com/best-ai-tools-for-podcasters.html): The best AI tools for podcasters compared: Descript, Riverside, Async (formerly Podcastle) and ElevenLabs for recording, editing, clean audio and dubbing.
 
 ## Journal (quick answers)
 - [How to make a video with InVideo AI, step by step](https://toolsommelier.com/blog/how-to-make-a-video-with-invideo-ai.html): How to make a video with InVideo AI: write a prompt or paste a script, pick the settings, edit with the Magic Box, then export. Credits, rights and limits.

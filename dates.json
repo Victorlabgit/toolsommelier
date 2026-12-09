@@ -14,6 +14,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "best-ai-tools-for-podcasters": {
+  "hash": "b6cec16aca28",
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "best-ai-tools-for-youtube-creators": {
   "hash": "b102bafe00fa",
   "modified": "2026-12-08",
@@ -157,6 +162,9 @@
  },
  "og:best-ai-seo-content-tools": {
   "sig": "09e82589e6"
+ },
+ "og:best-ai-tools-for-podcasters": {
+  "sig": "0ff70ee666"
  },
  "og:best-ai-tools-for-youtube-creators": {
   "sig": "679e612d81"
