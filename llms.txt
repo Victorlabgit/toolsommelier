@@ -27,6 +27,7 @@
 - [The best AI video translation tools, paired to the video you need to localize](https://toolsommelier.com/best-ai-video-translation-tools.html): The best AI video translation tools compared: HeyGen, ElevenLabs, Rask AI and Synthesia for dubbing, voice cloning, lip sync and multilingual training videos.
 
 ## Journal (quick answers)
+- [How to make a video with InVideo AI, step by step](https://toolsommelier.com/blog/how-to-make-a-video-with-invideo-ai.html): How to make a video with InVideo AI: write a prompt or paste a script, pick the settings, edit with the Magic Box, then export. Credits, rights and limits.
 - [How to dub a video with ElevenLabs, step by step](https://toolsommelier.com/blog/how-to-dub-a-video-with-elevenlabs.html): How to dub a video with ElevenLabs: upload or paste a link, pick languages, check the cost, then edit and export. Limits, watermark and what it can't do.
 - [Is tl;dv GDPR compliant? Where your meeting data goes](https://toolsommelier.com/blog/is-tldv-gdpr-compliant.html): Is tl;dv GDPR compliant? What its official security and privacy pages say about EU storage, AI processing, retention and asking participants for consent.
 - [How to turn a PowerPoint into a video with Synthesia](https://toolsommelier.com/blog/synthesia-powerpoint-to-video.html): How to turn PowerPoint into video with Synthesia: the import steps, what carries over (speaker notes, fonts, tables), the file limits and what gets lost.

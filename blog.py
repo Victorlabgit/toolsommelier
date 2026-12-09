@@ -21,6 +21,62 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-make-a-video-with-invideo-ai",
+"title": "How to Make a Video With InVideo AI: Step by Step",
+"h1": "How to make a video with InVideo AI, step by step",
+"description": "How to make a video with InVideo AI: write a prompt or paste a script, pick the settings, edit with the Magic Box, then export. Credits, rights and limits.",
+"date": "2026-12-09",
+"category": "Video",
+"read": 5,
+"guide": "best-ai-video-generators",
+"tools": ["InVideo AI", "Synthesia", "ElevenLabs"],
+"answer": "<p>To make a video with InVideo AI, describe your video in a prompt (or choose \"Use my script\" and paste your own text), pick the media, music, subtitles and language, then generate. You refine the draft by typing commands in the Magic Box or editing the script, media and voice, and finally export and download it. Exports and edits use no credits, per InVideo; generation does.</p>",
+"body": """
+<p>InVideo AI is built for one job: turning an idea or a script into a finished video without filming anything. If you want to make a video with InVideo AI for YouTube, social media or a product explainer, here is the workflow as InVideo's own help center describes it in December 2026, from the first prompt to the download, with what it costs in credits and where it falls short. We describe the documented workflow; we did not run a test of our own for this article.</p>
+
+<h2>Step 1: start from a prompt or from your own script</h2>
+<p>Open {{tool:InVideo AI}} and you have two ways in. You can describe the video you want in a prompt: the topic, the platform, the length and the tone. Or, on the prompt page, you can select <strong>Use my script</strong> and paste a script you wrote yourself. InVideo's help center also says you can add the line "Create a video using exactly this script:" in front of your text in any prompt, so the wording is kept as written.</p>
+<p>If you already have a script, the second route gives you more control: InVideo AI then works on the visuals, voice and subtitles rather than rewriting your words.</p>
+
+<h2>Step 2: choose the settings, then generate</h2>
+<p>Before generating, InVideo lets you choose the media type, background music, subtitle style, language and other details, then you click <strong>Proceed</strong>. You can also name a voice in your prompt or pick one under Settings, Voice Actors. The help center lists many accents, from several American and British voices to French, Spanish, Japanese, Korean and Brazilian Portuguese ones, and notes that you cannot play a voice before the video is generated.</p>
+<p>InVideo also has an assistant it calls Agent Two for workflows such as Explainer or Script to Video: instead of generating everything at once, the agent talks with you while it builds the video. For generative media, the help center says the credit cost appears in the settings panel after you enter a prompt and before anything is spent.</p>
+
+<h2>Step 3: edit the draft with the Magic Box and the editor</h2>
+<p>The first draft is rarely the final one. Click <strong>Edit &amp; Download</strong> to leave Theatre mode and reveal the Magic Box, a text field where you type changes in plain English. InVideo's examples include "Change the aspect ratio to Landscape" or "Portrait" (16:9 and 9:16 also work), replacing the media in a given scene, or switching the voiceover to another voice.</p>
+<p>For finer control, the Edit menu gives you three tools:</p>
+<ul>
+<li><strong>Script:</strong> each sentence is a segment you can split, merge, delete or pad with a pause, with a Reset button to undo your changes.</li>
+<li><strong>Media:</strong> cycle through stock suggestions, search the stock libraries, upload your own clips and images, or generate new media from a text prompt.</li>
+<li><strong>Remix:</strong> change or animate an AI-generated image or clip by describing the change; this uses credits, more for longer media.</li>
+</ul>
+
+<h2>Step 4: export and download</h2>
+<p>When you are happy with the cut, export it. Exported videos are listed in the <strong>You</strong> section of the left-hand panel: select one and click <strong>Download</strong> to save it to your device. Per InVideo's help center, exporting or downloading uses no credits, and paid stock that shows an InVideo stock mark on the timeline is rendered clean at export.</p>
+
+<h2>Credits, plans and rights</h2>
+<p>InVideo says credits pay for generation, transcripts and paid stock (images, video, voice and music), while timeline edits and exports are free. Credits on an active plan reset monthly and unused credits do not roll over. The pricing page currently lists Starter, Plus and Max plans; older help articles describe a free plan with a weekly allowance and watermarked exports, so check what is on offer in your region before you start. We do not quote prices because they change: see the {{tool:InVideo AI|official InVideo pricing page}}.</p>
+<p>On rights, InVideo's licensing page says you can use the videos you make, including for commercial work, under its terms of service, and its help center says videos featuring InVideo AI avatars can be monetized on any platform.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Stock-based looks.</strong> Videos assembled from stock footage can feel generic; plan to swap scenes for your own uploads.</li>
+<li><strong>Credits run out.</strong> Heavy use of generative clips or remixes eats credits fast, and they do not carry over.</li>
+<li><strong>Not a presenter tool.</strong> If you need a consistent on-screen presenter for training videos, {{tool:Synthesia}} is a better pairing; see <a href="/blog/synthesia-powerpoint-to-video.html">how to turn PowerPoint into video with Synthesia</a>.</li>
+<li><strong>Voice depth.</strong> For a narration you will reuse across many videos, a dedicated voice tool such as {{tool:ElevenLabs}} gives more control; see <a href="/blog/how-to-dub-a-video-with-elevenlabs.html">how to dub a video with ElevenLabs</a>.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>Start with your own short script and the "Use my script" option: it keeps your voice and shows you how InVideo chooses visuals before you rely on it for whole videos. To see how InVideo AI compares with presenter-led and generative tools, read our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a>, and if you are weighing avatar tools instead, our <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a> pairing covers the two leaders. The <a href="/best-ai-video-generators.html">AI video generators comparison</a> also links each tool's official pricing page.</p>
+""",
+"faq": [
+("Can InVideo AI use my own script?", "Yes. On the prompt page, select \"Use my script\" and paste your text, or start a prompt with \"Create a video using exactly this script:\" followed by your script, per InVideo's help center."),
+("Does exporting a video use InVideo credits?", "No. InVideo says exporting or downloading content uses no credits, and neither do edits on the timeline. Generation, transcripts and paid stock use credits."),
+("Can I change a video to vertical for Shorts or Reels?", "Yes. Open the Magic Box after clicking Edit & Download and type a command such as \"Change the aspect ratio to Portrait\" or 9:16; InVideo regenerates the video in that format."),
+("Can I use InVideo AI videos commercially?", "InVideo's licensing page says you can use the videos you make, including for commercial work, under its terms of service. Check the terms and your plan before publishing client or monetized work."),
+],
+},
+{
 "slug": "how-to-dub-a-video-with-elevenlabs",
 "title": "How to Dub a Video With ElevenLabs: Step by Step",
 "h1": "How to dub a video with ElevenLabs, step by step",
