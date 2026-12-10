@@ -768,6 +768,57 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "invideo-vs-pictory",
+"category": "Head-to-head",
+"title": "InVideo AI vs Pictory: Which AI Video Maker?",
+"h1": "InVideo AI vs Pictory: prompt-to-video or script-to-video?",
+"description": "InVideo AI vs Pictory compared on free options, starting points, editing, AI voices, translation, video length and exports, so you pick the right video maker.",
+"read": 6,
+"intro": """<p>InVideo AI and Pictory both turn words into a finished video without filming: you give them an idea or a text, and they assemble scenes from stock footage, add a voiceover, music and captions. Both now have an AI agent that plans the video with you, both translate videos into other languages, and both offer voice cloning.</p>
+<p>They start from different places, though. InVideo AI is built around a prompt: per InVideo, you describe the video, then edit the draft by typing commands in plain English, with credits paying for generation and generative video models. Pictory is built around existing content: per Pictory, it turns a script, a blog URL, a PowerPoint deck or an audio recording into a video scene by scene, and lets you edit a recording by editing its transcript.</p>""",
+"verdict": """<p><strong>Choose InVideo AI</strong> if you start from an idea rather than a finished text, want a full first draft from one prompt, and like editing by typing commands, including generative clips and 4K exports on higher plans.</p>
+<p><strong>Choose Pictory</strong> if you already have the words, a blog post, a slide deck or a podcast, and want to repurpose it into videos line by line, or to trim long recordings by editing the transcript.</p>""",
+"picks": [
+ {"tool": "InVideo AI", "label": "Pick for prompt-to-video", "best_for": "Creators who want a whole video drafted from an idea", "free": "Plans differ by region: check the official pricing page",
+  "note": "Quick and generous, poured straight from the idea.",
+  "body": "InVideo AI drafts a full video from a prompt (or from your own script with \"Use my script\"): script, stock visuals, voiceover, subtitles and music, per InVideo's help center. You refine it in the Magic Box with commands such as changing the aspect ratio, swapping the media in a scene or changing the voice. Its pricing page lists Starter, Plus and Max plans with monthly credits per seat, premium stock footage and generative video models, with more models and guest seats on Plus and Max. InVideo says credits pay for generation, transcripts and paid stock, while timeline edits and exports are free, and plan credits do not roll over. Its dubbing page says you can translate videos into 50+ languages and clone your own voice.",
+  "pros": ["A complete first draft from one prompt", "Edit with plain-language commands", "Exports and timeline edits use no credits (per InVideo)"],
+  "cons": ["Generation and paid stock use credits, which reset monthly", "Stock-based drafts need your own touch to avoid a generic look"]},
+ {"tool": "Pictory", "label": "Pick for repurposing content", "best_for": "Marketers and educators turning scripts, articles, slides or podcasts into videos", "free": "No free plan; 14-day free trial (per Pictory)",
+  "note": "A careful blend, made from what is already in your cellar.",
+  "body": "Pictory gives every line of a pasted script its own scene, visual, voice and captions, per Pictory, and also converts blog URLs, PowerPoint decks and audio files into videos. Its AI video agent drafts the script and scenes for you to review, and you can edit a recording by editing its transcript. Pictory cites 170+ voices in 29+ languages and translation of one video into 18 languages. Its pricing page lists Starter, Professional, Teams and Enterprise plans: paid plans export in 1080p without the Pictory watermark, script or URL videos run up to 30 minutes, Professional adds voice cloning and custom avatars, and Enterprise adds SSO and SCORM export. The API is sold separately.",
+  "pros": ["Starts from text you already have: scripts, URLs, slides, audio", "Edit video by editing the transcript", "Licensed stock, music and voiceovers included (per Pictory)"],
+  "cons": ["No free plan, only a 14-day trial with a watermark and 720p exports", "Script and URL videos capped at 30 minutes on paid plans"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>InVideo AI</th><th>Pictory</th></tr>
+<tr><td>Core strength</td><td>A full video drafted from a prompt</td><td>Videos built from existing scripts, articles, slides or audio</td></tr>
+<tr><td>Starting points</td><td>Prompt, or your own script (per InVideo)</td><td>Script, blog URL, PowerPoint, audio, or a one-line idea (per Pictory)</td></tr>
+<tr><td>Editing</td><td>Magic Box text commands plus script, media and remix tools</td><td>Scene editor and transcript-based video editing</td></tr>
+<tr><td>Voices and translation</td><td>Translation into 50+ languages and voice cloning (per InVideo)</td><td>170+ voices in 29+ languages, translation into 18 languages; voice cloning from Professional (per Pictory)</td></tr>
+<tr><td>Exports</td><td>Exports use no credits; 4K export listed on the pricing page</td><td>1080p on paid plans, 720p with watermark on the trial</td></tr>
+<tr><td>Free option</td><td>Plans differ by region: check InVideo's pricing page</td><td>14-day free trial, no free plan</td></tr>
+</table></div>
+<p class="small-note">Sources: InVideo's official pricing page, help center and AI dubbing page; Pictory's official home and pricing pages. Plans and limits change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>A faceless YouTube or social video from a topic idea:</strong> InVideo AI, which drafts script, visuals and voice from one prompt.</li>
+<li><strong>Turning each new blog post into a short video:</strong> Pictory, which converts a URL into scenes.</li>
+<li><strong>A training video from an existing slide deck:</strong> Pictory, with PowerPoint to video and SCORM export on Enterprise.</li>
+<li><strong>Quick vertical versions for Shorts or Reels:</strong> InVideo AI, where a Magic Box command changes the aspect ratio.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>do you have the words already?</strong> If you start from an idea and want the tool to write and assemble the video, start with InVideo AI. If you already have a script, article, deck or recording to repurpose, start with Pictory. Make the same one-minute video in each (Pictory's 14-day trial, InVideo's current offer in your region) and compare the drafts, then check the current limits on each official pricing page.</p>
+<p>Comparing more tools? Our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a> also covers Synthesia, HeyGen, Runway and Descript. Prefer a presenter on screen? Read <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a>, and see <a href="/blog/how-to-make-a-video-with-invideo-ai.html">how to make a video with InVideo AI, step by step</a>.</p>""",
+"faq": [
+ ("Is InVideo AI better than Pictory?", "Neither is better overall. InVideo AI suits people who start from an idea and want a whole draft from a prompt; Pictory suits people who repurpose scripts, articles, slides or podcasts into videos."),
+ ("Does Pictory have a free plan?", "No. Per its pricing page, Pictory offers a 14-day free trial with a watermark, 720p exports and a few short videos; paid plans remove the watermark and export in 1080p."),
+ ("Can InVideo AI or Pictory clone my voice?", "Both say so. InVideo's dubbing page says you can clone your own voice; Pictory lists voice cloning from its Professional plan."),
+ ("Can I turn a blog post into a video with InVideo AI or Pictory?", "Pictory has a dedicated URL-to-video feature that converts a web page into scenes. With InVideo AI, you can paste your text with \"Use my script\" and it builds the visuals around it."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",

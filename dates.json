@@ -149,6 +149,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "invideo-vs-pictory": {
+  "hash": "47feb145459a",
+  "modified": "2026-12-10",
+  "published": "2026-12-10"
+ },
  "jasper-vs-rytr": {
   "hash": "07ba6cc2d968",
   "modified": "2026-11-28",
@@ -254,6 +259,9 @@
  },
  "og:home": {
   "sig": "a1ab562594"
+ },
+ "og:invideo-vs-pictory": {
+  "sig": "595d01b39c"
  },
  "og:jasper-vs-rytr": {
   "sig": "7cb5d7afb4"
