@@ -21,6 +21,67 @@ Fields:
 
 POSTS = [
 {
+"slug": "rytr-chrome-extension",
+"title": "Rytr Chrome Extension: What It Does and How to Use It",
+"h1": "The Rytr Chrome extension: what it does and how to use it",
+"description": "The Rytr Chrome extension explained: writing in Gmail, Slack and LinkedIn, the side panel, smart capture, per-site controls, privacy and who it is not for.",
+"date": "2026-12-10",
+"category": "Writing",
+"read": 5,
+"guide": "best-ai-writing-tools",
+"tools": ["Rytr", "Grammarly", "Jasper"],
+"answer": "<p>The Rytr Chrome extension brings Rytr's AI into the pages where you already write: it drafts and rewrites emails and messages in your tone, and in Gmail, Slack and LinkedIn it shows who you are talking to and a reply ready to review. You install it from the Chrome Web Store, sign in with a Rytr account, and turn it on or pause it site by site.</p>",
+"body": """
+<p>The Rytr Chrome extension is how most people use Rytr day to day: instead of copying text back and forth from the web app, the assistant sits in a side panel next to Gmail, Slack, LinkedIn or any other page. Rytr has also moved beyond pure copywriting toward what it calls a relationship assistant, and the extension is where both sides meet. Here is what it does and how to set it up, based on Rytr's product pages and its Chrome Web Store listing in December 2026. We describe the documented features; we did not run a test of our own for this article.</p>
+
+<h2>What the Rytr Chrome extension does</h2>
+<p>The Chrome Web Store listing, published by rytr.me, describes the extension as "Rytr — AI Writing &amp; Relationship Assistant". It lists these jobs:</p>
+<ul>
+<li><strong>Write and rewrite</strong> emails, messages and other content, and adjust their tone and language.</li>
+<li><strong>Thread context in Gmail and Slack:</strong> per Rytr's extension page, you see who you are talking to, what you promised and a reply ready to review.</li>
+<li><strong>Relationship context on LinkedIn:</strong> details about the people on supported profiles while you browse.</li>
+<li><strong>Post replies:</strong> drafts of replies to LinkedIn or X posts, which you add yourself.</li>
+<li><strong>Smart capture:</strong> hover to outline any part of a page, click to capture it, or press Esc to cancel; Rytr can then draft that person as a relationship.</li>
+<li><strong>A side panel</strong> that opens alongside the page you are viewing, redesigned in the latest version.</li>
+</ul>
+<p>If you trained Rytr on your writing with its My Voice feature, Rytr says the extension helps you write in that tone "wherever you write".</p>
+
+<h2>How to install and set it up</h2>
+<ol>
+<li><strong>Install it from the Chrome Web Store.</strong> The listing asks for Chrome 140 or later; it names no other browser.</li>
+<li><strong>Sign in with your Rytr account.</strong> An account is required. If you do not have one, {{tool:Rytr}} offers a Free plan that it calls "free forever".</li>
+<li><strong>Choose where it runs.</strong> Rytr's extension page says you can turn Rytr on or pause it for each site, and choose where it looks for people.</li>
+<li><strong>Work as usual.</strong> Open Gmail, Slack or LinkedIn and the context and drafts appear as you go; open the side panel on other pages to write or capture.</li>
+</ol>
+
+<h2>How to write with it in Gmail, Slack and LinkedIn</h2>
+<p>In a Gmail or Slack thread, Rytr shows the context it has on the person and proposes a reply. You review and edit it before anything goes out: Rytr's page says "Nothing posts or sends on its own." On LinkedIn and X, the extension drafts replies to posts, and again you decide whether to use them. For any other text, from a product description to a quick note, ask the side panel to draft it or to rewrite what you wrote in another tone or language.</p>
+<p>A tip from Rytr's own setup: before relying on the drafts, add a writing sample in My Voice so the replies sound like you, then keep the first few drafts short and edit them closely.</p>
+
+<h2>Plans, privacy and permissions</h2>
+<p>The extension listing says feature availability depends on your plan and connected services, and Rytr's pages do not state which plan includes which extension feature. Rytr's Free plan lists one connected source, 25 active relationships, 25 Engage actions a month and 3 person research runs; paid plans raise these limits. We do not quote prices because they change: see the {{tool:Rytr|official Rytr pricing page}}.</p>
+<p>On privacy, Rytr says nothing is saved or sent until you approve it, and nobody becomes a relationship until you say so. The Chrome Web Store disclosure says the extension handles personal communications, web history, user activity and website content, and that data is not sold outside approved use cases. Read that disclosure and Rytr's privacy policy before you enable it on a work account.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Chrome only, as documented.</strong> Rytr names the Chrome Web Store and Chrome 140+; no other browser is listed.</li>
+<li><strong>Not a grammar checker.</strong> If you mainly want spelling and grammar fixes in every text box, a tool like {{tool:Grammarly}} is a closer fit.</li>
+<li><strong>Not for brand teams.</strong> A team writing long marketing content in one brand voice is better served by a platform such as {{tool:Jasper}}; see our <a href="/jasper-vs-rytr.html">Jasper vs Rytr</a> pairing.</li>
+<li><strong>Not for strict data policies.</strong> An extension that reads your inbox, Slack and browsing may not be allowed by your employer's IT rules.</li>
+<li><strong>Plan-dependent features.</strong> Relationship and research features are capped on the Free plan.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>The extension suits freelancers, founders and salespeople who write many short messages and follow-ups across Gmail, Slack and LinkedIn. Start on the Free plan, enable it on one site, and see whether the drafts save you time. For what else Rytr does, read <a href="/blog/what-is-rytr-used-for.html">what is Rytr used for?</a> and <a href="/blog/does-rytr-have-a-plagiarism-checker.html">does Rytr have a plagiarism checker?</a> To compare it with other assistants, our <a href="/best-ai-writing-tools.html">guide to the best AI writing tools</a> pairs each tool with a kind of writing, and the <a href="/best-ai-writing-tools.html">AI writing tools comparison</a> links each official pricing page.</p>
+""",
+"faq": [
+("Is the Rytr Chrome extension free?", "The extension needs a Rytr account, and Rytr has a Free plan it calls free forever. The listing says features depend on your plan and connected services, so the Free plan's limits (for example 25 active relationships) apply."),
+("Where does the Rytr extension work?", "Rytr names Gmail, Slack and LinkedIn for context and replies, LinkedIn and X for post replies, and any page for smart capture and the side panel."),
+("Does the Rytr extension send messages on its own?", "No. Rytr says nothing posts or sends on its own and nothing is saved or sent until you approve it."),
+("Does the Rytr extension work in Firefox or Safari?", "Rytr only documents a Chrome Web Store version that requires Chrome 140 or later; check Rytr's site for any other browser before installing."),
+],
+},
+{
 "slug": "how-to-make-a-video-with-invideo-ai",
 "title": "How to Make a Video With InVideo AI: Step by Step",
 "h1": "How to make a video with InVideo AI, step by step",
