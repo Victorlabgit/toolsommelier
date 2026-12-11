@@ -49,6 +49,11 @@
   "modified": "2026-11-28",
   "published": "2026-11-26"
  },
+ "best-synthesia-alternatives": {
+  "hash": "be023aee2d4f",
+  "modified": "2026-12-11",
+  "published": "2026-12-11"
+ },
  "blog/can-you-use-elevenlabs-commercially": {
   "hash": "775b7f45f502",
   "modified": "2026-11-27",
@@ -198,6 +203,9 @@
  },
  "og:best-ai-writing-tools": {
   "sig": "d6c1543f49"
+ },
+ "og:best-synthesia-alternatives": {
+  "sig": "0dd7b9d063"
  },
  "og:blog": {
   "sig": "8de201c8b6"

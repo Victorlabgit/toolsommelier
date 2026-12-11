@@ -100,6 +100,7 @@ LINKS = {
     "Rask AI":     {"url": "https://www.rask.ai",     "aff": False},
     "Colossyan":   {"url": "https://www.colossyan.com", "aff": False},
     "D-ID":        {"url": "https://www.d-id.com",    "aff": False},
+    "Elai.io":     {"url": "https://elai.io",         "aff": False},
     "Runway":      {"url": "https://runwayml.com",    "aff": False},
     "InVideo AI":  {"url": "https://invideo.sjv.io/m4YLj1", "aff": True},
     "Pictory":     {"url": "https://pictory.ai",      "aff": False},
