@@ -29,6 +29,7 @@
 - [The best AI tools for podcasters, paired to each step of an episode](https://toolsommelier.com/best-ai-tools-for-podcasters.html): The best AI tools for podcasters compared: Descript, Riverside, Async (formerly Podcastle) and ElevenLabs for recording, editing, clean audio and dubbing.
 
 ## Journal (quick answers)
+- [How to use tl;dv with Google Meet: setup, recording and tips](https://toolsommelier.com/blog/how-to-use-tldv-with-google-meet.html): How to use tl;dv with Google Meet: auto-record from your calendar or start a recording with the Chrome extension, admit the notetaker, highlight and share.
 - [The Rytr Chrome extension: what it does and how to use it](https://toolsommelier.com/blog/rytr-chrome-extension.html): The Rytr Chrome extension explained: writing in Gmail, Slack and LinkedIn, the side panel, smart capture, per-site controls, privacy and who it is not for.
 - [How to make a video with InVideo AI, step by step](https://toolsommelier.com/blog/how-to-make-a-video-with-invideo-ai.html): How to make a video with InVideo AI: write a prompt or paste a script, pick the settings, edit with the Magic Box, then export. Credits, rights and limits.
 - [How to dub a video with ElevenLabs, step by step](https://toolsommelier.com/blog/how-to-dub-a-video-with-elevenlabs.html): How to dub a video with ElevenLabs: upload or paste a link, pick languages, check the cost, then edit and export. Limits, watermark and what it can't do.

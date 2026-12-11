@@ -21,6 +21,61 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-use-tldv-with-google-meet",
+"title": "How to Use tl;dv With Google Meet: Setup and Tips",
+"h1": "How to use tl;dv with Google Meet: setup, recording and tips",
+"description": "How to use tl;dv with Google Meet: auto-record from your calendar or start a recording with the Chrome extension, admit the notetaker, highlight and share.",
+"date": "2026-12-11",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["tl;dv", "Fireflies.ai", "Fathom"],
+"answer": "<p>To use tl;dv with Google Meet, sign in to tl;dv with your Google account and turn on auto-record in your preferences, so its notetaker bot asks to join the meetings on your calendar. To record a single call instead, install the tl;dv Chrome extension and click the tl;dv button in Meet, or paste the Meet link into \"Record now\". Either way, the bot must be admitted to the call, or nothing is recorded.</p>",
+"body": """
+<p>tl;dv started life as a Google Meet recorder, and Meet is still where it is easiest to set up. If you want to use tl;dv with Google Meet to record, transcribe and summarize your calls, there are two routes: automatic recording from your calendar, or a manual start from the Chrome extension. Here is how each works, based on tl;dv's help center in December 2026, plus the one Google Meet quirk that causes most missed recordings. We describe the documented workflow; we did not run a test of our own for this article.</p>
+
+<h2>Step 1: sign in with Google so your calendar is connected</h2>
+<p>Create an account on {{tool:tl;dv}} with the Google account you use for Meet. tl;dv's help center says it connects to your Google calendar automatically when you log in with Google (or to your Outlook calendar when you log in with Microsoft), so it can see your upcoming meetings without extra setup. A calendar connection is required for auto-recording; manual recording only needs the extension.</p>
+
+<h2>Step 2: turn on auto-record (the recommended route)</h2>
+<p>tl;dv calls auto-recording "the simplest and most reliable way" to record Google Meet calls. Open your personal preferences, find <strong>Auto-record calendar events</strong> in the Automations section, and choose:</p>
+<ul>
+<li><strong>All meetings:</strong> all your internal and external meetings, even ones you do not attend.</li>
+<li><strong>Selected meetings:</strong> conditions you define, such as internal or external meetings, meetings you join, keywords in the title, or specific participant emails or domains.</li>
+<li><strong>No meetings:</strong> auto-recording off.</li>
+</ul>
+<p>Two details from tl;dv's documentation are worth knowing. The "I join" condition, which records only meetings you attend, currently works only with Google Meet. And if you signed up with a public address such as Gmail or Outlook.com, you cannot use the internal or external meeting conditions, because they rely on your company's email domain. The same setting also applies to Zoom and Teams meetings on your calendar.</p>
+
+<h2>Step 3: or record one meeting manually with the Chrome extension</h2>
+<p>If you only want to record some calls, install the tl;dv Chrome extension from the Chrome Web Store and pin it next to the address bar. tl;dv says it also works in Brave, Vivaldi, Opera and other browsers that accept Chrome extensions. In a Google Meet, a tl;dv button then appears next to the call controls: click it to invite the bot and start recording.</p>
+<p>No extension handy? From your tl;dv homepage, click <strong>Record now</strong>, paste the URL of the Google Meet, and tl;dv sends its bot to that meeting.</p>
+
+<h2>Step 4: admit the notetaker, or nothing is recorded</h2>
+<p>This is where most recordings fail. tl;dv's bot is an external participant, so it has to be let in: the help center is explicit that if the bot cannot join, the meeting will not be recorded, and that even with auto-record on, the bot still asks to join. When it waits in the lobby, the extension shows an <strong>Admit and Record</strong> button.</p>
+<p>tl;dv also warns about a Google Meet change: during a gradual rollout, Meet can flag external participants such as tl;dv in red as a potential security risk and show only a <strong>Deny</strong> button. To let it in, click the three dots next to the bot and select <strong>Admit</strong>. Clicking Deny by reflex blocks the recording.</p>
+
+<h2>Step 5: highlight, stop and share</h2>
+<p>While recording, click the pin icon to highlight important moments; tl;dv timestamps these notes and keeps them with the recording. The tl;dv panel also lets you stop and save the recording while the meeting goes on, change who automatically receives the recording link, or collapse the interface. Per tl;dv, automatic AI summaries of every meeting need the Pro plan; see <a href="/blog/is-tldv-free.html">is tl;dv free?</a> for what the free plan covers. In your preferences you can also have tl;dv email the meeting notes and recording link to invitees at the end of each meeting, and set the transcript language (tl;dv transcribes what is spoken and does not translate it).</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>A visible bot.</strong> Everyone sees the notetaker join, and the host must admit it. If that feels awkward with some clients, tl;dv's desktop app records without a bot, but it is documented for Zoom and Teams rather than Meet.</li>
+<li><strong>Consent is your job.</strong> Tell people they are being recorded. tl;dv offers a consent request email as a GDPR add-on; see <a href="/blog/is-tldv-gdpr-compliant.html">is tl;dv GDPR compliant?</a></li>
+<li><strong>Not for teams that want notes deep in a CRM on a free plan.</strong> Integrations and full AI notes sit on paid plans; {{tool:Fireflies.ai}} and {{tool:Fathom}} are worth comparing on that point.</li>
+<li><strong>Not for calls where recording is off-limits,</strong> such as some HR, legal or medical conversations, whatever the tool.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>For a Google Workspace user, the best pairing is auto-record set to "Selected meetings" with the "I join" condition, plus the Chrome extension installed only to admit the bot quickly. To see how tl;dv compares with its closest rival, read our <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> pairing, and for the full field, our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>. If you also meet on Microsoft Teams, <a href="/blog/does-fireflies-work-with-microsoft-teams.html">our note on Fireflies and Teams</a> explains how bots join there, and the <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> links each official pricing page.</p>
+""",
+"faq": [
+("Does tl;dv work with Google Meet?", "Yes. tl;dv records, transcribes and summarizes Google Meet calls, either automatically from your Google calendar or manually with its Chrome extension or the \"Record now\" button."),
+("Do I need the Chrome extension to record Google Meet with tl;dv?", "No. With auto-record turned on, tl;dv sends its bot to the meetings on your calendar. tl;dv still suggests the extension because it lets you start a recording manually and admit the bot from the waiting room."),
+("Why didn't tl;dv record my Google Meet?", "Most often because the bot was not admitted. tl;dv says a meeting cannot be recorded if its bot cannot join, and Google Meet may flag it as a potential security risk with only a Deny button visible: use the three dots next to the bot and choose Admit."),
+("Can tl;dv record only the Meet calls I attend?", "Yes. In auto-record, choose Selected meetings and add the \"I join\" condition. tl;dv says this condition currently works only with Google Meet."),
+],
+},
+{
 "slug": "rytr-chrome-extension",
 "title": "Rytr Chrome Extension: What It Does and How to Use It",
 "h1": "The Rytr Chrome extension: what it does and how to use it",
