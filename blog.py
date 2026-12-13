@@ -21,6 +21,65 @@ Fields:
 
 POSTS = [
 {
+"slug": "is-elevenlabs-free",
+"title": "Is ElevenLabs Free? What the Free Plan Includes",
+"h1": "Is ElevenLabs free? What the free plan includes, and where it stops",
+"description": "Is ElevenLabs free? Yes, there is a free plan with monthly credits, but no voice cloning and no commercial use. What it includes, its limits and when to pay.",
+"date": "2026-12-13",
+"category": "Voice",
+"read": 5,
+"guide": "best-ai-voice-generators",
+"tools": ["ElevenLabs", "Murf AI", "Speechify"],
+"answer": "<p>Yes. ElevenLabs has a permanent free plan with a monthly allowance of credits that resets each month, and it covers text to speech, speech to text, sound effects and Voice Design. The limits: ElevenLabs says free-plan content can only be used non-commercially and with attribution, and voice cloning starts on the paid Starter plan.</p>",
+"body": """
+<p>ElevenLabs is often the first name people try when they want a realistic AI voice, so the question comes before anything else: is ElevenLabs free? Unlike some rivals that only offer a short trial, ElevenLabs has a real free plan that you can keep using month after month. It is a good place to taste the voices, but it has three firm limits that matter the moment you want to publish. Here is what ElevenLabs' own pricing page and documentation say, as of December 2026. We describe the official plan contents; we did not run a test of our own for this article.</p>
+
+<h2>What the ElevenLabs free plan includes</h2>
+<p>According to ElevenLabs' billing documentation, new signups are "automatically assigned to the free tier", so there is nothing to activate. The pricing page lists the free plan with:</p>
+<ul>
+<li><strong>A monthly allowance of credits.</strong> Credits are what every generation consumes; ElevenLabs says they used to be called "characters" and that they reset monthly. The pricing page shows the exact free allowance, which changes over time, so check it there.</li>
+<li><strong>Core tools:</strong> Text to Speech, Speech to Text, Sound Effects, Voice Design and Music, among others.</li>
+<li><strong>A few Studio projects,</strong> for longer pieces such as narration split into chapters.</li>
+<li><strong>Three custom voice slots</strong> for voices you create with Voice Design, per the billing documentation.</li>
+</ul>
+<p>For a first listen, that is plenty: you can paste your own script into {{tool:ElevenLabs}}, compare library voices and design a voice from a text prompt.</p>
+
+<h2>How far the free credits go</h2>
+<p>There is no fixed number of minutes. ElevenLabs explains that the credits a generation uses depend on your plan, the platform (web app or API), the product and the model you pick. A short test script costs little; a full audiobook chapter or a long video voiceover will use up a free allowance quickly. When you run out, you wait for the monthly reset or upgrade. ElevenLabs says you can upgrade at any time and that unused quota from your previous plan carries over to the new one.</p>
+
+<h2>Can you use the free plan commercially?</h2>
+<p>No. ElevenLabs' documentation says that on paid plans you "get commercial rights to use that content", while on the free plan "you can use the content non-commercially with attribution". In practice, a monetized YouTube channel, a client project or an ad needs a paid plan, and anything you share from the free plan should credit ElevenLabs. We go through the details, including how to credit it, in <a href="/blog/can-you-use-elevenlabs-commercially.html">can you use ElevenLabs commercially?</a></p>
+
+<h2>What needs a paid plan</h2>
+<p>The pricing page presents the first paid tier, Starter, as "everything in free, plus":</p>
+<ul>
+<li><strong>A commercial license</strong>, including commercial use of generated music.</li>
+<li><strong>Instant Voice Cloning.</strong> The billing documentation confirms that cloning requires the Starter tier or above, so you cannot clone your own voice for free. Our step-by-step on <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a> covers the paid route.</li>
+<li><strong>Dubbing Studio</strong>, for translating videos into other languages.</li>
+<li><strong>More credits and more Studio projects.</strong></li>
+</ul>
+<p>Higher tiers add more credits and features such as Professional Voice Cloning. We do not quote prices because they change; see the {{tool:ElevenLabs|official ElevenLabs pricing page}} for current plans.</p>
+
+<h2>Limits, and who the free plan is not for</h2>
+<ul>
+<li><strong>Not for anything you sell or monetize.</strong> The non-commercial rule rules out client work, ads and monetized channels.</li>
+<li><strong>Not for cloning your own voice.</strong> That starts on Starter.</li>
+<li><strong>Not for long-form production.</strong> A free monthly allowance suits tests and short clips, not a weekly podcast or a full course.</li>
+<li><strong>Not for publishing without credit.</strong> If attribution in your title or description is a problem, go paid.</li>
+</ul>
+<p>If you are comparing free options, Murf works differently: it offers a trial rather than a free plan, and the trial does not allow downloads (see <a href="/blog/is-murf-ai-free.html">is Murf AI free?</a>). Our <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf</a> comparison covers the paid plans side by side.</p>
+
+<h2>The sommelier's pairing</h2>
+<p>Treat the ElevenLabs free plan as a generous tasting flight: enough to know whether the voices suit your content, not enough to serve a full meal. If you are still choosing a voice tool, our guide to the <a href="/best-ai-voice-generators.html">best AI voice generators</a> compares ElevenLabs with {{tool:Murf AI}}, Descript and {{tool:Speechify}}, and explains which one fits which kind of project. Once you know you will publish, pick the paid plan that matches your monthly volume, and generate your final audio while subscribed. For more context on the whole category, the <a href="/best-ai-voice-generators.html">voice generator guide</a> is the place to start.</p>
+""",
+"faq": [
+("Is ElevenLabs free forever?", "ElevenLabs offers a free plan rather than a time-limited trial: new accounts are assigned to the free tier, and its credits reset every month. Plan contents can change, so check the official pricing page."),
+("Does the ElevenLabs free plan include dubbing?", "No. ElevenLabs' pricing page lists Dubbing Studio among the features the Starter plan adds on top of the free plan. Check the official pricing page, as plan contents change."),
+("Can I clone my voice on the free plan?", "No. ElevenLabs' documentation says voice cloning requires the Starter plan or above. The free plan includes three custom voice slots for Voice Design voices instead."),
+("Can I use ElevenLabs free audio on YouTube?", "Only non-commercially and with attribution. ElevenLabs says free-plan content can be used non-commercially with attribution, so a monetized channel needs a paid plan."),
+],
+},
+{
 "slug": "how-to-use-tldv-with-google-meet",
 "title": "How to Use tl;dv With Google Meet: Setup and Tips",
 "h1": "How to use tl;dv with Google Meet: setup, recording and tips",

@@ -89,6 +89,11 @@
   "modified": "2026-12-11",
   "published": "2026-12-11"
  },
+ "blog/is-elevenlabs-free": {
+  "hash": "103e3bb0dc56",
+  "modified": "2026-12-13",
+  "published": "2026-12-13"
+ },
  "blog/is-fireflies-ai-free": {
   "hash": "05174862ce23",
   "modified": "2026-11-26",
@@ -230,6 +235,9 @@
  },
  "og:blog-how-to-use-tldv-with-google-meet": {
   "sig": "841a7830f2"
+ },
+ "og:blog-is-elevenlabs-free": {
+  "sig": "377a3a6a76"
  },
  "og:blog-is-fireflies-ai-free": {
   "sig": "cf9bb8c2ee"
