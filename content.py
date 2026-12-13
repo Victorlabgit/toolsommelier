@@ -1352,4 +1352,116 @@ ARTICLES = [
  ("Is HeyGen better than Synthesia?", "Not overall. HeyGen is better for personal avatars, social formats and lip-synced translation; Synthesia is better for large companies producing multilingual training at scale."),
 ],
 },
+{
+"slug": "best-otter-ai-alternatives",
+"category": "Productivity",
+"title": "Best Otter.ai Alternatives (2026): 4 AI Note Takers",
+"h1": "The best Otter.ai alternatives, paired to the way you meet",
+"description": "The best Otter.ai alternatives compared: Fireflies.ai, tl;dv, Fathom and Notta for CRM notes, clips, free unlimited recording and multilingual transcription.",
+"read": 8,
+"intro": """<p>Looking for the best Otter.ai alternatives? Otter remains a reference for live transcription: you read the transcript as people speak, and its phone apps make it easy to record a class or an interview. But its free plan caps the length of each conversation, and its AI transcription covers a short list of languages. If your calls run long, happen in Italian or Portuguese, or need to land in a CRM, another note taker may be a better pairing.</p>
+<p>We built this guide from each vendor's official website, pricing page and help center, as of December 2026. We did not run tests of our own and we do not quote prices, because plans change often: check the official pages before you pay. For the wider field, including Otter itself, see our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a>; if you mostly transcribe recorded interviews rather than live calls, our <a href="/best-ai-transcription-software-for-interviews.html">transcription software guide</a> is a better fit.</p>""",
+"verdict": """<ul>
+<li><strong>Best overall alternative, for teams and sales calls:</strong> Fireflies.ai.</li>
+<li><strong>Best for video clips and multilingual teams:</strong> tl;dv.</li>
+<li><strong>Best free alternative:</strong> Fathom.</li>
+<li><strong>Best for transcription and translation across many languages:</strong> Notta.</li>
+</ul>""",
+"picks": [
+{
+"tool": "Fireflies.ai",
+"label": "Best overall alternative",
+"best_for": "Teams that want every call searchable and notes pushed into their CRM and project tools",
+"free": "Yes, with limited storage (per Fireflies)",
+"note": "Full-bodied and structured, built to age in your CRM.",
+"body": """Fireflies covers what most people use Otter for, then goes further after the call. It joins Zoom, Google Meet and Teams, records and transcribes, writes AI summaries, and keeps every meeting in a searchable archive. Its pricing page cites transcription in 100+ languages, against Otter's short list, and its paid plans add conversation intelligence for sales and customer teams. Integrations are its main strength: notes can flow automatically to CRMs, Slack and project tools. What you give up is Otter's live transcript; Fireflies notes arrive after the call. Our <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a> pairing compares them point by point, and <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> explains the free plan.""",
+"pros": [
+"Transcription in 100+ languages, per Fireflies",
+"Deep integrations with CRMs, Slack and project tools",
+"Conversation analytics for sales and customer teams"
+],
+"cons": [
+"No live transcript to follow during the call",
+"Free plan storage is capped"
+]
+},
+{
+"tool": "tl;dv",
+"label": "Best for clips and multilingual teams",
+"best_for": "Product, research and sales teams that share key moments from recorded calls",
+"free": "Yes, described as free forever (per tl;dv)",
+"note": "Lively and sparkling, best poured in short glasses.",
+"body": """tl;dv is built around the video recording rather than the transcript. It records Google Meet, Zoom and Teams calls, writes AI notes and lets you clip and share the exact moment a customer said something important. Its homepage cites AI summaries in 100+ languages, auto-detected, plus multi-meeting reports and sales coaching. Recording is flexible: a bot that joins the call, a desktop app that records without a bot, a Chrome extension and a mobile app. Paid plans add CRM updates for HubSpot, Salesforce and Pipedrive. It also avoids Otter's per-conversation cap on its free plan; see <a href="/blog/is-tldv-free.html">is tl;dv free?</a> and our <a href="/tldv-vs-otter.html">tl;dv vs Otter</a> pairing.""",
+"pros": [
+"Clips and highlights from the video recording",
+"AI summaries in 100+ languages, per tl;dv",
+"Bot, bot-free desktop app, extension and mobile app"
+],
+"cons": [
+"Automatic AI summaries of every meeting need a paid plan, per tl;dv",
+"Its bot must be admitted to each call"
+]
+},
+{
+"tool": "Fathom",
+"label": "Best free alternative",
+"best_for": "Solo users and small teams who want unlimited recordings without paying",
+"free": "Yes, described as free forever, with unlimited recordings and transcriptions (per Fathom)",
+"note": "Generous and easy-drinking, the house wine you pour every day.",
+"body": """If Otter's free limits are why you are leaving, start with Fathom. Its pricing page describes a free-forever plan with unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls, with a choice of bot capture or bot-free capture (in beta). It works with Zoom, Google Meet and Microsoft Teams. Paid tiers add advanced summaries and action items, a shared team workspace, Ask Fathom across team calls, and CRM field sync with coaching metrics on its Business plan. See how it stacks up in <a href="/fireflies-vs-fathom.html">Fireflies vs Fathom</a>.""",
+"pros": [
+"Unlimited recordings and transcriptions on the free plan, per Fathom",
+"Instant AI summaries, clips and search",
+"Bot or bot-free capture"
+],
+"cons": [
+"CRM field sync sits on its Business plan",
+"Advanced summaries and AI action items sit on paid plans"
+]
+},
+{
+"tool": "Notta",
+"label": "Best for transcription and translation",
+"best_for": "Multilingual users who transcribe calls, files and in-person conversations, and need translation",
+"free": "Yes, 120 transcription minutes a month, up to 3 minutes per conversation (per Notta)",
+"note": "Cosmopolitan and versatile, at home in any language.",
+"body": """Notta is the closest like-for-like replacement for Otter's all-round transcription, with a much longer language list: its site cites 58 languages. A Notta Bot can join your meetings, its desktop app records without a bot, a Chrome extension captures audio from any browser tab, and iOS and Android apps record in person. You can also upload audio and video files or YouTube links, and Notta offers real-time translation during meetings. Its pricing page shows how the plans scale: Pro raises transcription to longer recordings and adds transcript export and translation, while Business adds unlimited transcription, video recording of web meetings and CRM and Zapier integration. The free plan is a taster: Notta caps it at 3 minutes per conversation.""",
+"pros": [
+"58 languages cited, with real-time translation",
+"Bot, bot-free desktop app, Chrome extension and mobile apps",
+"File and YouTube link transcription"
+],
+"cons": [
+"Free plan capped at 3 minutes per conversation, per Notta",
+"Export, translation and integrations sit on paid plans"
+]
+}
+],
+"extra": [
+["When to stay with Otter",
+"""<p>Switching is not always the right move. Otter is still the better pairing if you want to read and highlight the transcript while the conversation is happening, or if you mostly record lectures and interviews on your phone. Per Otter's pricing page, its free Basic plan includes a monthly allowance of transcription minutes with a cap per conversation, and AI transcription covers English, Spanish, French, German, Japanese and Chinese. If those limits fit you, there is little reason to move. If you use Google Meet, our walkthrough on <a href="/blog/how-to-use-tldv-with-google-meet.html">how to use tl;dv with Google Meet</a> shows what a switch looks like in practice.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Core strength</th><th>Free option</th><th>Languages</th></tr>
+<tr><td>Fireflies.ai</td><td>Searchable archive, CRM integrations</td><td>Yes, storage capped</td><td>100+ (per Fireflies)</td></tr>
+<tr><td>tl;dv</td><td>Video clips, multi-meeting reports</td><td>Yes, free forever</td><td>AI summaries in 100+ (per tl;dv)</td></tr>
+<tr><td>Fathom</td><td>Unlimited free recordings and summaries</td><td>Yes, free forever</td><td>See Fathom's site</td></tr>
+<tr><td>Notta</td><td>Transcription and translation</td><td>Yes, 120 minutes a month, 3 minutes per conversation</td><td>58 (per Notta)</td></tr>
+<tr><td>Otter.ai</td><td>Live transcript, phone apps</td><td>Yes, minutes and conversation length capped</td><td>6 (per Otter)</td></tr>
+</table></div>
+<p class="small-note">Sources: each vendor's official website and pricing page, December 2026. Plans and limits change often: check them before you buy.</p>"""]
+],
+"how_to_choose": """<ul>
+<li><strong>Sales or customer calls that must end up in your CRM?</strong> Fireflies.ai, or tl;dv if you want video clips of key moments.</li>
+<li><strong>You just want free, unlimited meeting notes?</strong> Fathom.</li>
+<li><strong>Meetings in several languages, or you need translation?</strong> Notta for translation, tl;dv or Fireflies for broad language coverage.</li>
+<li><strong>You mostly record classes or interviews in person?</strong> Notta's mobile apps, or stay with Otter.</li>
+<li><strong>Still comparing all the options?</strong> Our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a> guide and <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> pairing go further.</li>
+</ul>""",
+"faq": [
+("What is the best free alternative to Otter.ai?", "Fathom, for most people: its pricing page describes a free-forever plan with unlimited recordings and transcriptions and instant AI summaries. tl;dv also has a free-forever plan."),
+("Which Otter alternative supports the most languages?", "Fireflies.ai cites transcription in 100+ languages and tl;dv cites AI summaries in 100+ languages; Notta cites 58 languages with real-time translation. Otter's AI transcription covers six languages, per its pricing page."),
+("Is there an Otter alternative with a live transcript?", "Notta offers real-time transcription and translation during meetings. Fireflies.ai, tl;dv and Fathom focus on notes and summaries after the call."),
+("Which Otter.ai alternative works best with a CRM?", "Fireflies.ai is the strongest on integrations; tl;dv syncs with HubSpot, Salesforce and Pipedrive on paid plans; Fathom offers CRM field sync on its Business plan; Notta lists CRM and Zapier integration on its Business plan."),
+],
+},
 ]

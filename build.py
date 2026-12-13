@@ -109,6 +109,7 @@ LINKS = {
     "Fathom":      {"url": "https://www.fathom.ai",   "aff": False},
     "Read AI":     {"url": "https://www.read.ai",    "aff": False},
     "tl;dv":       {"url": "https://tldv.cello.so/XeSTTwlN4cX", "aff": True},
+    "Notta":       {"url": "https://www.notta.ai",   "aff": False},
     "Jasper":      {"url": "https://www.jasper.ai",   "aff": False},
     "Copy.ai":     {"url": "https://www.copy.ai",     "aff": False},
     "Writesonic":  {"url": "https://writesonic.com",  "aff": False},

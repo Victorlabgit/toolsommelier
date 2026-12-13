@@ -49,6 +49,11 @@
   "modified": "2026-11-28",
   "published": "2026-11-26"
  },
+ "best-otter-ai-alternatives": {
+  "hash": "7ad06a1ac923",
+  "modified": "2026-12-13",
+  "published": "2026-12-13"
+ },
  "best-synthesia-alternatives": {
   "hash": "be023aee2d4f",
   "modified": "2026-12-11",
@@ -208,6 +213,9 @@
  },
  "og:best-ai-writing-tools": {
   "sig": "d6c1543f49"
+ },
+ "og:best-otter-ai-alternatives": {
+  "sig": "9a0f97e60c"
  },
  "og:best-synthesia-alternatives": {
   "sig": "0dd7b9d063"
