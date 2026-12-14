@@ -321,6 +321,9 @@
  "og:synthesia-vs-heygen": {
   "sig": "409160a2b1"
  },
+ "og:tldv-vs-fathom": {
+  "sig": "c8e2c967aa"
+ },
  "og:tldv-vs-fireflies": {
   "sig": "88187f50c4"
  },
@@ -346,6 +349,11 @@
   "hash": "fd85f7a6c301",
   "modified": "2026-11-26",
   "published": "2026-11-26"
+ },
+ "tldv-vs-fathom": {
+  "hash": "6ba1e4dba6c9",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
  },
  "tldv-vs-fireflies": {
   "hash": "36052b48dfd0",

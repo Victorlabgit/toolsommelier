@@ -819,6 +819,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "tldv-vs-fathom",
+"category": "Head-to-head",
+"title": "tl;dv vs Fathom: Which Free AI Note Taker to Pick?",
+"h1": "tl;dv vs Fathom: which free AI note taker should you pick?",
+"description": "tl;dv vs Fathom compared on free plans, languages, bot-free recording, uploads, CRM sync and data hosting, so you can pick the right AI note taker for you.",
+"read": 6,
+"intro": """<p>tl;dv and Fathom are the two names that come up most when people look for a free AI note taker. Both join your Zoom, Google Meet and Microsoft Teams calls, record video, transcribe and summarize. Both promise unlimited recordings on their free plan, and both can record without a bot in the call. So which one belongs on your calendar?</p>
+<p>The short version: Fathom is the more generous free plan for one person, with unlimited recordings, transcripts and AI summaries according to its pricing page, and recordings kept until you delete them. tl;dv is the more international and connected option: 100+ languages per its homepage, EU data hosting, uploads of existing recordings and CRM sync from its Pro plan, at the cost of tighter AI limits and a three-month retention on Free.</p>""",
+"verdict": """<p><strong>Choose tl;dv</strong> if you meet in many languages, want your meeting data hosted in Europe, need to upload recordings you already have, or want CRM sync without jumping to a top-tier plan.</p>
+<p><strong>Choose Fathom</strong> if you mostly meet in English or a major European language and want the most generous free plan for yourself: unlimited recordings and AI summaries, kept until you delete them.</p>""",
+"picks": [
+ {"tool": "tl;dv", "label": "Pick for languages, uploads and CRM", "best_for": "International and sales teams that want notes in their tools", "free": "Yes, unlimited recordings (per tl;dv)",
+  "note": "A well-travelled bottle with a European label.",
+  "body": "tl;dv joins Zoom, Google Meet and Microsoft Teams calls, plus Slack huddles, and its homepage cites transcripts and notes in 100+ languages with automatic detection. Its desktop app records without a bot. tl;dv says meeting data is hosted in Europe and that meetings are never used to train AI models. The Free plan records and transcribes without limit but caps AI notes and allows five uploads, and tl;dv keeps Free recordings for up to three months. Pro removes the upload limit and unlocks CRM integrations with HubSpot, Salesforce and Pipedrive.",
+  "pros": ["100+ languages, according to tl;dv", "Upload existing recordings (five on Free, unlimited on Pro)", "CRM sync from the Pro plan; data hosted in Europe"],
+  "cons": ["Free AI notes are limited and recordings are kept about three months", "No recording editing, per tl;dv's own comparison"]},
+ {"tool": "Fathom", "label": "Pick for the most generous free plan", "best_for": "Individuals who want AI notes on every call for free", "free": "Yes, unlimited recordings and summaries (per Fathom)",
+  "note": "Clean and easy-drinking, generous with the pour.",
+  "body": "Fathom's pricing page lists unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls on its Free plan, with a choice of bot-free capture (in beta) or a bot. AI action items and Ask Fathom are marked as limited on Free. Per Fathom, it transcribes and summarizes natively in seven languages. Premium adds advanced summaries and AI action items; Team adds a shared workspace; CRM field sync, deal view and coaching scorecards sit on the Business plan.",
+  "pros": ["Unlimited recordings, transcripts and AI summaries on Free, per Fathom", "Bot-free capture option", "Clips, playlists and search included free"],
+  "cons": ["Seven native languages, far fewer than tl;dv", "CRM field sync only from the Business plan; no upload of external recordings"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>tl;dv</th><th>Fathom</th></tr>
+<tr><td>Zoom, Google Meet, Teams</td><td>Yes, plus Slack huddles</td><td>Yes, plus Slack huddles</td></tr>
+<tr><td>Languages</td><td>100+ (per tl;dv)</td><td>7 native languages (per Fathom)</td></tr>
+<tr><td>Free plan</td><td>Unlimited recordings and transcripts, limited AI notes</td><td>Unlimited recordings, transcripts and AI summaries</td></tr>
+<tr><td>Free recording retention</td><td>Up to three months</td><td>Not limited on the pricing page</td></tr>
+<tr><td>Record without a bot</td><td>Desktop app</td><td>Yes, in beta</td></tr>
+<tr><td>Upload existing recordings</td><td>Five on Free, unlimited on Pro</td><td>Not offered</td></tr>
+<tr><td>CRM sync (HubSpot, Salesforce)</td><td>From the Pro plan</td><td>Business plan</td></tr>
+</table></div>
+<p class="small-note">Sources: tl;dv's homepage and its tl;dv vs Fathom page (October 2026), Fathom's pricing page, checked December 2026. Plans change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>Freelancer or consultant who wants AI notes on every call for free:</strong> Fathom.</li>
+<li><strong>Team with calls in Japanese, Polish or Arabic:</strong> tl;dv, because Fathom's native language list is short.</li>
+<li><strong>EU company that cares where meeting data lives:</strong> tl;dv, which says it hosts data in Europe.</li>
+<li><strong>Sales team that wants CRM updates on a mid-tier budget:</strong> tl;dv Pro; with Fathom, plan for the Business tier.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask two questions: <strong>which languages do you meet in, and do you need your notes inside other tools?</strong> English or a major European language, solo use, free → Fathom. Many languages, uploads, EU hosting or CRM sync → tl;dv. Both have free plans, so record the same call with each, and always tell participants they are being recorded.</p>
+<p>Comparing more than two tools? Our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> also covers Otter and Fireflies. Weighing tl;dv against another rival? Read <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>, or see <a href="/fireflies-vs-fathom.html">Fireflies vs Fathom</a>.</p>""",
+"faq": [
+ ("Is tl;dv or Fathom better for free?", "For one person, Fathom's free plan is more generous on AI: its pricing page lists unlimited recordings, transcripts and AI summaries. tl;dv's free plan also records and transcribes without limit, but caps AI notes and keeps recordings for about three months."),
+ ("Which supports more languages, tl;dv or Fathom?", "tl;dv, by a wide margin: its homepage cites 100+ languages, while Fathom lists seven native transcription and summary languages."),
+ ("Can tl;dv and Fathom record without a bot?", "Yes. tl;dv records bot-free through its desktop app, and Fathom's pricing page offers bot-free capture, currently in beta."),
+ ("Do tl;dv and Fathom sync with HubSpot and Salesforce?", "Yes. tl;dv unlocks CRM integrations, including Pipedrive, on its Pro plan; Fathom reserves CRM field sync for its Business plan."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",
