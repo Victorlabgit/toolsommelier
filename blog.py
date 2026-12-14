@@ -21,6 +21,68 @@ Fields:
 
 POSTS = [
 {
+"slug": "is-rytr-free",
+"title": "Is Rytr Free? What the Free Plan Includes in 2026",
+"h1": "Is Rytr free? What the free plan includes in 2026, and its limits",
+"description": "Is Rytr free? Yes: Rytr has a Free plan it calls free forever, with no card needed. What it includes now that Rytr is a relationship assistant, and its limits.",
+"date": "2026-12-14",
+"category": "Writing",
+"read": 5,
+"guide": "best-ai-writing-tools",
+"tools": ["Rytr", "Copy.ai", "Jasper"],
+"answer": "<p>Yes. Rytr has a Free plan that its pricing page calls \"free forever\", and its FAQ says you can start without a credit card. In December 2026 the plan is measured in relationships and Engage actions, not writing characters: one connected source, 25 active relationships, 25 Engage actions a month, three person research runs and a daily briefing.</p>",
+"body": """
+<p>Rytr built its name as a low-cost AI writer, so "is Rytr free?" is one of the first questions people ask before signing up. The answer is yes, but what the free plan gives you has changed. Rytr now presents itself as an AI relationship manager, and its pricing page, checked in December 2026, measures every plan in connected sources, relationships and actions rather than in characters of text. Here is what the official pricing page and homepage say. We describe the published plan contents; we did not run a test of our own for this article.</p>
+
+<h2>What the Rytr Free plan includes</h2>
+<p>Rytr's pricing page lists three plans: Free, Personal and Pro. The Free plan is labelled "free forever" and includes:</p>
+<ul>
+<li><strong>1 connected source</strong>, such as your email or your calendar.</li>
+<li><strong>25 active relationships</strong>, the people Rytr keeps track of for you.</li>
+<li><strong>25 Engage actions per month</strong>, Engage being the part of Rytr that prepares briefs and drafts follow-ups.</li>
+<li><strong>3 person research runs</strong>, to get background on someone before a call.</li>
+<li><strong>A daily briefing</strong> that tells you who needs a reply and what changed.</li>
+</ul>
+<p>The pricing FAQ adds that you can start free without a credit card, and that you can upgrade or downgrade at any time. To try it, create an account on {{tool:Rytr}}.</p>
+
+<h2>Has the free writing allowance changed?</h2>
+<p>Yes, at least on paper. Earlier in December, Rytr's pricing page still showed four plans, including a Lite tier, and a Free plan with a monthly character allowance for its writing tool (we covered that version in <a href="/blog/does-rytr-have-a-plagiarism-checker.html">does Rytr have a plagiarism checker?</a>). The current page no longer mentions characters, writing use cases or a Lite plan. Writing has not disappeared: the homepage shows drafts with tone, length and language settings, and Rytr says every draft waits for your approval. But the free allowance is now expressed in Engage actions, so check in the app how much writing your account allows before you plan a big batch of copy. We explain the shift from writer to relationship assistant in <a href="/blog/what-is-rytr-used-for.html">what is Rytr used for?</a></p>
+
+<h2>What the paid plans add</h2>
+<ul>
+<li><strong>Personal</strong> raises the limits: 2 connected sources, 250 active relationships, 250 Engage actions and 10 person research runs a month, with the daily briefing.</li>
+<li><strong>Pro</strong> connects all sources and goes up to 1,000 active relationships, 2,000 Engage actions and 50 person research runs a month, with morning and evening briefings.</li>
+</ul>
+<p>Rytr says yearly billing costs less than monthly, and that you can cancel at any time and keep access until the end of the billing period. We do not quote prices because they change; see the {{tool:Rytr|official Rytr pricing page}} for current figures.</p>
+
+<h2>How to get the most from the free plan</h2>
+<ul>
+<li><strong>Connect the source you use most.</strong> With one source allowed, pick the inbox or calendar where most client conversations happen.</li>
+<li><strong>Keep the 25 relationships for active people.</strong> Clients, candidates or partners you talk to every week benefit most from a brief.</li>
+<li><strong>Use the browser extension.</strong> It brings Rytr into Gmail, Slack and LinkedIn; see our <a href="/blog/rytr-chrome-extension.html">Rytr Chrome extension</a> walkthrough.</li>
+<li><strong>Review every draft.</strong> Rytr states that nothing sends until you approve it, so edit drafts to sound like you before they go out.</li>
+</ul>
+
+<h2>Limits, and who the free plan is not for</h2>
+<ul>
+<li><strong>Not for high-volume copywriting.</strong> The plan is built around relationships and follow-ups, not long marketing articles or hundreds of product descriptions.</li>
+<li><strong>Not for busy sales or recruiting desks.</strong> 25 relationships and 25 actions a month fill up quickly when you manage a full pipeline.</li>
+<li><strong>Not for teams that need several inboxes.</strong> A single connected source rules out email plus Slack plus calendar on the free tier.</li>
+<li><strong>Not a replacement for a full CRM.</strong> Rytr calls Engage a personal assistant that works like a CRM that fills itself in, which suits individuals more than teams with shared pipelines.</li>
+</ul>
+<p>If writing is your main need, Rytr's direction now differs from tools such as {{tool:Copy.ai}} or {{tool:Jasper}}. Our <a href="/rytr-vs-copy-ai.html">Rytr vs Copy.ai</a> comparison sets out where each one fits.</p>
+
+<h2>The sommelier's pairing</h2>
+<p>Rytr's Free plan is a fair tasting glass for one person who wants help keeping up with clients: one source, a short list of people, a daily briefing. If you came for an AI writer, read our guide to the <a href="/best-ai-writing-tools.html">best AI writing tools</a> first, which compares Rytr with Jasper, Copy.ai, Writesonic and Grammarly. If the relationship assistant is what you need, start free, see whether the briefings save you time, and only then look at Personal. For marketing copy at scale, the <a href="/best-ai-writing-tools.html">writing tools guide</a> will point you to a better pairing.</p>
+""",
+"faq": [
+("Is Rytr free forever?", "Rytr's pricing page labels its Free plan \"free forever\" and its FAQ says you can start without a credit card. Plan contents can change, so check the official pricing page."),
+("How many characters does Rytr's free plan include?", "Rytr's current pricing page no longer lists a character allowance. It measures the Free plan in connected sources, relationships and Engage actions (25 a month), so check in the app what your account allows for writing."),
+("Does Rytr still have a Lite plan?", "Not on the pricing page as of December 2026, which lists Free, Personal and Pro. The Lite tier appeared on earlier versions of the page."),
+("Can I cancel a paid Rytr plan?", "Yes. Rytr's FAQ says you can cancel at any time and keep access until the end of your billing period, and you can change plans at any time."),
+],
+},
+{
 "slug": "is-elevenlabs-free",
 "title": "Is ElevenLabs Free? What the Free Plan Includes",
 "h1": "Is ElevenLabs free? What the free plan includes, and where it stops",

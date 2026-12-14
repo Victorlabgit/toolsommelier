@@ -109,6 +109,11 @@
   "modified": "2026-12-05",
   "published": "2026-12-05"
  },
+ "blog/is-rytr-free": {
+  "hash": "680cdc29ac4a",
+  "modified": "2026-12-14",
+  "published": "2026-12-14"
+ },
  "blog/is-synthesia-free": {
   "hash": "0a0395f68f0e",
   "modified": "2026-11-28",
@@ -252,6 +257,9 @@
  },
  "og:blog-is-murf-ai-free": {
   "sig": "f2e6a0dd22"
+ },
+ "og:blog-is-rytr-free": {
+  "sig": "3c4514c7cc"
  },
  "og:blog-is-synthesia-free": {
   "sig": "8dadec16df"

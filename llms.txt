@@ -31,6 +31,7 @@
 - [The best Otter.ai alternatives, paired to the way you meet](https://toolsommelier.com/best-otter-ai-alternatives.html): The best Otter.ai alternatives compared: Fireflies.ai, tl;dv, Fathom and Notta for CRM notes, clips, free unlimited recording and multilingual transcription.
 
 ## Journal (quick answers)
+- [Is Rytr free? What the free plan includes in 2026, and its limits](https://toolsommelier.com/blog/is-rytr-free.html): Is Rytr free? Yes: Rytr has a Free plan it calls free forever, with no card needed. What it includes now that Rytr is a relationship assistant, and its limits.
 - [Is ElevenLabs free? What the free plan includes, and where it stops](https://toolsommelier.com/blog/is-elevenlabs-free.html): Is ElevenLabs free? Yes, there is a free plan with monthly credits, but no voice cloning and no commercial use. What it includes, its limits and when to pay.
 - [How to use tl;dv with Google Meet: setup, recording and tips](https://toolsommelier.com/blog/how-to-use-tldv-with-google-meet.html): How to use tl;dv with Google Meet: auto-record from your calendar or start a recording with the Chrome extension, admit the notetaker, highlight and share.
 - [The Rytr Chrome extension: what it does and how to use it](https://toolsommelier.com/blog/rytr-chrome-extension.html): The Rytr Chrome extension explained: writing in Gmail, Slack and LinkedIn, the side panel, smart capture, per-site controls, privacy and who it is not for.
