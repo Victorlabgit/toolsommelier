@@ -21,6 +21,67 @@ Fields:
 
 POSTS = [
 {
+"slug": "is-invideo-ai-free",
+"title": "Is InVideo AI Free? Free Plan, Limits and Watermark",
+"h1": "Is InVideo AI free? The free plan, its limits and the watermark",
+"description": "Is InVideo AI free? It has a free tier with a weekly limit and watermarked exports, but its pricing page shows paid plans only. What InVideo's help center says.",
+"date": "2026-12-15",
+"category": "Video",
+"read": 5,
+"guide": "best-ai-video-generators",
+"tools": ["InVideo AI", "Pictory", "Synthesia"],
+"answer": "<p>Partly. InVideo AI still has a free tier with a weekly limit, according to its help center, and an InVideo help article says free videos carry an InVideo watermark. But its pricing page now lists only paid plans (Starter, Plus and Max), and InVideo says plans differ by region, so check what your account is offered before you plan a project around it.</p>",
+"body": """
+<p>InVideo AI turns a prompt or a script into a finished video, so "is InVideo AI free?" is usually the first thing people ask before trying it. The honest answer in December 2026 is "yes, with limits, and less visibly than before". InVideo's help center still describes a free tier, while its pricing page only shows paid plans. Here is what InVideo's own pages say, and what that means for your first videos. We describe InVideo's published documentation; we did not run a test of our own for this article.</p>
+
+<h2>Does InVideo AI have a free plan?</h2>
+<p>InVideo's billing documentation on plan limits still includes a Free tier: when a free account reaches its limit, the page says the "weekly limit" is reached and that you can wait for the next weekly reset or upgrade. So a free way in exists, measured week by week rather than in monthly credits.</p>
+<p>The pricing page tells a different story at first glance. It lists three paid plans, Starter, Plus and Max, each with a monthly credit allowance per seat, and no Free column. InVideo's help article "Can I use invideo AI for free?" now sends readers to the pricing page and says plans and prices differ by region. In practice: sign up on {{tool:InVideo AI}} and look at your account's usage page to see which allowance you actually have.</p>
+
+<h2>What the free tier included, per InVideo</h2>
+<p>An earlier version of that same InVideo help article set out the free plan in detail:</p>
+<ul>
+<li><strong>No card needed</strong> to start.</li>
+<li><strong>10 minutes of video generation and 4 exports a week</strong>, reset every Monday at midnight UTC.</li>
+<li><strong>Premium stock media</strong> from InVideo's stock partners, usable in your videos.</li>
+<li><strong>Watermarks:</strong> videos created and exported on the free plan carry an InVideo watermark and stock media watermarks.</li>
+<li><strong>Sharing:</strong> free videos can be used and shared on social media.</li>
+</ul>
+<p>These figures come from an older help page, and InVideo's current pages no longer repeat them, so treat them as a guide rather than a promise. The watermark rule is the part that matters most: InVideo says upgrading to a paid plan is how you remove it.</p>
+
+<h2>What uses credits, and what does not</h2>
+<p>On every plan, InVideo separates actions that cost credits from those that do not:</p>
+<ul>
+<li><strong>Uses credits:</strong> generation, transcripts and paid stock media. Generative video models are priced per second of video.</li>
+<li><strong>Free of credits:</strong> edits on the timeline and exports. InVideo's plan-limits page says you can download all your generated content without paying any credit.</li>
+<li><strong>No rollover:</strong> paid plan credits reset each billing cycle and unused credits do not carry over.</li>
+</ul>
+<p>That matters for planning: you can rework a draft as much as you like in the editor, but every new generation or remix draws from your allowance. Our step-by-step on <a href="/blog/how-to-make-a-video-with-invideo-ai.html">how to make a video with InVideo AI</a> shows where those credit costs appear before you spend them.</p>
+
+<h2>What the paid plans add</h2>
+<p>According to InVideo's pricing page, Starter, Plus and Max add a monthly pool of credits per seat, premium stock footage, storage and access to generative video models, with more models, more credits and guest seats as you move up to Plus and Max. InVideo's billing help also lists team plans and Enterprise. We do not quote prices because they change and differ by region; see the {{tool:InVideo AI|official InVideo pricing page}}.</p>
+<p>On rights, InVideo's licensing page says you can use the videos you make, including commercially, under its terms of service. If the video is for a client or a monetized channel, check the terms for your plan and make sure the watermark is gone before publishing.</p>
+
+<h2>Limits, and who the free tier is not for</h2>
+<ul>
+<li><strong>Not for client or brand work.</strong> Watermarked exports, per InVideo, rule the free tier out for anything you deliver or sell.</li>
+<li><strong>Not for regular publishing.</strong> A weekly cap suits a few tests, not a daily Shorts schedule.</li>
+<li><strong>Not for heavy generative video.</strong> Generative clips are priced per second and use credits fast even on paid plans.</li>
+<li><strong>Not predictable across countries.</strong> InVideo says plans differ by region, so a colleague abroad may see a different offer.</li>
+</ul>
+<p>If you mostly repurpose existing scripts or blog posts, Pictory works from that starting point instead; our <a href="/invideo-vs-pictory.html">InVideo AI vs Pictory</a> comparison explains the difference. For presenter-led training videos, see <a href="/blog/is-synthesia-free.html">is Synthesia free?</a>, which covers {{tool:Synthesia}}'s free plan.</p>
+
+<h2>The sommelier's pairing</h2>
+<p>Treat InVideo's free tier as a tasting glass: enough to see how it turns your prompt into a draft and how the Magic Box edits feel, not enough to publish under your brand. Write a short script, generate one video, and only move to a paid plan once the drafts fit your style. To compare InVideo AI with Synthesia, HeyGen, Runway and Descript, read our guide to the <a href="/best-ai-video-generators.html">best AI video generators</a>; the <a href="/best-ai-video-generators.html">AI video generators guide</a> also links each tool's official pricing page.</p>
+""",
+"faq": [
+("Is InVideo AI free to use?", "InVideo's help center still describes a free tier with a weekly limit, but its pricing page lists only paid plans and InVideo says plans differ by region. Sign up and check your account's usage page to see what you get."),
+("Does InVideo AI's free plan have a watermark?", "Yes. InVideo's help article says videos created and exported on the free plan carry an InVideo watermark and stock media watermarks, and that upgrading to a paid plan removes them."),
+("Does exporting a video use InVideo credits?", "No. Per InVideo, exports, downloads and timeline edits use no credits. Generation, transcripts and paid stock media do."),
+("Do unused InVideo credits roll over?", "No. InVideo's plan-limits page says plan credits reset each billing cycle and unused credits do not roll over."),
+],
+},
+{
 "slug": "is-rytr-free",
 "title": "Is Rytr Free? What the Free Plan Includes in 2026",
 "h1": "Is Rytr free? What the free plan includes in 2026, and its limits",
