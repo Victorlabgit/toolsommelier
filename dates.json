@@ -154,6 +154,11 @@
   "modified": "2026-11-29",
   "published": "2026-11-29"
  },
+ "elevenlabs-vs-descript": {
+  "hash": "319db7def8a3",
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "elevenlabs-vs-murf": {
   "hash": "198df475d853",
   "modified": "2026-11-27",
@@ -289,6 +294,9 @@
  },
  "og:blog-what-is-rytr-used-for": {
   "sig": "45ebf62632"
+ },
+ "og:elevenlabs-vs-descript": {
+  "sig": "ec3947c94b"
  },
  "og:elevenlabs-vs-murf": {
   "sig": "d60ab2f109"
