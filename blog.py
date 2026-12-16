@@ -21,6 +21,74 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-use-fireflies-with-zoom",
+"title": "How to Use Fireflies.ai With Zoom: Setup and Settings",
+"h1": "How to use Fireflies.ai with Zoom: setup, settings and limits",
+"description": "How to use Fireflies.ai with Zoom: connect the integration, change the Zoom settings that block the notetaker, invite it to a call, and know its limits.",
+"date": "2026-12-16",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["Fireflies.ai", "tl;dv", "Otter.ai"],
+"answer": """<p>To use Fireflies.ai with Zoom, connect Zoom in the Fireflies Integrations page, then invite the notetaker (Fred) through auto-join, a calendar invite with fred@fireflies.ai, or "Add to Live Meeting". Most failed recordings come from Zoom settings: the waiting room, authenticated-only joins and end-to-end encryption can keep Fred out.</p>""",
+"body": """
+<p>Zoom is still where many sales calls, interviews and client meetings happen, so a common question before choosing a note taker is how to use Fireflies.ai with Zoom. The good news: Fireflies documents the setup in its help center, and it takes a few minutes. The catch is that a handful of Zoom security settings can stop the notetaker at the door. Here is what Fireflies' official guides say, step by step.</p>
+
+<h2>How Fireflies works with Zoom</h2>
+<p>Fireflies' notetaker, called Fred, joins your Zoom meeting "just like a participant would", records and transcribes the call, then sends the transcript, an AI summary and action items to your inbox and your Fireflies notebook. Fireflies' help center adds that results are also posted in the meeting chat. To detect a meeting automatically, the Zoom link must be in your calendar invite.</p>
+<p>Connecting the Zoom integration is optional, but Fireflies lists clear benefits when you do: the notetaker joins without waiting for host approval, gets past waiting rooms and authenticated-user restrictions, and starts recording right away.</p>
+
+<h2>Step 1: connect Zoom to Fireflies</h2>
+<ol>
+<li>In your {{tool:Fireflies.ai}} dashboard, open <strong>Integrations</strong> from the left menu.</li>
+<li>Find Zoom and click <strong>Connect</strong>.</li>
+<li>Sign in to Zoom and click <strong>Allow</strong> (only needed the first time).</li>
+<li>Optionally switch on <strong>Enable Integration for Team</strong> so it applies to every team member, then click <strong>Save</strong>.</li>
+</ol>
+<p>Fireflies says you need a Zoom account where you are the meeting host or have admin rights, and that some of the security settings below are available to Zoom admins only.</p>
+
+<h2>Step 2: change the Zoom settings that block the notetaker</h2>
+<p>Fireflies' guide to Zoom meetings recommends these changes in the Zoom web settings. Make them <em>before</em> you create the meeting link: the settings are embedded in the link, so if you change them afterwards, recreate the invite.</p>
+<ul>
+<li><strong>Authenticated users only.</strong> Turn off "Only authenticated users can join from Web client". Fireflies is blunt: if it is on, "Fireflies won't be able to enter."</li>
+<li><strong>End-to-end encryption.</strong> Turn it off; Fireflies notes that E2EE blocks recording and transcription by third parties. Its integration guide suggests "Enhanced encryption" as the default instead.</li>
+<li><strong>Waiting room.</strong> Turn it off, or someone must admit Fred manually.</li>
+<li><strong>Computer audio.</strong> Keep audio set to computer audio. Fireflies cannot hear people who dial in by phone.</li>
+<li><strong>Join before host.</strong> Turn on "Allow participants to join before host" so the notetaker can get in before you.</li>
+<li><strong>Local recording.</strong> The integration guide also asks you to enable "Record to computer files" in the Recording tab.</li>
+</ul>
+<p>Whether these changes fit your company's security policy is a decision for whoever runs your Zoom account, not for the note taker.</p>
+
+<h2>Step 3: invite Fireflies to a Zoom meeting</h2>
+<p>Fireflies' help center lists several ways to bring the notetaker into a Zoom call:</p>
+<ol>
+<li><strong>Auto-join.</strong> Connect your Google or Outlook calendar and pick an option in the calendar meeting settings, such as all meetings with a web-conference link or only meetings you host. Fireflies says the notetaker leaves if no one joins within 10 minutes of the start time.</li>
+<li><strong>Calendar invite.</strong> Add fred@fireflies.ai as a guest on the calendar event, with the Zoom link. If the meeting has a passcode, include it in the invite. Fred must be invited before the meeting starts.</li>
+<li><strong>Add to Live Meeting.</strong> For a call already under way, paste the Zoom link into Capture &gt; Add to Live Meeting; Fireflies says it takes two to three minutes to join.</li>
+</ol>
+<p>If you host the meeting, Fred joins automatically. If you do not, Zoom asks the host to allow the recording, and nothing is recorded if they decline. Zoom may also play a "this meeting is being recorded" announcement and show a recording indicator next to Fred's name; Fireflies points out these notices come from Zoom itself.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>A visible participant.</strong> Fred appears in the attendee list. Tell people up front that the call is recorded.</li>
+<li><strong>Minimum and maximum length.</strong> Fireflies says Fred must stay at least 3 minutes to capture notes, and can stay up to 4 hours depending on your plan.</li>
+<li><strong>Locked-down Zoom accounts.</strong> If your admin will not relax authentication, encryption or waiting-room settings, the bot may not get in. Fireflies' desktop app can capture system audio with or without the bot, but its help center lists it for Pro, Business and Enterprise plans.</li>
+<li><strong>Phone participants.</strong> People who join by phone audio are not captured.</li>
+</ul>
+<p>Plan details change, so check the {{tool:Fireflies.ai|official Fireflies pricing page}} for what yours includes; our note on <a href="/blog/is-fireflies-ai-free.html">whether Fireflies.ai is free</a> covers the free plan. If your company runs on Microsoft Teams instead, see <a href="/blog/does-fireflies-work-with-microsoft-teams.html">does Fireflies work with Microsoft Teams?</a></p>
+
+<h2>Alternatives for Zoom users</h2>
+<p>{{tool:tl;dv}} also records Zoom calls and is built around video clips of key moments; we compare the two in <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>. {{tool:Otter.ai}} is the other well-known option, weighed in <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a>.</p>
+<p>For a full tasting of the field, including which note taker pairs best with sales, research or small teams, read our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>. Whichever tool you pick, fix the Zoom settings first: the <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> only matters once the bot can get through the door.</p>
+""",
+"faq": [
+("Do I need to be the Zoom host to use Fireflies?", "No, but it is easier. If you host, Fred joins automatically. If someone else hosts, Zoom asks them to allow the recording, and if they decline, nothing is recorded."),
+("Why can't Fireflies join my Zoom meeting?", "Usually a Zoom setting: the waiting room, \"Only authenticated users can join from Web client\" or end-to-end encryption. Fireflies recommends changing them before creating the meeting link, then recreating the invite."),
+("Can Fireflies record Zoom calls without a bot?", "Fireflies' desktop app can capture system audio with or without the notetaker; its help center lists it for Pro, Business and Enterprise plans. The bot-free Chrome extension is described for Google Meet only."),
+("How long can Fireflies stay in a Zoom meeting?", "Fireflies says the notetaker must stay at least 3 minutes to capture notes and can stay up to 4 hours, depending on your plan."),
+],
+},
+{
 "slug": "is-invideo-ai-free",
 "title": "Is InVideo AI Free? Free Plan, Limits and Watermark",
 "h1": "Is InVideo AI free? The free plan, its limits and the watermark",

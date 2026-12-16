@@ -33,6 +33,7 @@
 - [The best Otter.ai alternatives, paired to the way you meet](https://toolsommelier.com/best-otter-ai-alternatives.html): The best Otter.ai alternatives compared: Fireflies.ai, tl;dv, Fathom and Notta for CRM notes, clips, free unlimited recording and multilingual transcription.
 
 ## Journal (quick answers)
+- [How to use Fireflies.ai with Zoom: setup, settings and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-zoom.html): How to use Fireflies.ai with Zoom: connect the integration, change the Zoom settings that block the notetaker, invite it to a call, and know its limits.
 - [Is InVideo AI free? The free plan, its limits and the watermark](https://toolsommelier.com/blog/is-invideo-ai-free.html): Is InVideo AI free? It has a free tier with a weekly limit and watermarked exports, but its pricing page shows paid plans only. What InVideo's help center says.
 - [Is Rytr free? What the free plan includes in 2026, and its limits](https://toolsommelier.com/blog/is-rytr-free.html): Is Rytr free? Yes: Rytr has a Free plan it calls free forever, with no card needed. What it includes now that Rytr is a relationship assistant, and its limits.
 - [Is ElevenLabs free? What the free plan includes, and where it stops](https://toolsommelier.com/blog/is-elevenlabs-free.html): Is ElevenLabs free? Yes, there is a free plan with monthly credits, but no voice cloning and no commercial use. What it includes, its limits and when to pay.
