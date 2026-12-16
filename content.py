@@ -1569,4 +1569,116 @@ ARTICLES = [
 ("Which Otter.ai alternative works best with a CRM?", "Fireflies.ai is the strongest on integrations; tl;dv syncs with HubSpot, Salesforce and Pipedrive on paid plans; Fathom offers CRM field sync on its Business plan; Notta lists CRM and Zapier integration on its Business plan."),
 ],
 },
+{
+"slug": "best-ai-chatbots-for-customer-support",
+"category": "Customer support",
+"title": "Best AI Chatbots for Customer Support (2026): 4 Picks",
+"h1": "The best AI chatbots for customer support, paired to the size of your team",
+"description": "The best AI chatbots for customer support compared: Fin, Tidio, Chatbase and ChatBot.com for scale, online stores, custom AI agents and live chat teams.",
+"read": 8,
+"intro": """<p>Looking for the best AI chatbots for customer support? A modern support chatbot is no longer a decision tree of canned buttons: it reads your help center, website and documents, answers customer questions in plain language, and hands the conversation to a person when it should. The four tools below all do that, but they are built for very different cellars, from a solo online store to a support team handling thousands of tickets a month.</p>
+<p>We built this guide from each vendor's official website, pricing page and help center, as of December 2026. We did not run tests of our own, and we do not quote prices, because plans change often: check the official pages before you pay. Resolution rates published by vendors are their own figures, not ours. If you also want to automate the work around support, such as routing tickets or syncing a CRM, see our <a href="/best-ai-automation-tools.html">best AI automation tools</a>; for recording customer calls, see our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a>.</p>""",
+"verdict": """<ul>
+<li><strong>Best for support teams at scale, or on Zendesk or Salesforce:</strong> Fin (by Intercom).</li>
+<li><strong>Best for small online stores:</strong> Tidio.</li>
+<li><strong>Best for building a custom AI agent on your own content:</strong> Chatbase.</li>
+<li><strong>Best for live chat teams that want AI and humans in one inbox:</strong> ChatBot.com.</li>
+</ul>""",
+"picks": [
+{
+"tool": "Fin",
+"label": "Best for support teams at scale",
+"best_for": "Established support teams with high volume, on Intercom or an existing helpdesk",
+"free": "No free plan; a 14-day free trial, no credit card required (per Fin)",
+"note": "Structured and powerful, a grand cru for big cellars.",
+"body": """Fin is Intercom's AI agent, and it is the reference for teams that measure support in thousands of conversations. It is sold two ways: built into the Intercom helpdesk, or added on top of the helpdesk you already use; Fin's site names Zendesk, Salesforce, Freshdesk and HubSpot. It works across chat, email, voice, Slack and social channels. Its pricing is unusual: you pay per outcome rather than per conversation, and Fin says you pay nothing if it cannot answer or the customer asks for a human, with spending limits to keep costs predictable. Startups can apply to Intercom's Early Stage Program. Fin's own published figures put its average resolution rate at 76% across its customers; treat that as the vendor's number, not a promise for your queue. For a small shop it is more machinery than you need.""",
+"pros": [
+"Works on top of Zendesk, Salesforce, Freshdesk and HubSpot, per Fin",
+"Chat, email, voice, Slack and social channels",
+"Pay per outcome, with spending limits"
+],
+"cons": [
+"Costs are harder to forecast than a flat plan",
+"Built for established teams, overkill for a small store"
+]
+},
+{
+"tool": "Tidio",
+"label": "Best for small online stores",
+"best_for": "Small e-commerce businesses, especially on Shopify, that want live chat and an AI agent in one tool",
+"free": "Yes: 50 human conversations a month, plus a one-time 50 Lyro AI conversations (per Tidio)",
+"note": "Friendly and fruity, a crowd-pleaser for the shop counter.",
+"body": """Tidio combines live chat, a help desk and Lyro, its AI agent, in one inbox built with small businesses in mind. Lyro learns from your website and support content, answers routine questions on chat and email, such as order status, shipping policies and product availability, and hands the rest to your team. Tidio says Lyro is powered by Claude, from Anthropic, together with its own models. Its plans include Messenger, Instagram, WhatsApp and email channels, native Shopify actions, and no-code Flows that start conversations from visitor behavior. The free plan is a good way to try it, but note that its 50 Lyro conversations are a one-time allowance that does not renew, and AI and human conversations share one limit on paid plans.""",
+"pros": [
+"Live chat, help desk and AI agent in one inbox",
+"Native Shopify actions and social channels",
+"Free plan to test Lyro on real questions"
+],
+"cons": [
+"Free Lyro conversations are one-time, per Tidio",
+"Removing Tidio branding is a paid add-on"
+]
+},
+{
+"tool": "Chatbase",
+"label": "Best for a custom AI agent",
+"best_for": "Teams that want to train an AI agent on their own documents and plug it into the tools they already use",
+"free": "No free plan listed; a 7-day trial (per Chatbase's pricing page)",
+"note": "Precise and adaptable, a blend you can tailor to the dish.",
+"body": """Chatbase starts from your content: you train an AI agent on your website, files and help articles, then deploy it on your site, Slack, WhatsApp, Messenger, Instagram or Shopify. Its homepage cites support for 95+ languages. On paid plans the agent can do more than answer: Chatbase lists AI Actions and Procedures, written in plain language, so the agent can complete tasks, plus integrations with Zendesk, Salesforce, Intercom, HubSpot, Freshdesk, Gorgias, Zapier and Stripe, and an API. Higher plans add its own helpdesk inbox with ticketing and human handoff, and let you choose between models from several AI labs. Chatbase also states that it does not use customer data to train AI models. It suits a team with some technical curiosity; a store that just wants a chat widget will find Tidio simpler.""",
+"pros": [
+"Trains on your website, files and help content",
+"Actions and integrations with major helpdesks and CRMs",
+"Choice of AI models; 95+ languages cited"
+],
+"cons": [
+"Usage is counted in message credits, which can run out",
+"Removing Chatbase branding is a paid add-on"
+]
+},
+{
+"tool": "ChatBot",
+"label": "Best for live chat teams",
+"best_for": "Teams already using LiveChat, or that want one inbox for their AI agent and human agents",
+"free": "No free plan; a 14-day free trial on every plan, no credit card required (per ChatBot.com)",
+"note": "Smooth and reliable, the sommelier's safe pairing.",
+"body": """ChatBot.com comes from the company behind LiveChat, and it is built for teams where people and AI share the work. You paste your website URL, and ChatBot.com builds a knowledge base from it, along with your help center, product docs or uploaded files. Its AI agent answers questions, recommends products and hands off to your team when something needs a human. Website chat, email, Messenger and other channels land in one inbox, so your team and the AI agent see the same customer history. It lists direct integrations for Shopify and WordPress, plus WhatsApp and SMS through Twilio. Plans count AI resolutions, with extra packages available, so check the limits on the official pricing page before you scale.""",
+"pros": [
+"Knowledge base built from your website URL",
+"AI agent and human agents in one inbox",
+"Shopify and WordPress integrations"
+],
+"cons": [
+"AI resolutions are capped per plan",
+"No free plan after the trial"
+]
+}
+],
+"extra": [
+["Side by side",
+"""<p>The real question is not which bot is smartest, but where it lives: inside a full helpdesk, next to your live chat, or as a standalone agent you plug into other tools. Here is how the four compare on the points that decide most choices.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Built for</th><th>Free option</th><th>Works with an existing helpdesk</th></tr>
+<tr><td>Fin</td><td>High-volume support teams</td><td>14-day trial</td><td>Yes: Zendesk, Salesforce, Freshdesk, HubSpot</td></tr>
+<tr><td>Tidio</td><td>Small online stores</td><td>Yes, free plan</td><td>Has its own inbox; imports Zendesk articles</td></tr>
+<tr><td>Chatbase</td><td>Custom AI agents</td><td>7-day trial</td><td>Yes, on paid plans: Zendesk, Intercom, Freshdesk and more</td></tr>
+<tr><td>ChatBot.com</td><td>Live chat teams</td><td>14-day trial</td><td>Has its own inbox; part of the LiveChat family</td></tr>
+</table></div>
+<p class="small-note">Sources: each vendor's official website and pricing page, December 2026. Plans and limits change often: check them before you buy.</p>"""]
+],
+"how_to_choose": """<ul>
+<li><strong>You already run Zendesk, Salesforce or Intercom and handle a lot of tickets?</strong> Start with Fin.</li>
+<li><strong>You run a small Shopify store and answer chats yourself?</strong> Tidio, starting on its free plan.</li>
+<li><strong>You want an agent trained on your docs that can take actions in other tools?</strong> Chatbase.</li>
+<li><strong>Your team lives in a live chat inbox?</strong> ChatBot.com.</li>
+<li><strong>Test before you commit.</strong> Load the same help content into two tools and ask both your ten most common customer questions. Then check what happens when the answer is not in your content: a good support bot hands off instead of guessing.</li>
+<li><strong>Automating the rest of the workflow?</strong> Pair your bot with one of our <a href="/best-ai-automation-tools.html">best AI automation tools</a>, and if your support team also writes help articles, see our <a href="/best-ai-writing-tools.html">best AI writing tools</a>.</li>
+</ul>""",
+"faq": [
+("What is the best AI chatbot for customer support?", "It depends on your size. Fin suits high-volume teams on Intercom or an existing helpdesk; Tidio suits small online stores; Chatbase suits teams building a custom agent on their own content; ChatBot.com suits live chat teams."),
+("Is there a free AI chatbot for customer support?", "Tidio has a free plan with 50 human conversations a month and a one-time allowance of 50 Lyro AI conversations. Fin and ChatBot.com offer 14-day trials, and Chatbase a 7-day trial, per their official pages."),
+("Can an AI chatbot work with Zendesk?", "Yes. Fin works on top of Zendesk, and Chatbase lists a Zendesk integration on its paid plans. Tidio can import Zendesk help articles into Lyro's knowledge."),
+("Will an AI chatbot replace my support team?", "No. All four tools are designed to answer routine questions and hand the rest to a person. Vendors publish resolution rates for their own customers, but your results depend on the quality of your help content."),
+],
+},
 ]

@@ -31,6 +31,7 @@
 - [The best AI tools for podcasters, paired to each step of an episode](https://toolsommelier.com/best-ai-tools-for-podcasters.html): The best AI tools for podcasters compared: Descript, Riverside, Async (formerly Podcastle) and ElevenLabs for recording, editing, clean audio and dubbing.
 - [The best Synthesia alternatives, paired to the job you need done](https://toolsommelier.com/best-synthesia-alternatives.html): The best Synthesia alternatives compared: HeyGen, Colossyan, Elai.io and InVideo AI for avatars, interactive training, slides-to-video and prompt-to-video.
 - [The best Otter.ai alternatives, paired to the way you meet](https://toolsommelier.com/best-otter-ai-alternatives.html): The best Otter.ai alternatives compared: Fireflies.ai, tl;dv, Fathom and Notta for CRM notes, clips, free unlimited recording and multilingual transcription.
+- [The best AI chatbots for customer support, paired to the size of your team](https://toolsommelier.com/best-ai-chatbots-for-customer-support.html): The best AI chatbots for customer support compared: Fin, Tidio, Chatbase and ChatBot.com for scale, online stores, custom AI agents and live chat teams.
 
 ## Journal (quick answers)
 - [How to use Fireflies.ai with Zoom: setup, settings and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-zoom.html): How to use Fireflies.ai with Zoom: connect the integration, change the Zoom settings that block the notetaker, invite it to a call, and know its limits.

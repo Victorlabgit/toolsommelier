@@ -4,6 +4,11 @@
   "modified": "2026-12-04",
   "published": "2026-12-04"
  },
+ "best-ai-chatbots-for-customer-support": {
+  "hash": "932f8b8e13e4",
+  "modified": "2026-12-16",
+  "published": "2026-12-16"
+ },
  "best-ai-meeting-note-takers": {
   "hash": "c6127140ed21",
   "modified": "2026-11-26",
@@ -206,6 +211,9 @@
  },
  "og:best-ai-automation-tools": {
   "sig": "1d5c3a3b1a"
+ },
+ "og:best-ai-chatbots-for-customer-support": {
+  "sig": "cc47cad61c"
  },
  "og:best-ai-meeting-note-takers": {
   "sig": "6a960f7939"
