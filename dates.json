@@ -54,6 +54,11 @@
   "modified": "2026-11-28",
   "published": "2026-11-26"
  },
+ "best-elevenlabs-alternatives": {
+  "hash": "cfe9e32ff3cc",
+  "modified": "2026-12-17",
+  "published": "2026-12-17"
+ },
  "best-otter-ai-alternatives": {
   "hash": "7ad06a1ac923",
   "modified": "2026-12-13",
@@ -169,6 +174,11 @@
   "modified": "2026-11-29",
   "published": "2026-11-29"
  },
+ "elevenlabs-pricing": {
+  "hash": "1d928c9bbb69",
+  "modified": "2026-12-17",
+  "published": "2026-12-17"
+ },
  "elevenlabs-vs-descript": {
   "hash": "319db7def8a3",
   "modified": "2026-12-15",
@@ -252,6 +262,9 @@
  "og:best-ai-writing-tools": {
   "sig": "d6c1543f49"
  },
+ "og:best-elevenlabs-alternatives": {
+  "sig": "41f36420bd"
+ },
  "og:best-otter-ai-alternatives": {
   "sig": "9a0f97e60c"
  },
@@ -324,6 +337,9 @@
  "og:blog-what-is-rytr-used-for": {
   "sig": "45ebf62632"
  },
+ "og:elevenlabs-pricing": {
+  "sig": "657c2da314"
+ },
  "og:elevenlabs-vs-descript": {
   "sig": "ec3947c94b"
  },
@@ -369,6 +385,9 @@
  "og:synthesia-vs-heygen": {
   "sig": "409160a2b1"
  },
+ "og:synthesia-vs-invideo": {
+  "sig": "8d5de9ac19"
+ },
  "og:tldv-vs-fathom": {
   "sig": "c8e2c967aa"
  },
@@ -397,6 +416,11 @@
   "hash": "fd85f7a6c301",
   "modified": "2026-11-26",
   "published": "2026-11-26"
+ },
+ "synthesia-vs-invideo": {
+  "hash": "7f63c6384b54",
+  "modified": "2026-12-17",
+  "published": "2026-12-17"
  },
  "tldv-vs-fathom": {
   "hash": "6ba1e4dba6c9",

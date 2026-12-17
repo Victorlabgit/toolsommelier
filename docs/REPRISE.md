@@ -39,6 +39,10 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 - Portails affiliés : synthesia.getrewardful.com, affiliates.rytr.me, portail FirstPromoter Fireflies, Cello (tl;dv), app.impact.com (InVideo).
 - IndexNow : clé publique `6569fc83f4f3f0dc3af02b621d2590d1`.
 
+## Série comparative et comparateur (décision du 17/12/2026)
+- Pages « X vs Y », « X alternatives », « X pricing explained » pour les outils affiliés actifs : prix et fonctions lus sur les pages officielles, champ `"checked"` (date ISO) affiché en haut et sous les tableaux. Pages pricing : `"picks": []` + bloc `"plans"` (voir `render_plans` dans build.py). Exemples publiés le 17/12 : synthesia-vs-invideo, best-elevenlabs-alternatives, elevenlabs-pricing. Suite de la série et revérification mensuelle des prix : voir le QG (ops/marques/tool-sommelier.md).
+- Comparateur `/which-ai-tool.html` : règles dans `quiz.py` (ordre des picks des guides + bonus selon les réponses, jamais la commission), événement Umami `tool-quiz-done`. Lien dans le menu et sur l'accueil.
+
 ## Tâches programmées
 Depuis le 02/12/2026, tout passe par le QG (dépôt `Victorlabgit/mon-qg`, dossier `ops/`, qui fait foi) : tâche « Matin » (article du jour, page comparative lun/mar/jeu/sam, guide dim/mer/ven), « Suivi » 18 h (commentaires FB/IG, réponses d'affiliation par Gmail), « Séance PC » lun et jeu 14 h (indexation, IndexNow, LinkedIn, affiliations, rapport du lundi), « Soir » (récap). Fiche de la marque : `ops/marques/tool-sommelier.md`. Les anciennes tâches Tool Sommelier sont désactivées. Newsletter « The Weekly Pairing » désactivée (aucun abonné).
 
