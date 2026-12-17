@@ -189,6 +189,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "fireflies-vs-notta": {
+  "hash": "209719686ea8",
+  "modified": "2026-12-17",
+  "published": "2026-12-17"
+ },
  "fireflies-vs-otter": {
   "hash": "4a7e2584f6f9",
   "modified": "2026-11-27",
@@ -330,6 +335,9 @@
  },
  "og:fireflies-vs-fathom": {
   "sig": "c2947c0360"
+ },
+ "og:fireflies-vs-notta": {
+  "sig": "fea9e6cdd9"
  },
  "og:fireflies-vs-otter": {
   "sig": "3a8f59725d"

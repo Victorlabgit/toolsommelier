@@ -924,6 +924,58 @@ ARTICLES = [
 },
 # ---------------------------------------------------------------------------
 {
+"slug": "fireflies-vs-notta",
+"category": "Head-to-head",
+"title": "Fireflies vs Notta: Which AI Note Taker to Pick?",
+"h1": "Fireflies.ai vs Notta: which AI note taker fits your meetings?",
+"description": "Fireflies.ai vs Notta compared on free plans, languages, translation, bot-free recording, CRM integrations and security, to pick the AI note taker that fits.",
+"read": 7,
+"intro": """<p>Fireflies.ai and Notta are often shortlisted together, and Notta even publishes its own page comparing itself with Fireflies. Both send a bot to your Zoom, Google Meet and Microsoft Teams calls, transcribe them, write AI summaries and push notes into CRMs and other tools. Both offer a free plan, mobile apps and a Chrome extension.</p>
+<p>The difference is in what each one is built around. Fireflies is a meeting memory for teams: an archive of every call, searchable with its AskFred assistant, in more than 100 languages. Notta is a transcription and translation tool first: live translation during meetings, bilingual transcripts, and a desktop app that records without a bot joining the call. Which of those two jobs matters more should decide the pairing.</p>""",
+"verdict": """<p><strong>Choose Fireflies.ai</strong> if your team wants a searchable library of every call, a free plan that is not capped per conversation, and notes flowing into a CRM, Slack or a project tool.</p>
+<p><strong>Choose Notta</strong> if you meet across languages and need live translation or bilingual transcripts, want to record without a bot in the call, or transcribe a lot of uploaded files and in-person conversations.</p>""",
+"picks": [
+ {"tool": "Fireflies.ai", "label": "Pick for team memory", "best_for": "Teams that want every call searchable and wired into their tools", "free": "Yes, storage capped at 400 minutes (per Fireflies)",
+  "note": "A well-connected blend that keeps every conversation in the cellar.",
+  "body": "Fireflies records and transcribes your calls and turns them into a searchable library with AI summaries, action items and AskFred, its assistant for questioning past meetings. Its official pricing guide cites transcription in 100+ languages; Multi-language Mode, for meetings that switch language mid-call, is listed on Business. On the Free plan, its pricing guide lists unlimited transcription for shared bot meetings, the Chrome extension and the mobile app, but caps storage at 400 minutes and does not export transcripts or summaries; video recording, downloads and unlimited integrations start on Pro, with CRM updates to Salesforce and HubSpot. Fireflies says it is SOC 2 Type II compliant and ISO/IEC 42001 certified on every plan, including Free, and Enterprise adds HIPAA readiness with a BAA.",
+  "pros": ["Transcription in 100+ languages, according to Fireflies", "Free plan not capped per conversation, only by storage", "Searchable call library with AskFred and deep integrations"],
+  "cons": ["No exports and limited integrations on the free plan", "Multi-language Mode only from Business"]},
+ {"tool": "Notta", "label": "Pick for languages and translation", "best_for": "Multilingual teams, interviews and in-person recordings", "free": "Yes, 120 minutes a month, up to 3 minutes per conversation (per Notta)",
+  "note": "A cosmopolitan pour that speaks your guests' language.",
+  "body": "Notta transcribes meetings through a bot that joins Zoom, Google Meet, Microsoft Teams or Webex, or without a bot through Notta Desktop, which it says works with 40+ apps. Its site cites 58+ transcription languages, bilingual transcription in 23 languages and real-time translation in 80 languages. iOS and Android apps, a Chrome extension and file uploads cover interviews and in-person meetings. Notta's pricing page shows how the plans scale: the Free plan allows 120 minutes a month, up to 3 minutes per conversation; Pro raises the limit and adds transcript export and translation; Business adds unlimited transcription, web meeting video recording and CRM and Zapier integration. Notta lists SOC 2 Type II, ISO 27001, GDPR and HIPAA compliance.",
+  "pros": ["Live translation and bilingual transcripts, according to Notta", "Bot-free recording with Notta Desktop", "Mobile apps and uploads for interviews and in-person meetings"],
+  "cons": ["Free plan capped at 3 minutes per conversation, per Notta", "Video recording and CRM integration only from Business"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Fireflies.ai</th><th>Notta</th></tr>
+<tr><td>Zoom, Google Meet, Teams</td><td>Yes, via its bot</td><td>Yes, via its bot or bot-free with Notta Desktop</td></tr>
+<tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>58+ (per Notta)</td></tr>
+<tr><td>Translation</td><td>Multi-language Mode for mixed-language calls, from Business</td><td>Real-time translation and bilingual transcripts</td></tr>
+<tr><td>Free plan</td><td>Yes, 400 minutes of storage, no exports</td><td>Yes, 120 minutes a month, up to 3 minutes per conversation</td></tr>
+<tr><td>Video recording</td><td>From Pro</td><td>From Business</td></tr>
+<tr><td>CRM integrations</td><td>Salesforce and HubSpot updates from Pro</td><td>CRM and Zapier integration from Business</td></tr>
+<tr><td>Security claims</td><td>SOC 2 Type II, ISO/IEC 42001; HIPAA-ready on Enterprise</td><td>SOC 2 Type II, ISO 27001, GDPR, HIPAA</td></tr>
+</table></div>
+<p class="small-note">Sources: Fireflies.ai's official pricing guide and Notta's pricing page and its own Notta vs Fireflies page, checked in December 2026. Limits change often, so check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>Sales team that must log calls in HubSpot or Salesforce:</strong> Fireflies, where CRM updates start on Pro; Notta adds CRM integration on Business.</li>
+<li><strong>Calls with clients who speak another language:</strong> Notta, for live translation and bilingual transcripts.</li>
+<li><strong>Interviews, lectures or meetings where a bot would feel intrusive:</strong> Notta Desktop records without a bot; both tools also have mobile apps.</li>
+<li><strong>Solo user who wants free notes on full-length calls:</strong> Fireflies, since Notta's free plan stops at 3 minutes per conversation. See <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>do you need a memory of your meetings, or a translator in them?</strong> A searchable library of every call, wired into your team's tools → Fireflies. Live translation, bilingual transcripts and bot-free recording → Notta. Both have free plans, so record the same call with each, compare the summaries, and always tell participants they are being recorded.</p>
+<p>Comparing more than two tools? Our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> also covers Otter, Fathom and tl;dv, and our <a href="/best-otter-ai-alternatives.html">best Otter.ai alternatives</a> guide includes Notta. Weighing Fireflies against its oldest rival? Read <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a>.</p>""",
+"faq": [
+ ("Is Fireflies better than Notta?", "Neither is better overall. Fireflies suits teams that want a searchable call library and integrations; Notta suits people who need translation, bilingual transcripts or bot-free recording."),
+ ("Is Notta free?", "Yes, with limits. Notta's pricing page lists a Free plan with 120 transcription minutes a month, up to 3 minutes per conversation, for one seat. Pro and Business raise those limits."),
+ ("Which supports more languages, Fireflies or Notta?", "Fireflies cites transcription in 100+ languages. Notta cites 58+ transcription languages, plus real-time translation in 80 languages and bilingual transcription in 23. Check each list for your own languages."),
+ ("Can Notta record meetings without a bot?", "Yes. Notta says its desktop app records on your device without a bot joining the call, and works with 40+ apps. Its bot can also join Zoom, Google Meet, Teams and Webex."),
+],
+},
+# ---------------------------------------------------------------------------
+{
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
 "title": "Best AI Meeting Note Takers: Otter vs Fireflies vs Fathom vs tl;dv",
