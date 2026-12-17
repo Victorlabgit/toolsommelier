@@ -69,6 +69,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "blog/can-you-use-murf-ai-commercially": {
+  "hash": "bc32f6a7e67f",
+  "modified": "2026-12-17",
+  "published": "2026-12-17"
+ },
  "blog/does-fireflies-work-with-microsoft-teams": {
   "hash": "61dadd306645",
   "modified": "2026-12-04",
@@ -253,6 +258,9 @@
  },
  "og:blog-can-you-use-elevenlabs-commercially": {
   "sig": "657ea1c18d"
+ },
+ "og:blog-can-you-use-murf-ai-commercially": {
+  "sig": "91f189b2e8"
  },
  "og:blog-does-fireflies-work-with-microsoft-teams": {
   "sig": "05a9047586"
