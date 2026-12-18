@@ -38,6 +38,7 @@
 - [ElevenLabs pricing explained: which plan fits your voice work?](https://toolsommelier.com/elevenlabs-pricing.html): ElevenLabs pricing explained from its official page: Free, Starter, Creator, Pro, Scale, Business and Enterprise, credits, licence and which plan to pick.
 
 ## Journal (quick answers)
+- [Synthesia custom avatar: how to create your own AI presenter](https://toolsommelier.com/blog/synthesia-custom-avatar.html): Synthesia custom avatar options explained: Personal Avatars from a photo or a video, Studio Avatars and Avatar Builder, the plans that include them, consent.
 - [Can you use Murf AI commercially? What each plan allows](https://toolsommelier.com/blog/can-you-use-murf-ai-commercially.html): Can you use Murf AI commercially? Yes, on any paid plan. What the free trial allows, when a Business License or broadcast rights apply, and what to avoid.
 - [How to use Fireflies.ai with Zoom: setup, settings and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-zoom.html): How to use Fireflies.ai with Zoom: connect the integration, change the Zoom settings that block the notetaker, invite it to a call, and know its limits.
 - [Is InVideo AI free? The free plan, its limits and the watermark](https://toolsommelier.com/blog/is-invideo-ai-free.html): Is InVideo AI free? It has a free tier with a weekly limit and watermarked exports, but its pricing page shows paid plans only. What InVideo's help center says.

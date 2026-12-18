@@ -159,6 +159,11 @@
   "modified": "2026-12-10",
   "published": "2026-12-10"
  },
+ "blog/synthesia-custom-avatar": {
+  "hash": "830acc16395a",
+  "modified": "2026-12-18",
+  "published": "2026-12-18"
+ },
  "blog/synthesia-languages": {
   "hash": "35fff36471dc",
   "modified": "2026-12-02",
@@ -327,6 +332,9 @@
  },
  "og:blog-rytr-chrome-extension": {
   "sig": "d94663f8ee"
+ },
+ "og:blog-synthesia-custom-avatar": {
+  "sig": "2cecc99951"
  },
  "og:blog-synthesia-languages": {
   "sig": "4b19c1fe96"

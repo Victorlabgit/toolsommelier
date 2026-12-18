@@ -21,6 +21,69 @@ Fields:
 
 POSTS = [
 {
+"slug": "synthesia-custom-avatar",
+"title": "Synthesia Custom Avatar: How to Create Your Own",
+"h1": "Synthesia custom avatar: how to create your own AI presenter",
+"description": "Synthesia custom avatar options explained: Personal Avatars from a photo or a video, Studio Avatars and Avatar Builder, the plans that include them, consent.",
+"date": "2026-12-18",
+"category": "Video",
+"read": 5,
+"guide": "best-ai-video-generators",
+"tools": ["Synthesia", "HeyGen"],
+"answer": "<p>Yes, you can create a custom avatar in Synthesia. Its help center describes Personal Avatars made from a single photo or a short video (on paid plans, starting with Starter), a Custom Studio Avatar sold as a paid add-on, and an Avatar Builder for invented characters on every plan. An avatar of a real person always requires a consent video recorded live by that person.</p>",
+"body": """
+<p>A stock presenter is fine for a first test, but most teams quickly want a face of their own: the founder, the trainer, the head of HR. That is what a Synthesia custom avatar is for. Synthesia actually offers several ways to get one, with different plans, effort and realism, and the names are easy to mix up. Here is what Synthesia's help center and pricing page say, checked on December 18, 2026.</p>
+
+<h2>The four routes to your own avatar</h2>
+<p>Synthesia's help article on avatar types separates stock avatars, which every plan includes, from the avatars you create yourself:</p>
+<ul>
+<li><strong>Personal Avatar from a photo.</strong> The route Synthesia recommends. It is made from a single uploaded image and, per the help center, comes with hand gestures, customizable outfits and backgrounds, and B-roll.</li>
+<li><strong>Personal Avatar from a video.</strong> Recorded with a webcam or a phone and labelled "Legacy" in the app. The help center says it is not customizable and uses looped gestures.</li>
+<li><strong>Custom Studio Avatar.</strong> Filmed in a studio or with a high-quality home setup. Synthesia describes it as offering "the highest level of realism", but the look is fixed at filming.</li>
+<li><strong>Avatar Builder.</strong> Creates realistic or stylized characters, including non-human ones, from a starter concept or a text prompt. It is a way to invent a presenter, not to copy yourself.</li>
+</ul>
+
+<h2>Which Synthesia plans include a custom avatar?</h2>
+<p>Personal Avatars are a paid-plan feature. The help center lists an allowance of 3 Personal Avatars on Starter and 5 on Pro, while Team and Enterprise are listed as unlimited (the pricing page adds "subject to reasonable consumption and compute"). Annual-plan users can buy extra avatars as a paid add-on through support, and deleting an avatar hands its slot back to your account.</p>
+<p>The Custom Studio Avatar is separate: Synthesia lists it as a paid add-on for annual Starter plans and above, and on Enterprise. Avatar Builder, by contrast, is listed on all plans, including the free Basic plan. So on the free tier you can invent a character, but you cannot make an avatar of yourself; we cover the rest of that plan in <a href="/blog/is-synthesia-free.html">is Synthesia free?</a> Plans and add-on prices change, so confirm them on the {{tool:Synthesia|official Synthesia pricing page}}; we do not quote prices here.</p>
+
+<h2>How to create a Personal Avatar from a photo</h2>
+<p>Synthesia's help center gives these steps:</p>
+<ol>
+<li>Open the Avatars page and click <strong>Create avatar</strong>.</li>
+<li>Choose <strong>Create Your Personal Avatar</strong>, then <strong>Create my Avatar</strong>, and select the <strong>Express-2 Avatar</strong>.</li>
+<li>Upload a photo or take one with your webcam. Synthesia asks for a clear, well-lit picture, ideally waist-up, showing only you, and suggests showing your teeth for better lip sync.</li>
+<li>Optionally record a voice sample to clone your voice. If you skip it, the avatar speaks with a Synthesia voice.</li>
+<li>Record and submit the consent video when prompted.</li>
+</ol>
+<p>Per the help center, the avatar typically generates within minutes of the photo and consent step, unless the consent check needs a manual review. You can then change outfits and backgrounds without starting again.</p>
+
+<h2>How to create one from a video</h2>
+<p>For the video route, Synthesia asks for a single, continuous take of between 1 and 5 minutes, with only one person in the foreground, in .mp4, .mov or .webm format up to 2GB. You can record with your webcam, reading the on-screen script, or upload footage. Keep your mouth visible, wear plain clothes rather than patterns, and speak naturally. Your voice is cloned in the same recording and consent process, so there is no separate step. The help center says this type of avatar processes in about one business day.</p>
+
+<h2>Consent: the rule you cannot skip</h2>
+<p>Every avatar of a real person needs a consent video, recorded live in the browser by the person the avatar represents, including an on-screen passcode. Uploaded consent footage is not accepted, and the person in the footage and in the consent video must be the same. Synthesia's help center adds that avatars of public figures, or of anyone who has not given explicit consent, are not allowed. It recommends the latest Chrome or Edge for the recording, since Safari is not fully supported. Common reasons for rejection are a problem with the consent video, footage stitched from several clips, or a length outside the 1 to 5 minute range.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>A photo avatar is not a recording of you.</strong> Synthesia says it does not learn your personal movements: body language is generated to match the script, and photo quality directly affects realism.</li>
+<li><strong>Changing your look means new consent.</strong> You can create a new version of the avatar, but you must record consent again.</li>
+<li><strong>Developers using the API.</strong> Per the help center, only Express-1 based avatars (certain stock avatars and the Custom Studio Avatar) are API-compatible.</li>
+<li><strong>Free-plan users.</strong> No Personal Avatar on Basic: you would need Starter or above.</li>
+<li><strong>Creators who mainly post to social media.</strong> A tool built around personal avatars may suit you better; see our <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a> comparison.</li>
+</ul>
+
+<h2>What to do next</h2>
+<p>If your goal is training or company updates presented by a familiar face, start with a photo-based Personal Avatar on a paid {{tool:Synthesia}} plan, then test it on a real script before you roll it out. Your avatar also works with slide-based content: see <a href="/blog/synthesia-powerpoint-to-video.html">how to turn a PowerPoint into a video with Synthesia</a>. To compare it with other avatar platforms and prompt-to-video tools, read our guide to the <a href="/best-ai-video-generators.html">best AI video generators</a>; if you already know Synthesia is not the right pour, the same <a href="/best-ai-video-generators.html">video guide</a> lists who each alternative suits.</p>
+""",
+"faq": [
+("Can I create my own avatar in Synthesia?", "Yes. Synthesia's help center describes Personal Avatars created from a photo or a short video on paid plans, a Custom Studio Avatar as a paid add-on, and an Avatar Builder for invented characters on all plans."),
+("Is a Synthesia custom avatar free?", "Not an avatar of yourself. Personal Avatars are listed on paid plans, starting with Starter. The free Basic plan includes stock avatars and the Avatar Builder for invented characters."),
+("How long does it take to create a Synthesia Personal Avatar?", "Per Synthesia's help center, a photo-based avatar typically generates within minutes after the photo and consent step, and a video-based avatar processes in about one business day."),
+("Can I make an avatar of someone else?", "Only with that person's own live consent video. Synthesia says avatars of public figures, or of anyone without explicit consent, are not allowed."),
+],
+},
+{
 "slug": "can-you-use-murf-ai-commercially",
 "title": "Can You Use Murf AI Commercially? Plans and Rights",
 "h1": "Can you use Murf AI commercially? What each plan allows",
