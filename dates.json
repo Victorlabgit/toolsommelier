@@ -19,6 +19,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "best-ai-tools-for-course-creators": {
+  "hash": "2cf34de0223e",
+  "modified": "2026-12-18",
+  "published": "2026-12-18"
+ },
  "best-ai-tools-for-podcasters": {
   "hash": "b6cec16aca28",
   "modified": "2026-12-09",
@@ -250,6 +255,9 @@
  },
  "og:best-ai-seo-content-tools": {
   "sig": "09e82589e6"
+ },
+ "og:best-ai-tools-for-course-creators": {
+  "sig": "940c79e033"
  },
  "og:best-ai-tools-for-podcasters": {
   "sig": "0ff70ee666"

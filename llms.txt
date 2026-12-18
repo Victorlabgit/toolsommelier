@@ -37,6 +37,7 @@
 - [The best ElevenLabs alternatives, paired to the voice job you need](https://toolsommelier.com/best-elevenlabs-alternatives.html): The best ElevenLabs alternatives compared from official pages: Murf AI for training voiceovers, WellSaid for teams, Descript for editing, Speechify for listening.
 - [ElevenLabs pricing explained: which plan fits your voice work?](https://toolsommelier.com/elevenlabs-pricing.html): ElevenLabs pricing explained from its official page: Free, Starter, Creator, Pro, Scale, Business and Enterprise, credits, licence and which plan to pick.
 - [The best Murf AI alternatives, paired to the voice job you need](https://toolsommelier.com/best-murf-ai-alternatives.html): The best Murf AI alternatives compared from official pages: ElevenLabs for expressive voices, LOVO for voice plus video, WellSaid for teams, Descript to edit.
+- [The best AI tools for course creators, paired to each part of a lesson](https://toolsommelier.com/best-ai-tools-for-course-creators.html): Best AI tools for course creators, from official pages: Synthesia for presenter lessons, Murf AI for narrated slides, Descript to edit, ElevenLabs for dubbing.
 
 ## Journal (quick answers)
 - [Synthesia custom avatar: how to create your own AI presenter](https://toolsommelier.com/blog/synthesia-custom-avatar.html): Synthesia custom avatar options explained: Personal Avatars from a photo or a video, Studio Avatars and Avatar Builder, the plans that include them, consent.
