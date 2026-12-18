@@ -93,6 +93,7 @@ LINKS = {
     "ElevenLabs":  {"url": "https://try.elevenlabs.io/q2j4i44qw31b", "aff": True},
     "Murf AI":     {"url": "https://get.murf.ai/789fnpd8czps", "aff": True},
     "WellSaid":    {"url": "https://www.wellsaid.io", "aff": False},
+    "LOVO":        {"url": "https://lovo.ai", "aff": False},
     "Descript":    {"url": "https://www.descript.com","aff": False},
     "Speechify":   {"url": "https://speechify.com",   "aff": False},
     "Synthesia":   {"url": "https://www.synthesia.io/?via=toolsommelier", "aff": True},

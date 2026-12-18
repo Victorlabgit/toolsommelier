@@ -59,6 +59,11 @@
   "modified": "2026-12-17",
   "published": "2026-12-17"
  },
+ "best-murf-ai-alternatives": {
+  "hash": "0e0e72c73085",
+  "modified": "2026-12-18",
+  "published": "2026-12-18"
+ },
  "best-otter-ai-alternatives": {
   "hash": "7ad06a1ac923",
   "modified": "2026-12-13",
@@ -269,6 +274,9 @@
  },
  "og:best-elevenlabs-alternatives": {
   "sig": "41f36420bd"
+ },
+ "og:best-murf-ai-alternatives": {
+  "sig": "92b187c5bb"
  },
  "og:best-otter-ai-alternatives": {
   "sig": "9a0f97e60c"
