@@ -39,6 +39,7 @@
 - [The best Murf AI alternatives, paired to the voice job you need](https://toolsommelier.com/best-murf-ai-alternatives.html): The best Murf AI alternatives compared from official pages: ElevenLabs for expressive voices, LOVO for voice plus video, WellSaid for teams, Descript to edit.
 - [The best AI tools for course creators, paired to each part of a lesson](https://toolsommelier.com/best-ai-tools-for-course-creators.html): Best AI tools for course creators, from official pages: Synthesia for presenter lessons, Murf AI for narrated slides, Descript to edit, ElevenLabs for dubbing.
 - [Synthesia pricing explained: which plan fits your videos?](https://toolsommelier.com/synthesia-pricing.html): Synthesia pricing explained from its official page: Basic, Starter, Pro, Team and Enterprise, what a credit buys in video minutes and which plan to pick.
+- [The best AI presentation makers, paired to the deck you need](https://toolsommelier.com/best-ai-presentation-makers.html): Best AI presentation makers, from official pages: Gamma for a fast first deck, Plus AI inside PowerPoint and Google Slides, Beautiful.ai for teams, Pitch.
 
 ## Journal (quick answers)
 - [Does tl;dv work with Microsoft Teams? Setup, recording and limits](https://toolsommelier.com/blog/does-tldv-work-with-microsoft-teams.html): Does tl;dv work with Microsoft Teams? Yes: auto-record from your Outlook calendar, or record with the desktop app, with or without a bot. Setup and limits.

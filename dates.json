@@ -14,6 +14,11 @@
   "modified": "2026-11-26",
   "published": "2026-11-26"
  },
+ "best-ai-presentation-makers": {
+  "hash": "9f1fa2c2617e",
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
  "best-ai-seo-content-tools": {
   "hash": "f066337fed70",
   "modified": "2026-11-27",
@@ -257,6 +262,9 @@
  },
  "og:best-ai-meeting-note-takers": {
   "sig": "6a960f7939"
+ },
+ "og:best-ai-presentation-makers": {
+  "sig": "0a9fe56f9e"
  },
  "og:best-ai-seo-content-tools": {
   "sig": "09e82589e6"
