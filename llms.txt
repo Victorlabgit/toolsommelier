@@ -40,6 +40,7 @@
 - [The best AI tools for course creators, paired to each part of a lesson](https://toolsommelier.com/best-ai-tools-for-course-creators.html): Best AI tools for course creators, from official pages: Synthesia for presenter lessons, Murf AI for narrated slides, Descript to edit, ElevenLabs for dubbing.
 
 ## Journal (quick answers)
+- [Does tl;dv work with Microsoft Teams? Setup, recording and limits](https://toolsommelier.com/blog/does-tldv-work-with-microsoft-teams.html): Does tl;dv work with Microsoft Teams? Yes: auto-record from your Outlook calendar, or record with the desktop app, with or without a bot. Setup and limits.
 - [Synthesia custom avatar: how to create your own AI presenter](https://toolsommelier.com/blog/synthesia-custom-avatar.html): Synthesia custom avatar options explained: Personal Avatars from a photo or a video, Studio Avatars and Avatar Builder, the plans that include them, consent.
 - [Can you use Murf AI commercially? What each plan allows](https://toolsommelier.com/blog/can-you-use-murf-ai-commercially.html): Can you use Murf AI commercially? Yes, on any paid plan. What the free trial allows, when a Business License or broadcast rights apply, and what to avoid.
 - [How to use Fireflies.ai with Zoom: setup, settings and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-zoom.html): How to use Fireflies.ai with Zoom: connect the integration, change the Zoom settings that block the notetaker, invite it to a call, and know its limits.

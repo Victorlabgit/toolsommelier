@@ -21,6 +21,72 @@ Fields:
 
 POSTS = [
 {
+"slug": "does-tldv-work-with-microsoft-teams",
+"title": "Does tl;dv Work With Microsoft Teams? Setup and Limits",
+"h1": "Does tl;dv work with Microsoft Teams? Setup, recording and limits",
+"description": "Does tl;dv work with Microsoft Teams? Yes: auto-record from your Outlook calendar, or record with the desktop app, with or without a bot. Setup and limits.",
+"date": "2026-12-20",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["tl;dv", "Fireflies.ai", "Fathom"],
+"answer": "<p>Yes, tl;dv works with Microsoft Teams. Its help center describes two routes: auto-record, where a notetaker bot asks to join the Teams meetings on your calendar, and the tl;dv desktop app, which can start a recording manually with the bot or capture audio without one. With the bot, the meeting host has to admit it, or nothing is recorded.</p>",
+"body": """
+<p>Does tl;dv work with Microsoft Teams, or only with Google Meet, where it started? It does: tl;dv's own Teams page says you can record Teams meetings "with the bot or the desktop app". The setup is a little different from Meet, though, because there is no browser extension to lean on. Here is what tl;dv's help center and Teams page say, read on December 20, 2026. We describe the documented workflow; we did not run a test of our own for this article.</p>
+
+<h2>Route 1: auto-record from your calendar</h2>
+<p>tl;dv's help center calls auto-recording "the best way to ensure reliable recording of all your meetings across providers (Google Meet, Zoom or MS Teams)". The calendar link is automatic: sign in to {{tool:tl;dv}} with your Microsoft account and it connects to your Outlook calendar (sign in with Google and it connects to Google Calendar instead). Then open your preferences and set <strong>Auto-record calendar events</strong>. The Teams help article lists three choices:</p>
+<ul>
+<li><strong>All meetings.</strong></li>
+<li><strong>Internal meetings:</strong> every participant shares your email domain.</li>
+<li><strong>External meetings:</strong> at least one participant has a different domain.</li>
+</ul>
+<p>Two caveats from the same documentation. If you signed up with a public address such as Outlook.com or Gmail, you cannot choose internal-only or external-only, since those rules rely on a company domain. And the option to record only the meetings you actually join is tied to the Chrome extension for Google Meet, so it does not help on Teams.</p>
+
+<h2>Route 2: record one Teams meeting manually</h2>
+<p>For a single call, tl;dv's Teams article gives three ways in:</p>
+<ol>
+<li>Install the tl;dv desktop app, open the Teams meeting and choose <strong>Start recording</strong>.</li>
+<li>Paste the meeting invite link, and its passcode if there is one, into tl;dv.</li>
+<li>Click <strong>Record now</strong> on your tl;dv homepage.</li>
+</ol>
+<p>The desktop app is documented for Windows and macOS. Once installed it sits in the Windows system tray or the macOS menu bar, and it can prompt you to record when it detects that a meeting has started; you can switch those prompts off under Settings, Desktop App, Live meeting notifications.</p>
+
+<h2>The host must admit the bot</h2>
+<p>This is the step that decides whether you get a recording. Even with auto-record on, the tl;dv bot still requests to join, and the Teams help article says the meeting host must admit it; if the bot cannot join, the meeting is not recorded. So when you are a guest in someone else's Teams meeting, warn the organizer that a notetaker will knock. The upside, in tl;dv's words, is transparency: all participants can see the recorder in the call. To skip a meeting, deny the bot entry when it arrives.</p>
+
+<h2>Recording Teams without a bot</h2>
+<p>If a visible bot is a problem, the desktop app can record without one. Per the help center, it captures system audio in the background while you join the meeting normally, on any platform that outputs audio, Teams included. The trade-offs are stated plainly:</p>
+<ul>
+<li><strong>Audio only.</strong> It records your microphone and system audio, not video, screen sharing or chat.</li>
+<li><strong>Everything your computer plays is captured,</strong> including music and notification sounds.</li>
+<li><strong>On a Mac,</strong> you must grant Screen Recording and Microphone permissions in System Settings, or no audio is recorded.</li>
+<li><strong>Telling people is on you.</strong> tl;dv says recording notifications "may not appear automatically" and that it is your responsibility to inform participants and follow privacy laws.</li>
+</ul>
+
+<h2>What you get after a Teams call</h2>
+<p>During a bot recording you can pin key moments; tl;dv timestamps those notes and keeps them with the recording. Afterwards the transcript and AI notes are generated automatically. tl;dv's Teams page advertises speaker-recognition transcripts in 100+ languages, with every word timestamped to the recording, and keyword search across past calls. Its help article adds that full AI summaries require the Pro plan; our post <a href="/blog/is-tldv-free.html">is tl;dv free?</a> covers what the free plan includes, and prices belong on the {{tool:tl;dv|official tl;dv pricing page}}, not here. In your preferences you can also email the notes and the recording link to invitees after each meeting, or keep them to yourself.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Per-meeting language choice.</strong> tl;dv's preferences article says picking a language for one meeting needs the Chrome extension and is not supported for Zoom or Teams via the desktop app. You set one transcript language in your preferences, and tl;dv transcribes what is spoken without translating it.</li>
+<li><strong>Guests without a cooperative host.</strong> No admission, no bot recording. The botless mode is the fallback, with audio only.</li>
+<li><strong>Consent.</strong> The consent request email is a GDPR add-on; see <a href="/blog/is-tldv-gdpr-compliant.html">is tl;dv GDPR compliant?</a></li>
+<li><strong>Not for meetings where recording is off-limits,</strong> such as some HR, legal or medical conversations, whatever the tool.</li>
+<li><strong>Teams admins.</strong> The articles we read do not say what a Microsoft 365 administrator has to allow. If your company restricts outside participants or apps, ask IT before you rely on it.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>For a Teams-first company, the cleanest pairing is auto-record set to all or external meetings, with the desktop app kept for unplanned calls and for the rare meeting where a bot is not welcome. If you also use Meet, our guide on <a href="/blog/how-to-use-tldv-with-google-meet.html">how to use tl;dv with Google Meet</a> covers the extension route. To compare with its closest rival on Teams, read <a href="/blog/does-fireflies-work-with-microsoft-teams.html">does Fireflies.ai work with Microsoft Teams?</a> and our <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> pairing; {{tool:Fireflies.ai}} and {{tool:Fathom}} are the two alternatives most teams shortlist. The full field is in our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>, and that <a href="/best-ai-meeting-note-takers.html">note taker comparison</a> links each official pricing page.</p>
+""",
+"faq": [
+("Does tl;dv work with Microsoft Teams?", "Yes. tl;dv's help center describes recording Microsoft Teams meetings automatically from your calendar with its notetaker bot, or manually with the tl;dv desktop app, an invite link or the \"Record now\" button."),
+("Do I need the desktop app to record Teams with tl;dv?", "No. With auto-record on, tl;dv sends its bot to the Teams meetings on your calendar. The desktop app is for starting a recording manually, or for recording audio without a bot."),
+("Can tl;dv record a Teams meeting without a bot?", "Yes, with the desktop app on Windows or macOS. Per tl;dv, this mode records audio only (your microphone and system audio), not video, screen sharing or chat, and you must inform participants yourself."),
+("Why didn't tl;dv record my Teams meeting?", "Most often because the bot was not admitted. tl;dv says the meeting host must admit the bot, and that if it cannot join, the meeting is not recorded."),
+],
+},
+{
 "slug": "synthesia-custom-avatar",
 "title": "Synthesia Custom Avatar: How to Create Your Own",
 "h1": "Synthesia custom avatar: how to create your own AI presenter",
