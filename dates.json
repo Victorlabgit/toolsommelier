@@ -408,6 +408,9 @@
  "og:rytr-vs-copy-ai": {
   "sig": "ebd5cdeb8a"
  },
+ "og:synthesia-pricing": {
+  "sig": "e680843114"
+ },
  "og:synthesia-vs-colossyan": {
   "sig": "a07a01e9b9"
  },
@@ -433,6 +436,11 @@
   "hash": "24721391be67",
   "modified": "2026-11-30",
   "published": "2026-11-30"
+ },
+ "synthesia-pricing": {
+  "hash": "e39d5ffaf693",
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
  },
  "synthesia-vs-colossyan": {
   "hash": "17debb022459",

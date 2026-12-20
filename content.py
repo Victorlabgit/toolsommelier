@@ -2066,4 +2066,68 @@ ARTICLES = [
  ("Can I sell a course made with AI voices?", "Generally yes on paid plans. Murf says all paid plans include commercial rights, and ElevenLabs lists a commercial licence from its Starter plan. The free plans do not list one."),
 ],
 },
+{
+"slug": "synthesia-pricing",
+"category": "Pricing",
+"checked": "2026-12-20",
+"title": "Synthesia Pricing Explained (2026): Every Plan Compared",
+"h1": "Synthesia pricing explained: which plan fits your videos?",
+"description": "Synthesia pricing explained from its official page: Basic, Starter, Pro, Team and Enterprise, what a credit buys in video minutes and which plan to pick.",
+"read": 6,
+"intro": """<p>Synthesia pricing now runs on credits. Every plan comes with a credit allowance, and the same pool pays for avatar videos, dubbing, surveys and Syren, its AI video agent. This page lists every plan as Synthesia displayed it on its official pricing page on December 20, 2026, then tells you which one fits which kind of work.</p>
+<p>We copy prices and allowances from the official page and re-check them on the 1st of every month. We did not run tests of our own. Prices are in US dollars, as displayed with the page's "Monthly" and "Yearly" toggles.</p>""",
+"verdict": """<ul>
+<li><strong>Just testing avatars:</strong> Basic, free, but videos carry a Synthesia watermark.</li>
+<li><strong>A solo creator or trainer making a few short videos a month:</strong> Starter, the first plan that lists downloads, no Synthesia logo and personal avatars.</li>
+<li><strong>Regular production with your brand on it:</strong> Pro, with more credits, branded video pages and interactive videos.</li>
+<li><strong>Several people producing together:</strong> Team, with a shared credit pool, Brand Kits and live collaboration.</li>
+<li><strong>A company that needs SSO or SCORM export:</strong> Enterprise, priced on request.</li>
+</ul>""",
+"plans": {"tool": "Synthesia",
+          "source": "https://www.synthesia.io/pricing",
+          "head": ["Plan", "Billed monthly", "Billed yearly", "Credits", "What it lists"],
+          "rows": [["Basic", "$0/month", "—", "500 a month", "Free allowance of 10 minutes of Studio video creation or dubbing and 3 survey responses; 9 AI avatars, 1 editor; videos carry a Synthesia watermark"],
+                   ["Starter", "$19/month", "$14/month ($168 billed yearly)", "1,250 a month, or 15,000 a year", "Download your content, remove the Synthesia logo, 125+ AI avatars, 3 personal avatars, 1 editor and 3 guests, chat/email support"],
+                   ["Pro", "$89/month", "$59/month ($708 billed yearly)", "6,000 a month, or 72,000 a year (higher credit levels available)", "5 Personal Avatars, branded video pages, interactive videos, custom fonts, 180+ AI avatars, 5 guests, priority chat/email support"],
+                   ["Team", "$99/month for 1 member", "$79/month for 1 member ($948 billed yearly)", "6,000 a month, or 72,000 a year, shared (higher credit levels available)", "Up to 5 team members (each added member $20/mo), unlimited guests, shared credit pool, 1-Click Translations into 140+ languages, unlimited Personal Avatars, live collaboration, Brand Kits"],
+                   ["Enterprise", "Price not public", "Price not public", "Custom credit volumes", "Unlimited Studio video minutes (fair usage policy applies), custom number of members, multiple workspaces, SAML/SSO and SCIM, SCORM export, 240+ AI avatars, Customer Success Manager"]],
+          "note": "The first-month and Holiday Sale discounts shown on the page that day are not included: these are the standard prices displayed next to them. The page does not say whether prices include taxes."},
+"picks": [],
+"extra": [
+ ("What a credit buys", """<p>Synthesia's pricing page describes credits as "the shared currency across all AI usage-based features", one common pool for everything you create. Its FAQ gives these rates:</p>
+<ul>
+<li><strong>Studio video:</strong> "a typical finished minute uses about 100 credits", more if the avatar is on screen throughout. Credits are counted on the avatar footage generated, not on the length of the finished video, and only new footage is charged when you edit and regenerate.</li>
+<li><strong>Dubbing:</strong> 80 credits per minute with lip-sync, 40 without.</li>
+<li><strong>Surveys:</strong> 100 credits per response, after the 3 responses included every month.</li>
+<li><strong>Syren:</strong> a 1-minute video "typically uses 1,000-2,000 credits", and actual usage may vary.</li>
+</ul>
+<p>Synthesia's own conversion on the plan table: Starter's credits make up to about 12 minutes of Studio video a month (about 150 minutes a year on the yearly plan), and Pro's or Team's entry level up to about 60 minutes a month (about 720 a year). The free allowance of 10 minutes of Studio video a month comes on top of paid credits, per the page.</p>
+<p>Three rules to know before you pick. Unused credits do not roll over: the allowance resets each billing period, while yearly plans get the year's credits upfront. If you run out, video creation and survey collection pause until the plan renews, unless you buy extra credits or move up a level. Credits bought separately are valid for 12 months.</p>"""),
+ ("What a seat buys", """<p>Basic, Starter and Pro are one-editor plans: the table lists 1 editor, plus 3 guests on Starter and 5 on Pro. Guests are there to comment, not to produce. Team is the first plan built for several editors: its price is displayed for 1 member, each added member is listed at $20 a month, up to 5 in total, and everyone draws on the same credit pool. Adding a colleague therefore adds a seat, not credits. Enterprise lists a custom number of members and several workspaces.</p>"""),
+ ("Which plan for which profile", """<ul>
+<li><strong>Curious, or preparing a demo:</strong> Basic. The watermark makes it a test bench rather than a publishing plan; see <a href="/blog/is-synthesia-free.html">is Synthesia free?</a></li>
+<li><strong>Solo trainer or course creator:</strong> Starter if about 12 minutes of new video a month is enough, and the yearly plan if you would rather spend the year's credits in a few bursts.</li>
+<li><strong>Marketer or L&amp;D specialist publishing every week:</strong> Pro, for roughly five times Starter's credits, interactive videos and 5 personal avatars. See <a href="/blog/synthesia-custom-avatar.html">how to create a Synthesia custom avatar</a>.</li>
+<li><strong>A small team sharing templates and a brand:</strong> Team, for Brand Kits, live collaboration and the shared pool. Count the extra seats in your budget.</li>
+<li><strong>A company with an LMS and security reviews:</strong> Enterprise, the only plan card that lists SCORM export and SAML/SSO. Its price is not public: you book a demo.</li>
+<li><strong>Localizing videos:</strong> every plan lists 140+ languages and voices; check dubbing minutes against your credits, and read our note on <a href="/blog/synthesia-languages.html">Synthesia languages</a>.</li>
+</ul>"""),
+ ("Add-ons and details that change the bill", """<ul>
+<li><strong>Pro and Team credit levels.</strong> Both plans are sold at several credit levels: on the page, Pro goes from 6,000 to 48,000 credits a month and Team from 6,000 to 150,000, with the price rising at each level.</li>
+<li><strong>Studio Express-1 avatar.</strong> Listed as a paid add-on at $1,000 a year, for annual-plan users only, and Synthesia says it can take up to 10 days to process.</li>
+<li><strong>Lip-sync on dubbing</strong> doubles the credits used.</li>
+<li><strong>Customizable avatar actions.</strong> Each b-roll asset with an action is listed at 230 credits.</li>
+<li><strong>No pay-per-video.</strong> Synthesia's FAQ says plans are monthly or yearly subscriptions, and that you can cancel from your account settings at any time.</li>
+</ul>"""),
+ ("Is Synthesia worth the price?", """<p>If you produce training, onboarding or company updates presented by an avatar, Synthesia is the tool most rivals are measured against, and the entry price is low enough to try for a month. The plan steps are wide, though: there is a big gap between Starter's and Pro's allowances, and SCORM export sits on Enterprise. If your videos are for social media, or you want an idea turned into a faceless video, another tool may fit better; see our <a href="/best-synthesia-alternatives.html">Synthesia alternatives</a>.</p>"""),
+],
+"how_to_choose": """<p>Count the minutes of new avatar video you really publish in a month, multiply by about 100 credits, then pick the smallest plan that covers it with some margin; you can change plans from Settings at any time, per Synthesia. Check two things before paying: how many people need to edit (Team), and whether your LMS needs SCORM (Enterprise). Compare with <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a> and <a href="/synthesia-vs-invideo.html">Synthesia vs InVideo AI</a>, and see the wider field in our <a href="/best-ai-video-generators.html">best AI video generators</a>.</p>""",
+"faq": [
+ ("How much does Synthesia cost per month?", "On December 20, 2026, Synthesia's pricing page showed Basic at $0, Starter at $19 a month, Pro at $89 and Team at $99 for 1 member when billed monthly. Yearly billing was shown at $14, $59 and $79 a month. Enterprise is priced on request."),
+ ("Is there a free Synthesia plan?", "Yes. The Basic plan is listed at $0 with 500 credits a month and a free allowance of 10 minutes of Studio video creation or dubbing. Videos carry a Synthesia watermark."),
+ ("How many minutes of video do Synthesia credits buy?", "Synthesia says a typical finished minute of Studio video uses about 100 credits, more if the avatar is on screen throughout. It lists Starter at up to about 12 minutes a month and Pro at up to about 60."),
+ ("Do unused Synthesia credits roll over?", "No. Per the pricing page, the plan's allowance and credits reset each billing period. On annual plans the year's credits are available upfront, and credits bought separately are valid for 12 months."),
+ ("How much is Synthesia Enterprise?", "The price is not public. The pricing page shows custom pricing and a Book demo button for Enterprise."),
+],
+},
 ]
