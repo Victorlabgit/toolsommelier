@@ -40,6 +40,7 @@
 - [The best AI tools for course creators, paired to each part of a lesson](https://toolsommelier.com/best-ai-tools-for-course-creators.html): Best AI tools for course creators, from official pages: Synthesia for presenter lessons, Murf AI for narrated slides, Descript to edit, ElevenLabs for dubbing.
 - [Synthesia pricing explained: which plan fits your videos?](https://toolsommelier.com/synthesia-pricing.html): Synthesia pricing explained from its official page: Basic, Starter, Pro, Team and Enterprise, what a credit buys in video minutes and which plan to pick.
 - [The best AI presentation makers, paired to the deck you need](https://toolsommelier.com/best-ai-presentation-makers.html): Best AI presentation makers, from official pages: Gamma for a fast first deck, Plus AI inside PowerPoint and Google Slides, Beautiful.ai for teams, Pitch.
+- [The best Fireflies.ai alternatives, paired to the way you meet](https://toolsommelier.com/best-fireflies-alternatives.html): The best Fireflies.ai alternatives compared from official pages: tl;dv for multilingual teams, Fathom for free notes, Otter for live transcripts, Read AI.
 
 ## Journal (quick answers)
 - [ElevenLabs languages: which ones are supported, model by model](https://toolsommelier.com/blog/elevenlabs-languages.html): ElevenLabs languages depend on the model: 90+ on Eleven v4, 70+ on v3, 29 on Multilingual v2, 32 on Flash v2.5. What that means for voices and dubbing.

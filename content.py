@@ -2196,4 +2196,71 @@ ARTICLES = [
  ("Which AI presentation maker works with Google Slides?", "Plus AI is a native add-on for Google Slides, and Gamma lists export to Google Slides on its pricing page."),
 ],
 },
+{
+"slug": "best-fireflies-alternatives",
+"category": "Productivity",
+"checked": "2026-12-21",
+"title": "Best Fireflies.ai Alternatives (2026): 4 AI Note Takers",
+"h1": "The best Fireflies.ai alternatives, paired to the way you meet",
+"description": "The best Fireflies.ai alternatives compared from official pages: tl;dv for multilingual teams, Fathom for free notes, Otter for live transcripts, Read AI.",
+"read": 8,
+"intro": """<p>Looking for Fireflies.ai alternatives? Fireflies is a strong all-rounder: it records, transcribes and files every call in a searchable archive. But it is not the right glass for every table. Its pricing page caps the Free plan at 400 minutes of storage per team with limited AI summaries, counts some AI features in credits, and keeps video recording for Pro and conversation intelligence for Business. If one of those lines is why you are looking around, each tool below is a better pairing for a specific way of meeting.</p>
+<p>We built this guide from each vendor's official site, pricing page and help center, checked on December 21, 2026. We did not run tests of our own, and we do not quote prices here because plans and promotions change often: check the official pages before you pay. If you are still deciding whether to leave at all, read <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> first, and see the wider field in our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a> guide.</p>""",
+"verdict": """<ul>
+<li><strong>Best overall alternative, for multilingual and European teams:</strong> tl;dv.</li>
+<li><strong>Best free alternative:</strong> Fathom.</li>
+<li><strong>Best for live transcripts, lectures and interviews:</strong> Otter.ai.</li>
+<li><strong>Best if you want search across meetings, email and chat:</strong> Read AI.</li>
+</ul>""",
+"picks": [
+ {"tool": "tl;dv", "label": "Best overall alternative", "best_for": "Product, sales and customer teams that meet in several languages and want their data kept in the EU", "free": "Yes; AI notes limited to your first 10 meetings (per tl;dv)",
+  "note": "Lively and cosmopolitan, with a European accent.",
+  "body": "tl;dv is the closest like-for-like replacement for Fireflies. Its site says it records Zoom, Google Meet and Microsoft Teams calls and produces transcripts and notes in 100+ languages, the same headline figure as Fireflies. It gives you more ways to capture a call: a notetaker bot, a desktop app that records any call on your computer without a bot, a Chrome extension, a mobile app for in-person meetings, file upload and pasted meeting links. Ask AI reads across many meetings at once, AI dashboards are built from every call, and notes sync to HubSpot, Salesforce and Pipedrive on paid plans. tl;dv also states that meetings, transcripts and notes are stored and processed on servers inside the European Union. Our <a href=\"/tldv-vs-fireflies.html\">tl;dv vs Fireflies</a> pairing compares the two directly, and <a href=\"/blog/is-tldv-free.html\">is tl;dv free?</a> explains the free plan.",
+  "pros": ["Transcripts and notes in 100+ languages (per tl;dv)", "Bot, bot-free desktop app, extension and mobile app", "Data stored and processed in the EU (per tl;dv)"],
+  "cons": ["AI notes on the free plan stop after your first 10 meetings (per tl;dv)", "CRM field mapping starts on a paid plan"]},
+ {"tool": "Fathom", "label": "Best free alternative", "best_for": "Solo users and small teams who want unlimited recordings and summaries without paying", "free": "Yes, free forever: unlimited recordings and transcriptions (per Fathom)",
+  "note": "Generous and easy-drinking, the house wine you pour every day.",
+  "body": "If Fireflies' free storage cap or limited AI summaries are the problem, start with Fathom. Its pricing page describes a free-forever plan with unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls, and a choice of bot capture or bot-free capture, which it labels a beta feature for Mac. It captures Zoom, Google Meet and Microsoft Teams calls. Paid plans add advanced summaries and AI-generated action items, then a shared team workspace with Ask Fathom across team calls, and CRM field sync, Deal View and coaching metrics on the Business plan. The trade-off is languages: Fathom's language page lists seven for transcription and summaries (English, Spanish, French, German, Italian, Dutch and Portuguese), against 100+ on Fireflies. See <a href=\"/fireflies-vs-fathom.html\">Fireflies vs Fathom</a> for the point-by-point view.",
+  "pros": ["Unlimited recordings and transcriptions on the free plan (per Fathom)", "Instant AI summaries, clips and search across calls", "Bot or bot-free capture"],
+  "cons": ["Seven languages for transcription and summaries (per Fathom)", "CRM field sync sits on the Business plan"]},
+ {"tool": "Otter.ai", "label": "Best for live transcripts", "best_for": "Students, journalists and teams who read the transcript live or record in person on a phone", "free": "Yes: 300 minutes a month, up to 30 minutes per conversation (per Otter)",
+  "note": "A classic, dependable vintage.",
+  "body": "Otter is the pick when the transcript itself is the product. Its pricing page lists live transcription, a notetaker that joins Zoom, Microsoft Teams and Google Meet, and iOS and Android apps for recording a lecture or an interview in the room. The free Basic plan includes 300 transcription minutes per user per month with a 30-minute cap per conversation; Pro raises that to 1,200 minutes and 90 minutes, and Business lists unlimited meeting minutes with a 4-hour cap. Otter lists AI transcription in 17 languages, including English, French, Spanish, German, Japanese and Mandarin Chinese, so it is narrower than Fireflies for multilingual teams. Each plan also includes a monthly number of AI Chat queries. Our <a href=\"/fireflies-vs-otter.html\">Fireflies vs Otter</a> pairing goes deeper.",
+  "pros": ["Live transcription listed on the free plan", "Phone apps for in-person recording", "Clear, published limits on every plan"],
+  "cons": ["Per-conversation caps on Basic and Pro", "17 languages against 100+ on Fireflies"]},
+ {"tool": "Read AI", "label": "Best beyond meetings", "best_for": "People who want one assistant to search meetings, email and chat, with feedback on how they speak", "free": "Yes: 5 meetings a month, up to 1 hour each (per Read AI)",
+  "note": "A broad blend that reaches well past the meeting room.",
+  "body": "Read AI takes a wider view than Fireflies. It describes itself as an AI assistant that works across your workday: meetings, emails, messages, documents and connected storage, with enterprise search that brings together meeting notes, email threads and Slack or Teams conversations. Ask Read is listed on every plan, including Free. It also puts more weight on the people in the call: Speaker Coach gives feedback on speaking pace, filler words and participant engagement. Read AI works with Zoom, Microsoft Teams and Google Meet, lists apps for Windows, macOS, Android and iOS plus a Chrome extension, and cites 20+ languages. Two limits to know before you switch: the free plan covers 5 meetings a month, and audio and video playback is listed only from the Enterprise plan up. See <a href=\"/fireflies-vs-read-ai.html\">Fireflies vs Read AI</a>.",
+  "pros": ["Search across meetings, email and chat", "Speaker Coach feedback on pace, filler words and engagement", "Desktop, mobile and browser apps"],
+  "cons": ["Free plan limited to 5 meetings a month (per Read AI)", "Audio and video playback listed only from the Enterprise plan"]},
+],
+"extra": [
+ ("Side by side", """<p>The four alternatives solve different problems, so compare them on how you meet rather than on feature counts alone.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Built for</th><th>Free plan</th><th>Languages listed</th><th>Ways to record</th></tr>
+<tr><td>tl;dv</td><td>Multilingual teams, CRM notes, EU data</td><td>Yes; AI notes for your first 10 meetings</td><td>100+</td><td>Bot, bot-free desktop app, extension, mobile app</td></tr>
+<tr><td>Fathom</td><td>Free notes for individuals and small teams</td><td>Yes, free forever: unlimited recordings and transcriptions</td><td>7 for transcription and summaries</td><td>Bot, or bot-free capture (beta, Mac)</td></tr>
+<tr><td>Otter.ai</td><td>Live transcripts, lectures, interviews</td><td>Yes: 300 minutes a month, 30 minutes per conversation</td><td>17</td><td>Notetaker on Zoom, Teams and Meet; iOS and Android apps</td></tr>
+<tr><td>Read AI</td><td>Search across meetings, email and chat</td><td>Yes: 5 meetings a month, 1 hour each</td><td>20+</td><td>Zoom, Teams and Meet; desktop, mobile and Chrome apps</td></tr>
+<tr><td>Fireflies.ai (for reference)</td><td>Searchable archive, integrations, sales teams</td><td>Yes: 400 minutes of storage per team, limited AI summaries</td><td>100+</td><td>Notetaker on Zoom, Meet and Teams; desktop app</td></tr>
+</table></div>
+<p class="small-note">Sources: each vendor's official pricing, product and help pages, checked on December 21, 2026. Plans and limits change often: check them before you buy.</p>"""),
+ ("When to stay with Fireflies.ai", """<p>Switching is not always the right move. Fireflies remains the better pairing if you want one searchable archive wired into the rest of your stack. Its pricing page lists transcription in 100+ languages, real-time notes and live transcriptions, a desktop app and API access on the Free plan; unlimited AI summaries, video recording and unlimited integrations on Pro; and unlimited storage, conversation intelligence, team analytics and a multi-language mode on Business. Enterprise adds a rules engine, SSO and SCIM, and a HIPAA-ready option with a BAA. If those are the features you use, choosing the right Fireflies plan is the sensible call: start with <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>, then see <a href="/blog/how-to-use-fireflies-with-zoom.html">how to use Fireflies with Zoom</a> or <a href="/blog/does-fireflies-work-with-microsoft-teams.html">with Microsoft Teams</a>.</p>"""),
+],
+"how_to_choose": """<ul>
+<li><strong>Meetings in several languages, or data that must stay in the EU?</strong> tl;dv; see <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>.</li>
+<li><strong>You just want free, unlimited meeting notes?</strong> Fathom, if your calls are in one of its seven languages.</li>
+<li><strong>You follow the transcript live, or record classes and interviews on your phone?</strong> Otter.ai.</li>
+<li><strong>You want answers drawn from meetings, email and chat together?</strong> Read AI.</li>
+<li><strong>Notes must land in a CRM?</strong> Compare where each tool puts CRM sync: tl;dv on paid plans, Fathom on Business, Read AI among its premium integrations, Fireflies from Pro.</li>
+<li><strong>Test before you move.</strong> Record the same real meeting with two tools and compare the summary, the action items and how much fixing each needs. Always tell participants they are being recorded.</li>
+<li>For the full field, see our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a> guide, or the mirror view in <a href="/best-otter-ai-alternatives.html">best Otter.ai alternatives</a>.</li>
+</ul>""",
+"faq": [
+ ("What is the best alternative to Fireflies.ai?", "It depends on how you meet: tl;dv for multilingual teams that want EU data storage, Fathom for free unlimited notes, Otter.ai for live transcripts and in-person recording, and Read AI for search across meetings, email and chat."),
+ ("Is there a free alternative to Fireflies.ai?", "Yes. Fathom describes a free-forever plan with unlimited recordings and transcriptions. tl;dv, Otter.ai and Read AI also list free plans, each with limits: AI notes for the first 10 meetings on tl;dv, 300 minutes a month on Otter and 5 meetings a month on Read AI."),
+ ("Which Fireflies alternative supports the most languages?", "tl;dv cites transcripts and notes in 100+ languages, the same figure Fireflies lists. Read AI cites 20+ languages, Otter.ai lists 17 and Fathom lists seven for transcription and summaries."),
+ ("Can I record meetings without a bot joining the call?", "tl;dv offers a desktop app that records without a bot, and Fathom lists bot-free capture as a beta feature for Mac. Check each vendor's documentation for what is captured, and inform participants yourself."),
+],
+},
 ]

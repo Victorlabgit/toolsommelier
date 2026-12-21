@@ -69,6 +69,11 @@
   "modified": "2026-12-17",
   "published": "2026-12-17"
  },
+ "best-fireflies-alternatives": {
+  "hash": "5cd4fa054dd0",
+  "modified": "2026-12-21",
+  "published": "2026-12-21"
+ },
  "best-murf-ai-alternatives": {
   "hash": "0e0e72c73085",
   "modified": "2026-12-18",
@@ -300,6 +305,9 @@
  },
  "og:best-elevenlabs-alternatives": {
   "sig": "41f36420bd"
+ },
+ "og:best-fireflies-alternatives": {
+  "sig": "bb93351341"
  },
  "og:best-murf-ai-alternatives": {
   "sig": "92b187c5bb"
