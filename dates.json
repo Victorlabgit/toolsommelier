@@ -109,6 +109,11 @@
   "modified": "2026-12-20",
   "published": "2026-12-20"
  },
+ "blog/elevenlabs-languages": {
+  "hash": "b6990f516c94",
+  "modified": "2026-12-21",
+  "published": "2026-12-21"
+ },
  "blog/how-to-clone-your-voice-with-elevenlabs": {
   "hash": "21cfd5cd5ee5",
   "modified": "2026-12-01",
@@ -322,6 +327,9 @@
  },
  "og:blog-does-tldv-work-with-microsoft-teams": {
   "sig": "1c7fff1f8e"
+ },
+ "og:blog-elevenlabs-languages": {
+  "sig": "9799cef11a"
  },
  "og:blog-how-to-clone-your-voice-with-elevenlabs": {
   "sig": "8050c965f5"

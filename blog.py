@@ -21,6 +21,67 @@ Fields:
 
 POSTS = [
 {
+"slug": "elevenlabs-languages",
+"title": "ElevenLabs Languages: Which Are Supported in 2026?",
+"h1": "ElevenLabs languages: which ones are supported, model by model",
+"description": "ElevenLabs languages depend on the model: 90+ on Eleven v4, 70+ on v3, 29 on Multilingual v2, 32 on Flash v2.5. What that means for voices and dubbing.",
+"date": "2026-12-21",
+"category": "Voice",
+"read": 5,
+"guide": "best-ai-voice-generators",
+"tools": ["ElevenLabs", "Murf AI", "Descript"],
+"answer": "<p>ElevenLabs languages depend on the model you pick. Its help center says the Eleven v4 model family supports 90+ languages, Eleven v3 supports 70+, Multilingual v2 supports 29 and Flash v2.5 supports 32, while Flash v2 is English only. The language comes from the text you type; the accent comes from the voice you choose.</p>",
+"body": """
+<p>ElevenLabs languages are not one fixed list: the answer changes with the speech model, and again for dubbing, voice cloning and transcription. So "does ElevenLabs support my language?" really means "which model does, and for which job?". Here is what ElevenLabs' help center and documentation say, read on December 21, 2026. We describe the documented lists; we did not run a test of our own for this article.</p>
+
+<h2>ElevenLabs languages by model</h2>
+<p>The help article "What languages do you support?" and the models page of the documentation give these counts for text to speech:</p>
+<div class="table-scroll"><table class="compare">
+<tr><th>Model</th><th>Languages</th><th>How ElevenLabs describes it</th></tr>
+<tr><td>Eleven v4</td><td>90+</td><td>Its latest and most advanced speech synthesis model</td></tr>
+<tr><td>Eleven v3</td><td>70+</td><td>Its previous generation speech synthesis model</td></tr>
+<tr><td>Multilingual v2</td><td>29</td><td>A lifelike model with rich emotional expression</td></tr>
+<tr><td>Flash v2.5</td><td>32</td><td>An ultra-fast model for real-time use</td></tr>
+<tr><td>Flash v2</td><td>English only</td><td>A low-latency English model</td></tr>
+</table></div>
+<p class="small-note">Source: ElevenLabs help center and documentation, read on December 21, 2026. Models change: check the official list before you commit to a project.</p>
+<p>The documentation also marks the older Turbo v2.5 and Turbo v2 models as deprecated and points to the Flash models as replacements. If a tutorial tells you to pick a Turbo model, read it as Flash.</p>
+
+<h2>The 29 languages of Multilingual v2</h2>
+<p>This is the shortest multilingual list, so it is the safest one to plan around. Per the help center, Multilingual v2 covers English (USA, UK, Australia, Canada), Japanese, Chinese, German, Hindi, French (France, Canada), Korean, Portuguese (Brazil, Portugal), Italian, Spanish (Spain, Mexico), Indonesian, Dutch, Turkish, Filipino, Polish, Swedish, Bulgarian, Romanian, Arabic (Saudi Arabia, UAE), Czech, Greek, Finnish, Croatian, Malay, Slovak, Danish, Tamil, Ukrainian and Russian.</p>
+<p>Flash v2.5 supports all of those plus Hungarian, Norwegian and Vietnamese, which makes 32. The 70+ list of Eleven v3 reaches much further, with languages such as Afrikaans, Bengali, Catalan, Hebrew, Persian, Swahili, Thai, Urdu and Welsh, and Eleven v4 extends the family to 90+. The complete lists, with their language codes, are on the {{tool:ElevenLabs|official ElevenLabs site}} in the help center.</p>
+
+<h2>Language comes from the text, accent from the voice</h2>
+<p>There is no language switch to flip for ordinary text to speech. ElevenLabs' help center puts it in one sentence: "The language is determined by the text, the accent and pronunciation is determined by the voice itself." Type French and the model speaks French, but a voice with an English accent may keep some of it.</p>
+<p>That is why the same article recommends a voice that was cloned while speaking the target language, with the right accent, and notes that languages with similar vocabulary can still sound quite different. If you plan to clone your own voice for several markets, read <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a> first. Developers get one more lever: the help article describes a <code>language_code</code> parameter that takes two-letter ISO 639-1 codes for most languages.</p>
+
+<h2>Dubbing, cloning and transcription have their own lists</h2>
+<ul>
+<li><strong>Dubbing.</strong> The dubbing help article lists 94 languages for Dubbing v2.5 and v2, and 86 for Dubbing v1, which follows the Eleven v3 list. Region tags such as es-MX or fr-CA work only for the dialects listed on that page. Our walkthrough on <a href="/blog/how-to-dub-a-video-with-elevenlabs.html">how to dub a video with ElevenLabs</a> covers the steps.</li>
+<li><strong>Professional Voice Cloning.</strong> The list is long, but ElevenLabs says creating a professional clone is currently unavailable for Amharic, Fula, Kamba, Lao, Luganda, Shona, Sorani Kurdish, Wolof and Zulu.</li>
+<li><strong>Speech to text.</strong> The models page says the Scribe transcription models support 90+ languages.</li>
+</ul>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>The big numbers belong to the newest models.</strong> If your workflow is tied to Multilingual v2 or a Flash model, your list is 29 or 32 languages, not 90+.</li>
+<li><strong>A count is not a quality score.</strong> The documentation lists languages; it does not rank how natural each one sounds. Generate a short sample in your language and have a native speaker listen before you publish.</li>
+<li><strong>Length limits differ by model.</strong> The models page lists a per-request character limit for each model, from 5,000 characters on Eleven v3 to 100,000 on Eleven v4, so long scripts may need splitting on some models.</li>
+<li><strong>Not for regulated translation.</strong> Dubbing is machine translation plus synthetic speech. Legal, medical or contractual content still needs a human reviewer.</li>
+<li><strong>Not for slide-synced narration.</strong> If you mainly voice slides and courses, a studio such as {{tool:Murf AI}} may fit better; see <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf</a>.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>For a multilingual channel or course, the sensible order is: check that your language is on the list of the model you will actually use, pick or clone a voice that already speaks it natively, then test one paragraph. A short sample is enough for that test; <a href="/blog/is-elevenlabs-free.html">is ElevenLabs free?</a> explains what the free plan covers, and <a href="/elevenlabs-pricing.html">ElevenLabs pricing explained</a> covers the paid plans. If you would rather fix a recording of your own voice than generate one, {{tool:Descript}} takes a different route. The wider field is in our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a>, and that <a href="/best-ai-voice-generators.html">voice generator comparison</a> pairs each tool with the job it does best.</p>
+""",
+"faq": [
+("How many languages does ElevenLabs support?", "It depends on the model. ElevenLabs' help center says the Eleven v4 model family supports 90+ languages, Eleven v3 supports 70+, Multilingual v2 supports 29 and Flash v2.5 supports 32. Flash v2 is English only."),
+("Do I have to select a language in ElevenLabs?", "Not for standard text to speech. Per ElevenLabs, the language is determined by the text you enter, while the accent and pronunciation come from the voice. Developers can also pass a language code through the API."),
+("Can one ElevenLabs voice speak several languages?", "Yes. ElevenLabs says a voice can speak the supported languages, but it keeps its own accent, so it recommends a voice cloned while speaking the target language with the right accent."),
+("How many languages does ElevenLabs dubbing support?", "The dubbing help article lists 94 languages for Dubbing v2.5 and v2, and 86 for Dubbing v1. Check the official list for your language and dialect before you start."),
+],
+},
+{
 "slug": "does-tldv-work-with-microsoft-teams",
 "title": "Does tl;dv Work With Microsoft Teams? Setup and Limits",
 "h1": "Does tl;dv work with Microsoft Teams? Setup, recording and limits",
