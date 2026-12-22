@@ -2263,4 +2263,66 @@ ARTICLES = [
  ("Can I record meetings without a bot joining the call?", "tl;dv offers a desktop app that records without a bot, and Fathom lists bot-free capture as a beta feature for Mac. Check each vendor's documentation for what is captured, and inform participants yourself."),
 ],
 },
+# ---------------------------------------------------------------------------
+{
+"slug": "murf-ai-pricing",
+"category": "Pricing",
+"checked": "2026-12-22",
+"title": "Murf AI Pricing Explained (2026): Every Plan Compared",
+"h1": "Murf AI pricing explained: which plan fits your voiceovers?",
+"description": "Murf AI pricing explained from its official page: Free, Creator, Business and Enterprise, what voice generation hours buy, Dub credits and the API rates.",
+"read": 6,
+"intro": """<p>Murf AI pricing is split into three products: Murf Studio, the voiceover editor most people mean when they say "Murf", Murf Dub for translating videos, and the Murf API for developers. Studio plans are priced by hours of voice generation and by projects, Dub by credits, and the API by characters. This page lists every plan as Murf displayed it on its official pricing page on December 22, 2026, then tells you which one fits which kind of work.</p>
+<p>We copy prices and allowances from the official page and re-check them on the 1st of every month. We did not run tests of our own. Prices are in US dollars, as displayed with the page's "Billed Monthly" and "Billed Yearly" toggles.</p>""",
+"verdict": """<ul>
+<li><strong>Just testing the voices:</strong> Free, with 10 minutes of voice generation, enough to hear what Murf sounds like.</li>
+<li><strong>A freelancer or solo creator publishing voiceovers:</strong> Creator, the first plan that lists unlimited downloads and commercial rights.</li>
+<li><strong>A registered business, or heavy use:</strong> Business, with four times Creator's hours, a business license and the PowerPoint integration.</li>
+<li><strong>Several editors, SSO or custom voice clones:</strong> Enterprise, priced on request.</li>
+<li><strong>Translating videos, or building an app:</strong> look at Murf Dub credits or the pay-as-you-go API rather than a Studio plan.</li>
+</ul>""",
+"plans": {"tool": "Murf AI", "source": "https://murf.ai/pricing",
+ "head": ["Studio plan", "Billed monthly", "Billed yearly", "Voice generation", "What it lists"],
+ "rows": [
+  ["Free", "$0/month", "$0", "10 minutes", "10 projects, 1 editor, no credit card required. The free trial of Business features lists no downloads and no commercial rights"],
+  ["Creator", "$29/month", "$19/month ($228 billed annually)", "2 hours a month, or 24 hours a year", "100 projects, 1 editor, all 200+ voices, styles and tonalities, multi-native voices, unlimited downloads, Canva integration, commercial rights"],
+  ["Business", "$99/month", "$66/month ($792 billed annually)", "8 hours a month, or 96 hours a year", "500 projects, 1 editor, business license, Emphasis, Variability, Say It My Way, PowerPoint and Google Slides integration, audio to text (4 hours a month, or 48 a year), Murf voices for Windows apps, priority support"],
+  ["Enterprise", "Price not public", "Price not public", "Unlimited", "Custom projects and editor seats (5+), unlimited viewers, sharing and collaboration, AI translation, SSO, no training on your data, MSA, security assessment, PO and invoicing, custom voice clones and full broadcasting rights as add-ons, customer success manager"],
+ ],
+ "note": "The yearly prices and yearly hours are the default view of the page; the monthly prices and monthly hours appear with the \"Billed Monthly\" toggle, and the page shows \"Save 33%\" on yearly billing. Murf says applicable sales or consumption taxes are added at checkout."},
+"picks": [],
+"extra": [
+ ("What voice generation time buys", """<p>Murf Studio does not sell credits: it sells time. Its pricing FAQ says voice generation time is "the sum of generated speech length of every text block". It is used each time you render a new text block or change the text of an existing one.</p>
+<p>The good news is what does <em>not</em> count. Per the same FAQ, changing the voice, style, pitch, speed, pause, emphasis, pronunciation, punctuation or volume on the same text "will not consume any voice generation time". In practice, you pay for the length of your script, not for the number of takes you try.</p>
+<ul>
+<li><strong>Yearly plans have no monthly cap.</strong> Murf's FAQ says a yearly plan has "just an overall yearly limit", so you can use more than 2 hours in a busy month on Creator, and less in others.</li>
+<li><strong>Free minutes are not lost when you upgrade.</strong> Murf says unused free minutes are added to your account as additional minutes.</li>
+<li><strong>The free plan has no time limit.</strong> It ends when the 10 minutes are used up, per the FAQ.</li>
+</ul>"""),
+ ("What a project and a seat buy", """<p>Projects are the second limit. Each new project uses one project credit, and Murf says project credits "are not allotted monthly": the number is the maximum you can keep in your workspace at any time, whether you pay monthly or yearly. If you hit it, Murf suggests upgrading, or deleting old projects to make room.</p>
+<p>Seats are simple: the comparison table lists one editor seat on Free, Creator and Business, and a custom number (5+) on Enterprise, which is also the only plan with viewer seats, shared projects and access control. Murf's FAQ adds that on plans with several users, voice generation time is shared between them.</p>"""),
+ ("Which plan for which profile", """<ul>
+<li><strong>Curious, or comparing voices:</strong> Free. Without downloads it is a listening booth, not a publishing plan; see <a href="/blog/is-murf-ai-free.html">is Murf AI free?</a></li>
+<li><strong>Freelancer, YouTuber or course creator:</strong> Creator, if about 2 hours of finished narration a month is enough. Murf's FAQ says paid plans let you use and monetize voiceovers on YouTube "as long as your text content is original"; read <a href="/blog/can-you-use-murf-ai-commercially.html">can you use Murf AI commercially?</a> before you publish.</li>
+<li><strong>A registered business:</strong> Business. Murf's own FAQ says a registered business should pick it "rather than the Creator Plan", because it carries the business license. It also adds the PowerPoint and Google Slides integrations, handy for training decks.</li>
+<li><strong>An L&amp;D or marketing team with several editors:</strong> Enterprise, the only plan with more than one editor seat, shared projects and SSO. Its price is not public.</li>
+<li><strong>Broadcast (TV, radio):</strong> full broadcasting rights are listed only as an Enterprise add-on.</li>
+</ul>"""),
+ ("Murf Dub and the Murf API", """<p>Dubbing and the API have their own price lists on the same page, separate from Studio plans:</p>
+<ul>
+<li><strong>Murf Dub:</strong> a Free plan with 100 credits (automated dubbing, 2 credits per minute per dub, 2 projects at a time), Pay as you go "starting as low as" $0.25 per credit with no watermarks and 5 projects at a time, and Enterprise on request.</li>
+<li><strong>Murf API:</strong> a free trial with $10 of API credits and 1 instant voice clone, then pay as you go. The FAQ lists Falcon 2.1 text to speech at $0.01 per 1,000 characters, Gen3 text to speech at $0.03 per 1,000 characters, speech to text at $0.12 per hour, the voice changer at $0.1 per minute and translation at $0.02 per 1,000 characters. Murf says purchased API credit never expires.</li>
+</ul>
+<p>The comparison table lists 30+ languages and accents for Studio, and the API card lists 200+ voices in 35+ languages and accents.</p>"""),
+ ("Is Murf AI worth the price?", """<p>If your work is narration for slides, e-learning or explainer videos, Murf is priced like a studio: you pay for finished hours, and re-takes on the same text are free, which suits people who fine-tune every line. Two points to weigh. Every Studio plan below Enterprise has a single editor seat, so teams pay Enterprise prices for collaboration. And there are no refunds: Murf's FAQ says payments already made are not refundable, so try the free plan first. If you want the most expressive voices, voice cloning on a self-serve plan or dubbing in one subscription, compare with <a href="/elevenlabs-pricing.html">ElevenLabs pricing</a> and our <a href="/best-murf-ai-alternatives.html">Murf AI alternatives</a>.</p>"""),
+],
+"how_to_choose": """<p>Add up the minutes of finished narration you publish in a month, multiply by 12, and pick the smallest plan whose yearly hours cover it with some margin; Murf says you can move from monthly to yearly at any time. Then check two things: whether you need downloads and commercial use (Creator and up), and whether you invoice as a registered business (Business). Compare with <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf</a> and <a href="/murf-vs-wellsaid.html">Murf vs WellSaid</a>, and see the wider field in our <a href="/best-ai-voice-generators.html">best AI voice generators</a>.</p>""",
+"faq": [
+ ("How much does Murf AI cost per month?", "On December 22, 2026, Murf's pricing page showed Creator at $29 a month and Business at $99 a month when billed monthly, or $19 and $66 a month when billed yearly ($228 and $792 a year). Free is $0 and Enterprise is priced on request."),
+ ("Is there a free Murf AI plan?", "Yes. The Free plan lists 10 minutes of voice generation, 10 projects and 1 editor, with no credit card required. The free trial lists no downloads and no commercial rights."),
+ ("How many hours of voiceover do Murf plans include?", "Creator lists 2 hours a month or 24 hours a year, Business 8 hours a month or 96 hours a year, and Enterprise unlimited voice generation. Yearly plans have no monthly cap, only a yearly total."),
+ ("Does changing the voice use Murf voice generation time?", "No. Murf's FAQ says changing the voice, style, pitch, speed, pauses, emphasis, pronunciation or volume on the same text does not consume voice generation time. Only new or edited text does."),
+ ("Can I get a refund on Murf AI?", "Murf's pricing FAQ says payments already made against monthly or annual subscriptions are not eligible for a refund. You can cancel any time and keep access until the end of the billing cycle."),
+],
+},
 ]

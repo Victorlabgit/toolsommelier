@@ -264,6 +264,11 @@
   "modified": "2026-11-28",
   "published": "2026-11-28"
  },
+ "murf-ai-pricing": {
+  "hash": "844619fc573b",
+  "modified": "2026-12-22",
+  "published": "2026-12-22"
+ },
  "murf-vs-wellsaid": {
   "hash": "ae5a3c5daeb5",
   "modified": "2026-12-05",
@@ -433,6 +438,9 @@
  },
  "og:jasper-vs-rytr": {
   "sig": "7cb5d7afb4"
+ },
+ "og:murf-ai-pricing": {
+  "sig": "47daf1576a"
  },
  "og:murf-vs-wellsaid": {
   "sig": "c840e99ffd"

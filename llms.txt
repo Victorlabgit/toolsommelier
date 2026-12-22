@@ -41,6 +41,7 @@
 - [Synthesia pricing explained: which plan fits your videos?](https://toolsommelier.com/synthesia-pricing.html): Synthesia pricing explained from its official page: Basic, Starter, Pro, Team and Enterprise, what a credit buys in video minutes and which plan to pick.
 - [The best AI presentation makers, paired to the deck you need](https://toolsommelier.com/best-ai-presentation-makers.html): Best AI presentation makers, from official pages: Gamma for a fast first deck, Plus AI inside PowerPoint and Google Slides, Beautiful.ai for teams, Pitch.
 - [The best Fireflies.ai alternatives, paired to the way you meet](https://toolsommelier.com/best-fireflies-alternatives.html): The best Fireflies.ai alternatives compared from official pages: tl;dv for multilingual teams, Fathom for free notes, Otter for live transcripts, Read AI.
+- [Murf AI pricing explained: which plan fits your voiceovers?](https://toolsommelier.com/murf-ai-pricing.html): Murf AI pricing explained from its official page: Free, Creator, Business and Enterprise, what voice generation hours buy, Dub credits and the API rates.
 
 ## Journal (quick answers)
 - [How to use Fireflies.ai with Google Meet: settings, invites and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-google-meet.html): How to use Fireflies.ai with Google Meet: the Workspace setting that lets the notetaker in, three ways to invite it, the bot-free options and their limits.
