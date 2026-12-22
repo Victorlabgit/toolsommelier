@@ -21,6 +21,69 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-use-fireflies-with-google-meet",
+"title": "How to Use Fireflies.ai With Google Meet: Setup Guide",
+"h1": "How to use Fireflies.ai with Google Meet: settings, invites and limits",
+"description": "How to use Fireflies.ai with Google Meet: the Workspace setting that lets the notetaker in, three ways to invite it, the bot-free options and their limits.",
+"date": "2026-12-22",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["Fireflies.ai", "tl;dv", "Fathom"],
+"answer": """<p>To use Fireflies.ai with Google Meet, first let guests join your Meet calls in the Google Workspace Admin Console, then invite the notetaker (Fred) by auto-join, a calendar invite to fred@fireflies.ai or "Add to live meeting", and admit it when it knocks. If you would rather not have a bot in the call, Fireflies also offers a Chrome extension and a Google Meet SDK integration.</p>""",
+"body": """
+<p>If your team lives in Google Workspace, the practical question is how to use Fireflies.ai with Google Meet without the notetaker getting stuck in the lobby. Fireflies documents the setup in its help center, and most failures come from one Workspace setting. Here is what Fireflies' official guides say, read on December 22, 2026. We summarize the documentation; we did not run a test of our own for this article.</p>
+
+<h2>How Fireflies works with Google Meet</h2>
+<p>Fireflies' integration page says its notetaker "joins your Google Meet as a participant at the start of the meeting", records and transcribes it, then produces a transcript, an AI summary and action items in your Fireflies notebook. Its help center adds that Fireflies supports the GSuite version of Google Meet, for personal Google accounts as well as company domains.</p>
+<p>There are two families of options: the notetaker bot, which appears in the participant list, and bot-free capture, covered further down.</p>
+
+<h2>Step 1: allow guests in Google Workspace</h2>
+<p>This is the step people skip. Fireflies explains that the notetaker "joins Google Meet as a guest", so guest access must be on. Its guide asks a Workspace admin to:</p>
+<ol>
+<li>Open the Google Admin Console and go to <strong>Apps &gt; Google Workspace &gt; Google Meet</strong>.</li>
+<li>Under <strong>Meet safety settings</strong>, select <strong>Domain</strong>.</li>
+<li>Under <strong>Access settings</strong>, choose <strong>All users (including users not signed in with a Google account)</strong>.</li>
+</ol>
+<p>If you are not an admin, send the guide to your IT team. And if a client or vendor hosts the meeting, their own domain must allow guests too. Fireflies suggests a simple test: the host opens the meeting link in an incognito window without signing in to Google. If they are blocked, the notetaker will be blocked as well.</p>
+
+<h2>Step 2: invite Fireflies to a Google Meet call</h2>
+<p>Fireflies' help center lists several ways to bring the notetaker in:</p>
+<ol>
+<li><strong>Auto-join.</strong> Connect Google Calendar, then in Settings &gt; Meeting Settings pick a rule such as "All meetings with web-conf link", "Only meetings that I own" or "Only when I invite fred@fireflies.ai". The Meet link must be in the calendar event.</li>
+<li><strong>Calendar invite.</strong> Add fred@fireflies.ai as a guest on the event. Fireflies notes that adding it once the meeting has started does not make it join.</li>
+<li><strong>Add to live meeting.</strong> For a call already under way, use Capture &gt; Add to live meeting and paste the Meet link. Fireflies says to allow two to three minutes.</li>
+</ol>
+<p>When it arrives, the notetaker asks the host for permission to join. Google Meet may list "Fireflies Notetaker" under <strong>With potential risks</strong>; Fireflies says this label comes from a Google Meet update and "does not indicate any risk". To let it in, open the participants panel, click the three dots next to it and choose <strong>Admit entry</strong>. Fireflies adds that for Meet the notetaker waits up to 10 minutes in the lobby before leaving.</p>
+
+<h2>Step 3: the bot-free options</h2>
+<p>Some people do not want an extra tile in the call. Fireflies documents two alternatives for Meet:</p>
+<ul>
+<li><strong>The Chrome extension.</strong> Fireflies' product page says it can "record, transcribe, and summarize Google Meet calls without a bot joining the meeting", in Chrome, Brave and Edge. Its help center also says the extension and its bot-invite feature "currently work only for Google Meet". The same extension can still invite the notetaker if you prefer the bot.</li>
+<li><strong>The Google Meet SDK integration.</strong> Connected from Fireflies' Integrations page with a Workspace account, it uses Google's official SDK and needs Workspace admin permissions. A participant from the host's domain approves a "Start Fireflies.ai Notetaker" prompt, and recording begins.</li>
+</ul>
+<p>Our walkthrough on <a href="/blog/how-to-use-tldv-with-google-meet.html">how to use tl;dv with Google Meet</a> shows how a rival handles the same browser-based approach.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Locked-down domains.</strong> If your admin, or a client's admin, will not allow guests in Meet, the bot cannot join. The extension or the SDK route may be the only way.</li>
+<li><strong>SDK limits.</strong> Fireflies' SDK guide says audio and video come from up to three active participants at a time (a Google API limit), chat and captions are not captured, and recording stops if anyone clicks "Stop sharing".</li>
+<li><strong>Video and long calls depend on the plan.</strong> Fireflies' FAQ says video recording needs a Business plan or higher, and that the notetaker stays 2 to 4 hours depending on your plan. See the {{tool:Fireflies.ai|official Fireflies pricing page}}, and our note on <a href="/blog/is-fireflies-ai-free.html">whether Fireflies.ai is free</a>.</li>
+<li><strong>Consent.</strong> Fireflies says the bot cannot be hidden and that people should be told they are being recorded. If secret recording is what you want, this tool is not for you.</li>
+</ul>
+
+<h2>Alternatives for Google Meet users</h2>
+<p>{{tool:tl;dv}} started on Google Meet and is built around clips of key moments; we compare the two in <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>. {{tool:Fathom}} is the other name many teams shortlist, weighed in <a href="/fireflies-vs-fathom.html">Fireflies vs Fathom</a>. If your company also uses other platforms, read <a href="/blog/how-to-use-fireflies-with-zoom.html">how to use Fireflies with Zoom</a> and <a href="/blog/does-fireflies-work-with-microsoft-teams.html">does Fireflies work with Microsoft Teams?</a></p>
+<p>For the full field, with the note taker that pairs best with sales, research or small teams, read our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>. Fix the Workspace guest setting first: the <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> only matters once the bot can get through the door.</p>
+""",
+"faq": [
+ ("Why can't Fireflies join my Google Meet call?", "Usually because guest access is off. Fireflies joins Meet as a guest, so a Workspace admin must allow \"All users (including users not signed in with a Google account)\" in the Meet access settings. If someone else hosts, their domain must allow guests too."),
+ ("Why does Google Meet show Fireflies as a potential risk?", "Fireflies says the label comes from a Google Meet update that gives hosts more visibility over participants and does not indicate any risk. Admit it from the \"With potential risks\" section of the participants panel."),
+ ("Can Fireflies record Google Meet without a bot?", "Yes, according to Fireflies: its Chrome extension captures Google Meet calls without a bot joining, and a Google Meet SDK integration records through Google's official SDK. The SDK route needs Workspace admin permissions and has its own limits."),
+ ("Does Fireflies work with a personal Gmail account on Google Meet?", "Fireflies' help center says it supports the GSuite version of Google Meet for both personal accounts and company domains."),
+],
+},
+{
 "slug": "elevenlabs-languages",
 "title": "ElevenLabs Languages: Which Are Supported in 2026?",
 "h1": "ElevenLabs languages: which ones are supported, model by model",

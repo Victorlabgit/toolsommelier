@@ -134,6 +134,11 @@
   "modified": "2026-12-09",
   "published": "2026-12-09"
  },
+ "blog/how-to-use-fireflies-with-google-meet": {
+  "hash": "9d59510e538e",
+  "modified": "2026-12-22",
+  "published": "2026-12-22"
+ },
  "blog/how-to-use-fireflies-with-zoom": {
   "hash": "c4b86cda4d06",
   "modified": "2026-12-16",
@@ -347,6 +352,9 @@
  },
  "og:blog-how-to-make-a-video-with-invideo-ai": {
   "sig": "99c78b9ecf"
+ },
+ "og:blog-how-to-use-fireflies-with-google-meet": {
+  "sig": "93aa21c60a"
  },
  "og:blog-how-to-use-fireflies-with-zoom": {
   "sig": "9833bec783"

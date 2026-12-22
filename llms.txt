@@ -43,6 +43,7 @@
 - [The best Fireflies.ai alternatives, paired to the way you meet](https://toolsommelier.com/best-fireflies-alternatives.html): The best Fireflies.ai alternatives compared from official pages: tl;dv for multilingual teams, Fathom for free notes, Otter for live transcripts, Read AI.
 
 ## Journal (quick answers)
+- [How to use Fireflies.ai with Google Meet: settings, invites and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-google-meet.html): How to use Fireflies.ai with Google Meet: the Workspace setting that lets the notetaker in, three ways to invite it, the bot-free options and their limits.
 - [ElevenLabs languages: which ones are supported, model by model](https://toolsommelier.com/blog/elevenlabs-languages.html): ElevenLabs languages depend on the model: 90+ on Eleven v4, 70+ on v3, 29 on Multilingual v2, 32 on Flash v2.5. What that means for voices and dubbing.
 - [Does tl;dv work with Microsoft Teams? Setup, recording and limits](https://toolsommelier.com/blog/does-tldv-work-with-microsoft-teams.html): Does tl;dv work with Microsoft Teams? Yes: auto-record from your Outlook calendar, or record with the desktop app, with or without a bot. Setup and limits.
 - [Synthesia custom avatar: how to create your own AI presenter](https://toolsommelier.com/blog/synthesia-custom-avatar.html): Synthesia custom avatar options explained: Personal Avatars from a photo or a video, Studio Avatars and Avatar Builder, the plans that include them, consent.
