@@ -12,7 +12,8 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 - Search Console et Bing Webmaster vérifiés, sitemap envoyé. Trafic encore très faible (lancement novembre 2026).
 
 ## Présentation (22/12/2026)
-- `design.py` : système visuel. Chaque outil est une bouteille dessinée en code (aucun logo de marque) ; la forme dépend du domaine (AREAS). Un nouvel outil ajouté à LINKS et à un guide a sa bouteille, sa place sur l'étagère et ses boutons automatiquement.
+- `design.py` : système visuel. Deux éléments : une pastille par outil (son initiale sur sa couleur, aucun logo de marque) et une image par besoin (`scene`) qui montre le RÉSULTAT obtenu (voix off, vidéo avec présentateur, compte rendu, texte…), jamais l'écran d'un éditeur. Pas de bouteilles ni de décor de vin (refusés par le propriétaire le 22/12). Un nouvel outil ajouté à LINKS et à un guide a sa pastille, sa place sur l'accueil et ses boutons automatiquement.
+- Image d'une nouvelle page : choisie par domaine ; pour en imposer une autre, `GUIDE_SCENE` (par slug) ou `TOOL_SCENE` (par outil).
 - `assets/site.js` : choix du besoin sur l'accueil, quiz une question à la fois, filtre du Journal, barre qui suit. `assets/style.css` : Gloock (titres) + Manrope (texte).
 - Texte des boutons : `cta_text()` lit le champ `free` du pick. « Yes… » → « Try X free » ; « free trial » → « See X's free trial » ; sinon « Visit X ». Le champ `free` doit donc rester exact.
 - Nouveau guide dont le premier pick est « Best overall » : ajouter son sujet dans `TOPIC` (design.py). Nouvelle catégorie d'article : la rattacher dans `CATEGORY_AREA`.

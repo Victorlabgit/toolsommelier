@@ -9,7 +9,7 @@ import datetime, html, json, pathlib, re
 
 from content import ARTICLES
 from blog import POSTS
-from design import AREAS, CATEGORY_AREA, Cellar, cta_text, short_title, sprite
+from design import AREAS, CATEGORY_AREA, SCENE_AREA, Catalog, cta_text, scene, short_title
 
 SITE = "https://toolsommelier.com"
 NAME = "The Tool Sommelier"
@@ -140,8 +140,8 @@ LINKS = {
     "Pitch":       {"url": "https://pitch.com",       "aff": False},
 }
 
-CELLAR = Cellar(ARTICLES, LINKS)
-bottle = CELLAR.bottle
+CATALOG = Catalog(ARTICLES, LINKS)
+tile = CATALOG.tile
 
 LOGO_MARK = '<g stroke="#d8bf8a" stroke-width="10"><line x1="170" y1="170" x2="256" y2="140"/><line x1="256" y1="140" x2="342" y2="170"/><line x1="170" y1="170" x2="256" y2="256"/><line x1="342" y1="170" x2="256" y2="256"/><line x1="256" y1="256" x2="170" y2="342"/><line x1="256" y1="256" x2="342" y2="342"/><line x1="170" y1="342" x2="256" y2="372"/><line x1="342" y1="342" x2="256" y2="372"/></g><g fill="#150c0f" stroke="#d8bf8a" stroke-width="10"><circle cx="170" cy="170" r="24"/><circle cx="342" cy="170" r="24"/><circle cx="170" cy="342" r="24"/><circle cx="342" cy="342" r="24"/><circle cx="256" cy="140" r="18"/><circle cx="256" cy="372" r="18"/></g><circle cx="256" cy="256" r="38" fill="#9a2a3b" stroke="#d8bf8a" stroke-width="10"/>'
 LOGO_SVG = '<svg width="34" height="34" viewBox="110 90 292 332" aria-hidden="true">' + LOGO_MARK + '</svg>'
@@ -216,7 +216,6 @@ def page(title, description, path, body, schema=None, og=None, ptype="website", 
 {ld}
 </head>
 <body>
-{sprite()}
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
   <a class="logo" href="/">{LOGO_SVG}<span class="logo-word">The Tool Sommelier</span></a>
@@ -251,7 +250,7 @@ SUBSCRIBED = ("""<div class="ask-band" id="subscribed" hidden><p>You're in. Your
               '<script>if(location.search.indexOf("subscribed=1")>-1){document.getElementById("subscribed").hidden=false}</script>')
 
 
-def quiz_band(job=None, title="Not sure what to order?"):
+def quiz_band(job=None, title="Not sure which one to pick?"):
     """Closing call to action of every page: the 5-question quiz (job preselected when the page tells us)."""
     q = f"?job={job}" if job else ""
     return f"""
@@ -307,13 +306,20 @@ def lower1(t):
     return t if any(c.isupper() for c in t.split()[0][1:]) else t[0].lower() + t[1:]
 
 
-def pour(p, tag, spot, cls="", more=""):
-    """The serving card: bottle, tool, who it is for, free option, button."""
+def card(scene_name, tag, tool, why, free, act, foot=""):
+    """The recommendation card: what you get, which tool, why, and the button. Same markup in assets/site.js."""
+    fr = f'<p class="free"><b>Free option:</b> {free}.</p>' if free else ""
+    return f"""<div class="pic">{scene(scene_name)}</div><div class="body">
+<div class="who">{tile(tool)}<div><p class="tag">{tag}</p><p class="name">{tool}</p></div></div>
+<p class="why">{why}</p>{fr}<p class="act">{act}</p>{foot}</div>"""
+
+
+def small_card(p, tag, spot):
+    """Same thing without the picture: head-to-heads and Journal notes."""
     t = p["tool"]
-    return f"""<section class="pour {cls}">{bottle(t)}<div>
-<div><p class="tag">{tag}</p><p class="name">{t}</p></div>
-<div><p class="who">Best for {lower1(p['best_for'])}.</p><p class="free"><b>Free option:</b> {lower1(p['free'])}.</p></div>
-<p class="act">{link(t, cta_text(t, p['free']), "btn ink", spot)}{more}</p></div></section>"""
+    return f"""<section class="mini"><div class="who">{tile(t)}<div><p class="tag">{tag}</p><p class="name">{t}</p></div></div>
+<div><p class="why">Best for {lower1(p['best_for'])}.</p><p class="free"><b>Free option:</b> {lower1(p['free'])}.</p></div>
+<p class="act">{link(t, cta_text(t, p['free']), "btn ink", spot)}</p></section>"""
 
 
 def sticky(items):
@@ -322,7 +328,7 @@ def sticky(items):
         return ""
     duel = len(items) > 1
     out = "".join(link(t, t if duel else txt, "btn ink", "bar") for t, _, txt in items)
-    left = "" if duel else f'{bottle(items[0][0])}<p><b>{items[0][0]}</b><span>{items[0][1]}</span></p>'
+    left = "" if duel else f'{tile(items[0][0])}<p><b>{items[0][0]}</b><span>{items[0][1]}</span></p>'
     return f'<div class="bar{" duel" if duel else ""}" hidden>{left}{out}</div>'
 
 
@@ -344,10 +350,8 @@ def render_article(a):
         toc.append(f'<a class="sub" href="#{slug(t)}">{t}</a>')
         picks_html += f"""
 <section class="pick" id="{slug(t)}">
-  <div class="stand">{bottle(t)}</div>
+  <div class="who">{tile(t)}<div><p class="tag">{p['label']}</p><h3>{t}</h3></div></div>
   <div>
-    <p class="tag">{p['label']}</p>
-    <h3>{t}</h3>
     <p class="best-for">Best for {lower1(p['best_for'])}. Free option: {lower1(p['free'])}.</p>
     <p class="tasting">{p['note']}</p>
     <p>{p['body']}</p>
@@ -363,34 +367,38 @@ def render_article(a):
     table = ""
     if picks:
         rows = "".join(
-            f"<tr><td><a class=\"tcell\" href=\"#{slug(p['tool'])}\">{bottle(p['tool'])}{p['tool']}</a></td><td data-l=\"Best for\">{p['best_for']}</td>"
+            f"<tr><td><a class=\"tcell\" href=\"#{slug(p['tool'])}\">{tile(p['tool'])}{p['tool']}</a></td><td data-l=\"Best for\">{p['best_for']}</td>"
             f"<td data-l=\"Free option\">{p['free']}</td><td>{link(p['tool'], 'Visit', 'btn line', 'table')}</td></tr>" for p in picks)
         table = f"""<h2 id="at-a-glance">At a glance</h2>
 <div class="table-scroll"><table class="compare glance">
 <tr><th>Tool</th><th>Best for</th><th>Free option</th><th></th></tr>{rows}</table></div>
 <p class="small-note">{checked_note(a)}</p>"""
 
-    # what stands on the table, and what we serve first
+    pic, served = CATALOG.scene_for(a), ""
     if plans:
         t = plans["tool"]
         poss = t + ("'" if t.endswith("s") else "'s")
-        served = f"""<section class="pour">{bottle(t)}<div><div><p class="tag">{len(plans['rows'])} plans compared</p><p class="name">{t}</p></div>
-<div><p class="who">Prices copied from {poss} official page{f" on {fmt_date(a['checked'])}" if a.get('checked') else ''}, and read again on the 1st of every month.</p></div>
-<p class="act">{link(t, f"See {poss} current plans", "btn ink", "hero")}<a href="#plans-and-prices">Compare the plans</a></p></div></section>"""
-        stand, bar = [t], [(t, "Current plans", "See plans")]
+        hero = card(pic, f"{len(plans['rows'])} plans compared", t,
+                    f"Prices copied from {poss} official page{' on ' + fmt_date(a['checked']) if a.get('checked') else ''}, and read again on the 1st of every month.", "",
+                    link(t, f"See {poss} current plans", "btn ink", "hero") + '<a href="#plans-and-prices">Compare the plans</a>')
+        bar = [(t, "Current plans", "See plans")]
     elif duel:
-        served = '<div class="versus">' + "".join(pour(p, p["label"], "hero") for p in picks) + "</div>"
-        stand, bar = [p["tool"] for p in picks], [(p["tool"], p["label"], "") for p in picks]
+        x, y = picks[0]["tool"], picks[1]["tool"]
+        hero = f'<div class="pic">{scene(pic)}</div><div class="body vs">{tile(x)}<b>{x}</b><i>or</i>{tile(y)}<b>{y}</b></div>'
+        served = '<div class="versus">' + "".join(small_card(p, p["label"], "hero") for p in picks) + "</div>"
+        bar = [(p["tool"], p["label"], "") for p in picks]
     else:
         f = picks[0]
-        served = pour(f, f["label"], "hero", more='<a href="#at-a-glance">Compare all ' + str(len(picks)) + "</a>")
-        stand, bar = [p["tool"] for p in picks], [(f["tool"], f["label"], "Try free" if cta_text(f["tool"], f["free"]).startswith("Try") else "Visit")]
-    line = "".join(bottle(t) for t in stand)
+        others = "".join(f'<a href="#{slug(p["tool"])}">{tile(p["tool"])}{p["tool"]}</a>' for p in picks[1:])
+        hero = card(pic, f["label"], f["tool"], f"Best for {lower1(f['best_for'])}.", lower1(f["free"]),
+                    link(f["tool"], cta_text(f["tool"], f["free"]), "btn ink", "hero") + f'<a href="#at-a-glance">Compare all {len(picks)}</a>',
+                    f'<div class="also"><p>Also compared</p>{others}</div>')
+        bar = [(f["tool"], f["label"], "Try free" if cta_text(f["tool"], f["free"]).startswith("Try") else "Visit")]
 
     faq_html = "".join(f"<h3>{q}</h3><p>{ans}</p>" for q, ans in a["faq"])
     sections = "".join(f'<h2 id="{slug(h)}">{h}</h2>{b}' for h, b in a.get("extra", []))
     checked_meta = f", prices checked {fmt_date(a['checked'])}" if a.get("checked") else ""
-    area = next(x for x in AREAS if x[0] == CELLAR.area(a))
+    area = next(x for x in AREAS if x[0] == CATALOG.area(a))
 
     body = f"""
 <div class="top"><div class="wrap top-grid">
@@ -400,9 +408,9 @@ def render_article(a):
     <p class="standfirst">{a['description']}</p>
     <p class="meta">Updated {fmt_date(dt['modified'])}{checked_meta}, {a['read']} min read</p>
   </div>
-  <div class="row n{len(stand)}" aria-hidden="true">{line}</div>
+  <div class="card{" duel" if duel else ""}">{hero}</div>
 </div></div>
-<div class="linen"><div class="wrap">
+<div class="linen{"" if duel else " after-card"}"><div class="wrap">
 {served}
 <p class="notice">{NOTICE}</p>
 <div class="paper-grid">
@@ -454,9 +462,10 @@ def pairing_data(spot):
     for d in quiz.JOBS.values():
         guide = GUIDES_BY_SLUG[d["guide"]]
         for t, _ in d["tools"]:
-            c = CELLAR.card(t, guide) or CELLAR.card(t)
-            tools[t] = {"b": bottle(t), "free": lower1(c["free"]), "a": link(t, cta_text(t, c["free"]), "btn ink", spot)}
-    return {"jobs": quiz.JOBS, "bonuses": quiz.BONUSES, "tools": tools,
+            c = CATALOG.card(t, guide) or CATALOG.card(t)
+            tools[t] = {"b": tile(t), "free": lower1(c["free"]), "a": link(t, cta_text(t, c["free"]), "btn ink", spot)}
+    pics = {j: scene(j) for j in quiz.JOBS} if spot == "home" else {}
+    return {"jobs": quiz.JOBS, "pics": pics, "bonuses": quiz.BONUSES, "tools": tools,
             "guides": {d["guide"]: short_title(GUIDES_BY_SLUG[d["guide"]]) for d in quiz.JOBS.values()}}
 
 
@@ -483,11 +492,11 @@ def render_quiz():
     body = f"""
 <div class="top quiz-top"><div class="wrap">
   <h1>Which AI tool should you use? Answer 5 questions</h1>
-  <p class="standfirst">Tell us the job, your budget, your languages and how often you'll use it. We'll pour one to three tools from our guides, with the reason for each.</p>
+  <p class="standfirst">Tell us the job, your budget, your languages and how often you'll use it. You get one to three tools from our guides, with the reason for each.</p>
 </div></div>
 <div class="linen"><div class="wrap narrow">
 <form id="quiz" class="quiz"><div class="progress" aria-hidden="true"><i></i></div>{qs}
-<div class="q-nav"><button class="btn line" type="button" data-back hidden>Back</button><button class="btn ink" type="button" data-next hidden>Next</button><button class="btn ink" type="submit">Show my pairing</button></div>
+<div class="q-nav"><button class="btn line" type="button" data-back hidden>Back</button><button class="btn ink" type="button" data-next hidden>Next</button><button class="btn ink" type="submit">Show my result</button></div>
 <p class="err" role="alert" hidden></p></form>
 <div id="quiz-result" class="quiz-result" hidden aria-live="polite"></div>
 <p class="notice">Some results link to tools through affiliate links. They never change the result. <a href="/disclosure.html">Disclosure</a></p>
@@ -515,7 +524,7 @@ def related_reading(a):
     if notes:
         out += '<h2 id="from-the-journal">Questions people ask</h2><ul class="lines">' + "".join(
             f'<li><a href="/blog/{q["slug"]}.html">{q["h1"]}</a></li>' for q in notes) + "</ul>"
-    out += '<h2>More pairings</h2><ul class="lines">' + "".join(
+    out += '<h2>More comparisons</h2><ul class="lines">' + "".join(
         f'<li><a href="/{g["slug"]}.html">{g["h1"]}</a></li>' for g in sibs[:4]) + "</ul>"
     return out
 
@@ -525,11 +534,11 @@ JOB_CHIPS = [("voiceover", "make a voiceover"), ("presenter", "put a presenter o
              ("translate", "dub a video"), ("writing", "write copy"), ("listen", "listen to documents")]
 
 
-def wine_list(title, items, keep=6):
-    """Column of the wine list. items = (text, right side, href). Beyond `keep`, the rest folds."""
+def link_list(title, items, keep=6):
+    """Column of links. items = (text, right side, href). Beyond `keep`, the rest folds."""
     if not items:
         return ""
-    li = [f'<li><a href="/{h}"><span>{t}</span><i></i><b>{r}</b></a></li>' for t, r, h in items]
+    li = [f'<li><a href="/{h}"><span>{t}</span>{f"<b>{r}</b>" if r else ""}</a></li>' for t, r, h in items]
     more = f'<details><summary>Show {len(li) - keep} more</summary><ul>{"".join(li[keep:])}</ul></details>' if len(li) > keep + 1 else ""
     return f'<div class="wl"><h4>{title}</h4><ul>{"".join(li[:keep] if more else li)}</ul>{more}</div>'
 
@@ -542,23 +551,27 @@ def render_home():
     data = pairing_data("home")
     tops = [t for t, _ in first["tools"]][:3]
     t0 = data["tools"][tops[0]]
+    also = "".join(f'<a href="/{first["guide"]}.html">{tile(t)}{t}</a>' for t in tops[1:])
+    hero = card(JOB_CHIPS[0][0], "Our pick", tops[0], first["tools"][0][1], t0["free"], t0["a"] + f'<a href="/{first["guide"]}.html">Read the comparison</a>',
+                f'<div class="also"><p>Also good</p>{also}<a class="tune" href="/which-ai-tool.html?job={JOB_CHIPS[0][0]}">Match my budget and team</a></div>')
 
-    cellar = ""
+    areas = ""
     for aid, _, name, line, main in AREAS:
-        arts = [a for a in ARTICLES if CELLAR.area(a) == aid]
+        arts = [a for a in ARTICLES if CATALOG.area(a) == aid]
         guides = [a for a in arts if a["category"] not in ("Head-to-head", "Pricing")]
         guides.sort(key=lambda a: a["slug"] != main)
         duels = [a for a in arts if a["category"] == "Head-to-head"]
         prices = [a for a in arts if a["category"] == "Pricing"]
-        shelf = "".join(f'<a class="on-shelf" href="/{g}.html#{slug(t)}">{bottle(t)}<b>{t}</b><span>{lab}</span></a>'
-                        for t, lab, g in CELLAR.shelf(aid, main))
-        cellar += f"""
+        tools = "".join(f'<a class="tool" href="/{g}.html#{slug(t)}">{tile(t)}<span><b>{t}</b><small>{lab}</small></span></a>'
+                        for t, lab, g in CATALOG.shelf(aid, main))
+        pic = {"voice": "edit", "video": "presenter", "meetings": "meetings", "writing": "writing", "work": "chat"}[aid]
+        areas += f"""
 <section class="area" id="{aid}">
-  <header><h3>{name}</h3><p>{line}</p></header>
-  <div class="shelf" tabindex="0" role="group" aria-label="{name}: the tools">{shelf}</div>
-  <div class="lists">{wine_list("Guides", [(short_title(a), a["picks"][0]["tool"], a["slug"] + ".html") for a in guides])}
-  {wine_list("Head-to-head", [(short_title(a), "", a["slug"] + ".html") for a in duels])}
-  {wine_list("Prices", [(short_title(a), f"{len(a['plans']['rows'])} plans", a["slug"] + ".html") for a in prices])}</div>
+  <div class="area-top"><div class="area-pic">{scene(pic)}</div>
+  <div><header><h3>{name}</h3><p>{line}</p></header><div class="tools">{tools}</div></div></div>
+  <div class="lists">{link_list("Guides", [(short_title(a), a["picks"][0]["tool"], a["slug"] + ".html") for a in guides])}
+  {link_list("Head-to-head", [(short_title(a), "", a["slug"] + ".html") for a in duels])}
+  {link_list("Prices", [(short_title(a), f"{len(a['plans']['rows'])} plans", a["slug"] + ".html") for a in prices])}</div>
 </section>"""
 
     ranked = [a for a in ARTICLES if a["category"] not in ("Head-to-head", "Pricing") and a["picks"]]
@@ -567,28 +580,21 @@ def render_home():
     notes = "".join(f'<li><a href="/blog/{p["slug"]}.html">{p["h1"]}</a></li>' for p in latest)
     body = f"""
 <div class="top home-top"><div class="wrap">
-  <h1>Tell us the job. We&rsquo;ll pour the right AI tool.</h1>
-  <p class="standfirst">Independent comparisons of {len(CELLAR.best)} AI tools. Pick what you need to do: you get one clear recommendation, and the reason behind it.</p>
+  <div class="home-copy">
+  <h1>Tell us the job. We&rsquo;ll pick the right AI tool.</h1>
+  <p class="standfirst">Independent comparisons of {len(CATALOG.best)} AI tools. Choose what you need to do: you get one clear recommendation, and the reason behind it.</p>
   <div class="order"><p id="need">I need to</p><div class="chips" role="group" aria-labelledby="need">{chips}</div></div>
-  <div class="trio" id="trio" aria-hidden="true">{"".join(bottle(t) for t in tops)}</div>
-</div></div>
-<div class="linen serve"><div class="wrap">
-  <div class="served" id="served" aria-live="polite">
-    <div><p class="tag">Our first pour</p><p class="name">{tops[0]}</p></div>
-    <div><p class="who">{first["tools"][0][1]}</p><p class="free"><b>Free option:</b> {t0["free"]}.</p>
-    <p class="act">{t0["a"]}<a href="/{first["guide"]}.html">Read the comparison</a></p></div>
-    <div class="also"><p>Also worth a taste</p>{"".join(f'<a href="/{first["guide"]}.html">{t}</a>' for t in tops[1:])}
-    <a class="tune" href="/which-ai-tool.html?job={JOB_CHIPS[0][0]}">Tune it to my budget and team</a></div>
   </div>
-  <p class="notice">{NOTICE}</p>
+  <div class="card" id="served" aria-live="polite">{hero}</div>
 </div></div>
+<div class="linen serve"><div class="wrap"><p class="notice">{NOTICE}</p></div></div>
 <section class="linen cellar" id="guides"><div class="wrap">
-  <div class="head"><h2>The cellar, by job</h2><p>{len(CELLAR.best)} tools, {len(ARTICLES)} comparisons. Every bottle has one job it does best: tap it to read why.</p></div>
-  {cellar}
+  <div class="head"><h2>All {len(CATALOG.best)} tools, by job</h2><p>{len(ARTICLES)} comparisons, each one starting from what you want to get done. Tap a tool to read why we picked it.</p></div>
+  {areas}
 </div></section>
 <section class="oath"><div class="wrap">
-  <p class="claim">In {unpaid} of our {len(ranked)} guides, the tool we pour first pays us nothing.</p>
-  <p class="sub">Some links earn us a commission, at no cost to you. None of them can buy a place in the order. <a href="/about.html">How we pick</a></p>
+  <p class="claim">In {unpaid} of our {len(ranked)} guides, the tool we rank first pays us nothing.</p>
+  <p class="sub">Some links earn us a commission, at no cost to you. None of them can buy a place in the ranking. <a href="/about.html">How we pick</a></p>
   <div class="method">
     <div><h3>What's the job?</h3><p>We start from the task, a voiceover, a meeting recap, a training video, never from the tool.</p></div>
     <div><h3>What does it really cost?</h3><p>Free plans, limits, and the plan most people end up needing. Read on the vendor's own pages.</p></div>
@@ -631,7 +637,7 @@ def tool_links(text):
 
 def post_row(p):
     area = CATEGORY_AREA.get(p["category"], "work")
-    return (f'<li data-area="{area}"><a href="/blog/{p["slug"]}.html">{bottle(p["tools"][0])}<span><b>{p["h1"]}</b>'
+    return (f'<li data-area="{area}"><a href="/blog/{p["slug"]}.html">{tile(p["tools"][0])}<span><b>{p["h1"]}</b>'
             f'<small>{p["description"]}</small></span><time datetime="{p["date"]}">{fmt_date(p["date"])}</time></a></li>')
 
 
@@ -648,10 +654,9 @@ def render_post(p):
     related_html = "".join(f'<li><a href="/blog/{q["slug"]}.html">{q["h1"]}</a></li>' for q in related)
     faq_html = "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in p["faq"])
     t0 = p["tools"][0]
-    c0 = CELLAR.card(t0, g)
-    served = pour(c0, "The bottle in question", "post") if c0 else ""
+    c0 = CATALOG.card(t0, g)
+    served = small_card(c0, "The tool in this note", "post") if c0 else ""
     bar = sticky([(t0, "Best for " + lower1(c0["best_for"]), "Try free" if cta_text(t0, c0["free"]).startswith("Try") else "Visit")] if c0 else [])
-    line = "".join(bottle(t) for t in p["tools"][:3])
     body = f"""
 <div class="top"><div class="wrap top-grid">
   <div class="top-copy">
@@ -660,7 +665,7 @@ def render_post(p):
     <p class="standfirst">{p['description']}</p>
     <p class="meta">{fmt_date(p['date'])}, {p['read']} min read</p>
   </div>
-  <div class="row n{min(3, len(p['tools']))}" aria-hidden="true">{line}</div>
+  <div class="card plain-pic" aria-hidden="true"><div class="pic">{scene(CATALOG.scene_of(t0))}</div></div>
 </div></div>
 <div class="linen note"><div class="wrap narrow">
 <article>
@@ -705,7 +710,7 @@ def render_blog_index():
     body = f"""
 <div class="top journal-top"><div class="wrap">
   <h1>The Journal</h1>
-  <p class="standfirst">Short, straight answers to the questions people ask before they pick an AI tool. Each note points to the full pairing guide.</p>
+  <p class="standfirst">Short, straight answers to the questions people ask before they pick an AI tool. Each note points to the full comparison.</p>
   <div class="chips" id="filter" hidden>{chips}</div>
 </div></div>
 <div class="linen"><div class="wrap"><ul class="notes" id="notes">{"".join(post_row(p) for p in posts)}</ul>{quiz_band()}</div></div>"""
@@ -783,7 +788,7 @@ def main():
     pages["disclosure.html"] = simple("Affiliate disclosure", "disclosure", "How The Tool Sommelier earns money.", DISCLOSURE)
     pages["privacy.html"] = simple("Privacy policy", "privacy", "Privacy policy of The Tool Sommelier.", PRIVACY.format(date=TODAY.strftime('%B %d, %Y')))
     pages["legal.html"] = simple("Legal notice", "legal", "Legal notice (mentions légales) of The Tool Sommelier.", LEGAL)
-    pages["404.html"] = simple("Page not found", "404", "Page not found.", '<p>This bottle is not in our cellar. <a href="/">Back to the guides</a></p>')
+    pages["404.html"] = simple("Page not found", "404", "Page not found.", '<p>This page does not exist, or has moved. <a href="/">Back to the guides</a></p>')
     pages["which-ai-tool.html"] = render_quiz()
     pages["blog/index.html"] = render_blog_index()
     for p in POSTS:
