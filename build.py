@@ -9,6 +9,7 @@ import datetime, html, json, pathlib, re
 
 from content import ARTICLES
 from blog import POSTS
+from design import AREAS, CATEGORY_AREA, Cellar, cta_text, short_title, sprite
 
 SITE = "https://toolsommelier.com"
 NAME = "The Tool Sommelier"
@@ -17,6 +18,7 @@ TODAY = datetime.date.today()
 ROOT = pathlib.Path(__file__).parent
 import hashlib
 CSS_VERSION = hashlib.md5((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:8]
+JS_VERSION = hashlib.md5((ROOT / "assets" / "site.js").read_bytes()).hexdigest()[:8]
 INDEXNOW_KEY = "6569fc83f4f3f0dc3af02b621d2590d1"  # key file /<key>.txt is written by main(); ping https://api.indexnow.org/indexnow?url=<url>&key=<key>
 
 # Real publication / modification dates, tracked by content hash (dates.json, commit it).
@@ -138,13 +140,13 @@ LINKS = {
     "Pitch":       {"url": "https://pitch.com",       "aff": False},
 }
 
+CELLAR = Cellar(ARTICLES, LINKS)
+bottle = CELLAR.bottle
+
 LOGO_MARK = '<g stroke="#d8bf8a" stroke-width="10"><line x1="170" y1="170" x2="256" y2="140"/><line x1="256" y1="140" x2="342" y2="170"/><line x1="170" y1="170" x2="256" y2="256"/><line x1="342" y1="170" x2="256" y2="256"/><line x1="256" y1="256" x2="170" y2="342"/><line x1="256" y1="256" x2="342" y2="342"/><line x1="170" y1="342" x2="256" y2="372"/><line x1="342" y1="342" x2="256" y2="372"/></g><g fill="#150c0f" stroke="#d8bf8a" stroke-width="10"><circle cx="170" cy="170" r="24"/><circle cx="342" cy="170" r="24"/><circle cx="170" cy="342" r="24"/><circle cx="342" cy="342" r="24"/><circle cx="256" cy="140" r="18"/><circle cx="256" cy="372" r="18"/></g><circle cx="256" cy="256" r="38" fill="#9a2a3b" stroke="#d8bf8a" stroke-width="10"/>'
 LOGO_SVG = '<svg width="34" height="34" viewBox="110 90 292 332" aria-hidden="true">' + LOGO_MARK + '</svg>'
 FAVICON = "data:image/svg+xml," + ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='%23150c0f'/>" + LOGO_MARK.replace('"', "'").replace('#', '%23') + '</svg>')
-FONTS = '<link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:400,400i,500,600|manrope:400,500,600&display=swap">'
-
-# Monogram seals stand in for vendor logos (we do not reproduce trademarks).
-SEAL_COLORS = ["#7b1e2c", "#2f4a3a", "#3b3561", "#6a4a1e", "#24485e", "#5b2448", "#4a3b2a", "#2d4f4f"]
+FONTS = '<link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=gloock:400|manrope:500,600,700&display=swap">'
 
 SOCIALS = [
     ("Instagram", "https://www.instagram.com/toolsommelier/", '<path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 3.6c2.7 0 3 0 4.1.1 2.7.1 4 1.4 4.1 4.1.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.7-1.4 4-4.1 4.1-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-4-1.4-4.1-4.1C3.7 15 3.7 14.7 3.7 12s0-3 .1-4.1C3.9 5.2 5.2 3.9 7.9 3.8 9 3.7 9.3 3.6 12 3.6zM12 2c-2.7 0-3.1 0-4.1.1C4.2 2.2 2.2 4.2 2.1 7.9 2 8.9 2 9.3 2 12s0 3.1.1 4.1c.1 3.7 2.1 5.7 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.7-.1 5.7-2.1 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.1-3.7-2.1-5.7-5.8-5.8C15.1 2 14.7 2 12 2z"/>'),
@@ -163,23 +165,18 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower().replace(".", "").replace(";", "")).strip("-")
 
 
-def seal(name, size=None):
-    letters = re.sub(r"[^A-Za-z]", "", name.split(".")[0])
-    second = next((c for c in letters[1:] if c.isupper()), letters[1] if len(letters) > 1 else "")
-    initials = (letters[0].upper() + second.lower()) if second else letters.upper()
-    color = SEAL_COLORS[sum(map(ord, name)) % len(SEAL_COLORS)]
-    st = f"--c:{color}" + (f";--s:{size}px" if size else "")
-    return f'<span class="seal" style="{st}" aria-hidden="true">{initials}</span>'
-
-
-def link(name, text=None, cls=None):
-    """Outbound link to a tool, with the right rel attributes."""
+def link(name, text=None, cls=None, spot=None):
+    """Outbound link to a tool, with the right rel attributes. `spot` says where on the page (Umami property)."""
     data = LINKS[name]
     rel = "sponsored nofollow noopener" if data["aff"] else "nofollow noopener"
     c = f' class="{cls}"' if cls else ""
     ev = "affiliate-click" if data["aff"] else "outbound-click"
-    track = f' data-umami-event="{ev}" data-umami-event-tool="{html.escape(name)}"'
+    track = f' data-umami-event="{ev}" data-umami-event-tool="{html.escape(name)}"' + (f' data-umami-event-spot="{spot}"' if spot else "")
     return f'<a href="{data["url"]}" target="_blank" rel="{rel}"{c}{track}>{html.escape(text or name)}</a>'
+
+
+def nav_links():
+    return "".join(f'<a href="/#{i}">{n}</a>' for i, n, *_ in AREAS) + '<a href="/blog/">Journal</a><a href="/about.html">How we pick</a>'
 
 
 def page(title, description, path, body, schema=None, og=None, ptype="website", dates=None):
@@ -194,7 +191,7 @@ def page(title, description, path, body, schema=None, og=None, ptype="website", 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
-<meta name="theme-color" content="#150c0f">
+<meta name="theme-color" content="#641124">
 <meta name="impact-site-verification" value="15b705f1-12ae-4c7a-92f8-b232e483e948">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="{ptype}">
@@ -214,23 +211,27 @@ def page(title, description, path, body, schema=None, og=None, ptype="website", 
 {FONTS}
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VERSION}">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="ad65cc86-b768-4880-a7d9-c9a12f0486d1"></script>
-<script defer src="/assets/consent-ga.js" data-ga="G-2YFN8YQ9WY" data-lang="en" data-bg="#1e1216" data-fg="#f1e9dd" data-border="#8f7c55" data-shadow="0 10px 30px rgba(0,0,0,.45)" data-radius="14px" data-font="Manrope,system-ui,-apple-system,Segoe UI,sans-serif" data-btn-radius="6px" data-yes-bg="#7b1e2c" data-yes-fg="#f1e9dd" data-yes-border="#7b1e2c" data-no-fg="#d8bf8a" data-no-border="#8f7c55" data-link="#d8bf8a" data-privacy="/privacy.html"></script>
+<script defer src="/assets/consent-ga.js" data-ga="G-2YFN8YQ9WY" data-lang="en" data-bg="#ffffff" data-fg="#22141a" data-border="#dccfc8" data-shadow="0 10px 30px rgba(50,10,20,.18)" data-radius="12px" data-font="Manrope,system-ui,-apple-system,Segoe UI,sans-serif" data-btn-radius="8px" data-yes-bg="#22141a" data-yes-fg="#ffffff" data-yes-border="#22141a" data-no-fg="#22141a" data-no-border="#22141a" data-link="#a11c36" data-privacy="/privacy.html"></script>
+<script defer src="/assets/site.js?v={JS_VERSION}"></script>
 {ld}
 </head>
 <body>
+{sprite()}
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
-  <a class="logo" href="/">{LOGO_SVG}<span class="logo-word">The Tool <i>Sommelier</i></span></a>
-  <nav class="main"><a href="/#guides">Guides</a><a href="/which-ai-tool.html">Which tool?</a><a href="/blog/">Journal</a><a href="/about.html" class="hide-sm">How we pick</a>{social_links("socials head hide-sm")}</nav>
+  <a class="logo" href="/">{LOGO_SVG}<span class="logo-word">The Tool Sommelier</span></a>
+  <nav class="main" aria-label="Main">{nav_links()}</nav>
+  <a class="btn cream small" href="/which-ai-tool.html">Find my tool</a>
+  <details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Menu">{nav_links()}</nav></details>
 </div></header>
-<main>
-<div class="subscribed-banner" id="subscribed" hidden><div class="wrap">You're in. Welcome to The Weekly Pairing: your first email is on its way.</div></div>
-<script>if(location.search.indexOf("subscribed=1")>-1){{document.getElementById("subscribed").hidden=false}}</script>
-{body}
+<main id="main">
+{SUBSCRIBED if NEWSLETTER_ON else ""}{body}
 </main>
 <footer><div class="wrap">
   <div class="cols">
-    <div><p class="brand">The Tool Sommelier</p><p>{TAGLINE}<br>Independent comparisons of AI software, written for people who have a job to do.</p><p class="follow">Follow the cellar</p>{social_links()}</div>
-    <div><a href="/#guides">All guides</a><a href="/blog/">The Journal</a><a href="/about.html">How we pick</a><a href="mailto:contact@toolsommelier.com">Contact</a></div>
+    <div><p class="brand">The Tool Sommelier</p><p>{TAGLINE}<br>Independent comparisons of AI software, written for people who have a job to do.</p>{social_links()}</div>
+    <div>{"".join(f'<a href="/#{i}">{n}</a>' for i, n, *_ in AREAS)}</div>
+    <div><a href="/which-ai-tool.html">Find my tool</a><a href="/#guides">All guides</a><a href="/blog/">The Journal</a><a href="/about.html">How we pick</a><a href="mailto:contact@toolsommelier.com">Contact</a></div>
     <div><a href="/disclosure.html">Affiliate disclosure</a><a href="/privacy.html">Privacy</a><a href="#" data-cookie-settings>Cookies</a><a href="/legal.html">Legal notice</a></div>
   </div>
   <p class="fine">Some links are affiliate links; they never change our rankings. Product names belong to their respective owners; ElevenLabs is a trademark of Eleven Labs Inc. &copy; {TODAY.year} {NAME}.</p>
@@ -243,7 +244,25 @@ def page(title, description, path, body, schema=None, og=None, ptype="website", 
 NEWSLETTER_FORM_ID = "355046cc-7ca6-4d5c-a011-d2f49d56e5b0"
 
 
+# The Weekly Pairing has never been sent and is switched off (QG, 12/2026): no page may promise it.
+# Set to True to bring the signup form back everywhere.
+NEWSLETTER_ON = False
+SUBSCRIBED = ("""<div class="ask-band" id="subscribed" hidden><p>You're in. Your first email is on its way.</p></div>"""
+              '<script>if(location.search.indexOf("subscribed=1")>-1){document.getElementById("subscribed").hidden=false}</script>')
+
+
+def quiz_band(job=None, title="Not sure what to order?"):
+    """Closing call to action of every page: the 5-question quiz (job preselected when the page tells us)."""
+    q = f"?job={job}" if job else ""
+    return f"""
+<aside class="ask-band"><div><h2>{title}</h2>
+<p>Five questions about your job, budget and team. You get one to three tools, with the reason for each.</p></div>
+<a class="btn cream" href="/which-ai-tool.html{q}">Find my tool</a></aside>"""
+
+
 def newsletter_block(variant="dark"):
+    if not NEWSLETTER_ON:
+        return ""
     return f"""
 <aside class="newsletter {variant}" id="newsletter">
   <div class="nl-copy">
@@ -276,73 +295,122 @@ def render_plans(a):
     return f"""<h2 id="plans-and-prices">Plans and prices</h2>
 <div class="table-scroll"><table class="compare"><tr>{head}</tr>{rows}</table></div>
 <p class="small-note">As displayed on <a href="{pl['source']}" rel="nofollow noopener" target="_blank">{poss} official pricing page</a>{when}. {pl.get('note', '')}</p>
-<p>{link(pl['tool'], f"See {poss} current plans", "btn ink")}</p>
+<p>{link(pl['tool'], f"See {poss} current plans", "btn ink", "plans")}</p>
 """
+
+
+NOTICE = 'Contains affiliate links. They never change our order. <a href="/disclosure.html">Disclosure</a>'
+
+
+def lower1(t):
+    """Lowercase the first letter, unless the sentence starts with an acronym or a name."""
+    return t if any(c.isupper() for c in t.split()[0][1:]) else t[0].lower() + t[1:]
+
+
+def pour(p, tag, spot, cls="", more=""):
+    """The serving card: bottle, tool, who it is for, free option, button."""
+    t = p["tool"]
+    return f"""<section class="pour {cls}">{bottle(t)}<div>
+<div><p class="tag">{tag}</p><p class="name">{t}</p></div>
+<div><p class="who">Best for {lower1(p['best_for'])}.</p><p class="free"><b>Free option:</b> {lower1(p['free'])}.</p></div>
+<p class="act">{link(t, cta_text(t, p['free']), "btn ink", spot)}{more}</p></div></section>"""
+
+
+def sticky(items):
+    """Bar that follows the reader on small screens once the first button has scrolled away."""
+    if not items:
+        return ""
+    duel = len(items) > 1
+    out = "".join(link(t, t if duel else txt, "btn ink", "bar") for t, _, txt in items)
+    left = "" if duel else f'{bottle(items[0][0])}<p><b>{items[0][0]}</b><span>{items[0][1]}</span></p>'
+    return f'<div class="bar{" duel" if duel else ""}" hidden>{left}{out}</div>'
+
+
+AREA_JOB = {"voice": "voiceover", "video": "presenter", "meetings": "meetings", "writing": "writing"}
 
 
 def render_article(a):
     dt = stamp(a["slug"], a)
     og = og_image(a["slug"], a["category"], a["h1"])
+    duel, plans, picks = a["category"] == "Head-to-head", a.get("plans"), a["picks"]
+    toc = ['<a href="#short-answer">The short answer</a>'] + (['<a href="#at-a-glance">At a glance</a>'] if picks else [])
+    if plans:
+        toc.insert(1, '<a href="#plans-and-prices">Plans and prices</a>')
     picks_html = ""
-    toc = ['<a href="#at-a-glance">At a glance</a>'] if a["picks"] else []
-    if a.get("plans"):
-        toc.insert(0, '<a href="#plans-and-prices">Plans and prices</a>')
-    for p in a["picks"]:
+    for p in picks:
+        t = p["tool"]
         pros = "".join(f"<li>{x}</li>" for x in p["pros"])
         cons = "".join(f"<li>{x}</li>" for x in p["cons"])
-        toc.append(f'<a href="#{slug(p["tool"])}">{p["tool"]}</a>')
-        best = p['best_for'][0].lower() + p['best_for'][1:]
+        toc.append(f'<a class="sub" href="#{slug(t)}">{t}</a>')
         picks_html += f"""
-<section class="pick" id="{slug(p['tool'])}">
-  {seal(p['tool'])}
+<section class="pick" id="{slug(t)}">
+  <div class="stand">{bottle(t)}</div>
   <div>
-    <p class="rank">{p['label']}</p>
-    <h3>{p['tool']}</h3>
-    <p class="best-for">Best for {best}. Free option: {p['free'][0].lower() + p['free'][1:]}.</p>
+    <p class="tag">{p['label']}</p>
+    <h3>{t}</h3>
+    <p class="best-for">Best for {lower1(p['best_for'])}. Free option: {lower1(p['free'])}.</p>
     <p class="tasting">{p['note']}</p>
     <p>{p['body']}</p>
-    <div class="pros-cons"><div><strong>Why we like it</strong><ul>{pros}</ul></div>
-    <div><strong>Watch out for</strong><ul>{cons}</ul></div></div>
-    {link(p['tool'], f"Visit {p['tool']}", "btn ink")}
+    <div class="pros-cons"><div class="pro"><strong>Why we like it</strong><ul>{pros}</ul></div>
+    <div class="con"><strong>Watch out for</strong><ul>{cons}</ul></div></div>
+    {link(t, cta_text(t, p['free']), "btn ink", "pick")}
   </div>
 </section>"""
     for h, _ in a.get("extra", []):
         toc.append(f'<a href="#{slug(h)}">{h}</a>')
     toc += ['<a href="#how-to-choose">How to choose</a>', '<a href="#faq">FAQ</a>']
 
-    rows = "".join(
-        f"<tr><td><span class=\"tcell\">{seal(p['tool'], 34)}{p['tool']}</span></td><td>{p['best_for']}</td><td>{p['free']}</td><td>{link(p['tool'], 'Visit')}</td></tr>"
-        for p in a["picks"])
-    table = f"""<div class="table-scroll"><table class="compare">
+    table = ""
+    if picks:
+        rows = "".join(
+            f"<tr><td><a class=\"tcell\" href=\"#{slug(p['tool'])}\">{bottle(p['tool'])}{p['tool']}</a></td><td data-l=\"Best for\">{p['best_for']}</td>"
+            f"<td data-l=\"Free option\">{p['free']}</td><td>{link(p['tool'], 'Visit', 'btn line', 'table')}</td></tr>" for p in picks)
+        table = f"""<h2 id="at-a-glance">At a glance</h2>
+<div class="table-scroll"><table class="compare glance">
 <tr><th>Tool</th><th>Best for</th><th>Free option</th><th></th></tr>{rows}</table></div>
 <p class="small-note">{checked_note(a)}</p>"""
-    if not a["picks"]:
-        table = ""
-    plans_html = render_plans(a)
+
+    # what stands on the table, and what we serve first
+    if plans:
+        t = plans["tool"]
+        poss = t + ("'" if t.endswith("s") else "'s")
+        served = f"""<section class="pour">{bottle(t)}<div><div><p class="tag">{len(plans['rows'])} plans compared</p><p class="name">{t}</p></div>
+<div><p class="who">Prices copied from {poss} official page{f" on {fmt_date(a['checked'])}" if a.get('checked') else ''}, and read again on the 1st of every month.</p></div>
+<p class="act">{link(t, f"See {poss} current plans", "btn ink", "hero")}<a href="#plans-and-prices">Compare the plans</a></p></div></section>"""
+        stand, bar = [t], [(t, "Current plans", "See plans")]
+    elif duel:
+        served = '<div class="versus">' + "".join(pour(p, p["label"], "hero") for p in picks) + "</div>"
+        stand, bar = [p["tool"] for p in picks], [(p["tool"], p["label"], "") for p in picks]
+    else:
+        f = picks[0]
+        served = pour(f, f["label"], "hero", more='<a href="#at-a-glance">Compare all ' + str(len(picks)) + "</a>")
+        stand, bar = [p["tool"] for p in picks], [(f["tool"], f["label"], "Try free" if cta_text(f["tool"], f["free"]).startswith("Try") else "Visit")]
+    line = "".join(bottle(t) for t in stand)
 
     faq_html = "".join(f"<h3>{q}</h3><p>{ans}</p>" for q, ans in a["faq"])
     sections = "".join(f'<h2 id="{slug(h)}">{h}</h2>{b}' for h, b in a.get("extra", []))
-    seals = "".join(seal(p["tool"]) for p in a["picks"]) or (seal(a["plans"]["tool"]) if a.get("plans") else "")
     checked_meta = f", prices checked {fmt_date(a['checked'])}" if a.get("checked") else ""
+    area = next(x for x in AREAS if x[0] == CELLAR.area(a))
 
     body = f"""
-<div class="wrap">
-<div class="article-top">
-  <div class="crumbs"><a href="/">Home</a> / <a href="/#guides">Guides</a></div>
-  <h1>{a['h1']}</h1>
-  <p class="standfirst">{a['description']}</p>
-  <div class="seals">{seals}</div>
-  <div class="meta">Updated {fmt_date(dt['modified'])}{checked_meta}, {a['read']} min read</div>
-</div>
-</div>
-<div class="paper"><div class="wrap"><div class="paper-grid">
-<nav class="toc" aria-label="On this page"><strong>On this page</strong>{''.join(toc)}</nav>
+<div class="top"><div class="wrap top-grid">
+  <div class="top-copy">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/#{area[0]}">{area[2]}</a></p>
+    <h1>{a['h1']}</h1>
+    <p class="standfirst">{a['description']}</p>
+    <p class="meta">Updated {fmt_date(dt['modified'])}{checked_meta}, {a['read']} min read</p>
+  </div>
+  <div class="row n{len(stand)}" aria-hidden="true">{line}</div>
+</div></div>
+<div class="linen"><div class="wrap">
+{served}
+<p class="notice">{NOTICE}</p>
+<div class="paper-grid">
+<aside class="rail"><nav class="toc" aria-label="On this page"><strong>On this page</strong>{''.join(toc)}</nav></aside>
 <article>
-<p class="notice">Contains affiliate links. <a href="/disclosure.html">Disclosure</a></p>
+<div class="verdict" id="short-answer"><h2>The short answer</h2>{a['verdict']}</div>
 {a['intro']}
-<div class="verdict"><h2>The short answer</h2>{a['verdict']}</div>
-{plans_html}{'<h2 id="at-a-glance">At a glance</h2>' if a["picks"] else ''}
-{table}
+{render_plans(a)}{table}
 {picks_html}
 {sections}
 <h2 id="how-to-choose">How to choose</h2>
@@ -350,9 +418,11 @@ def render_article(a):
 <div class="faq"><h2 id="faq">FAQ</h2>{faq_html}</div>
 <p class="small-note">{"Prices and plan details are copied from the vendor's official pricing page" + (f" as checked on {fmt_date(a['checked'])}" if a.get("checked") else "") + "; we re-check them on the 1st of every month." if a.get("plans") else "Our rankings are based on each tool's official documentation, published plans and independent user reviews."} <a href="/about.html">How we pick</a>.</p>
 {related_reading(a)}
+{quiz_band(AREA_JOB.get(area[0]))}
 {newsletter_block()}
 </article>
-</div></div></div>"""
+</div></div></div>
+{sticky(bar)}"""
 
     schema = {
         "@context": "https://schema.org",
@@ -367,7 +437,7 @@ def render_article(a):
                 for i, p in enumerate(a["picks"])]}] if a["picks"] else []),
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-                {"@type": "ListItem", "position": 2, "name": "Guides", "item": SITE + "/#guides"},
+                {"@type": "ListItem", "position": 2, "name": area[2], "item": f"{SITE}/#{area[0]}"},
                 {"@type": "ListItem", "position": 3, "name": a["h1"], "item": f"{SITE}/{a['slug']}.html"}]},
             {"@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": html.unescape(ans)}}
@@ -377,73 +447,57 @@ def render_article(a):
     return page(a["title"], a["description"], f"{a['slug']}.html", body, schema, og=og, ptype="article", dates=dt)
 
 
+def pairing_data(spot):
+    """Data shared by the home page and the quiz: jobs, rules, and one serving card per tool (assets/site.js)."""
+    import quiz
+    tools = {}
+    for d in quiz.JOBS.values():
+        guide = GUIDES_BY_SLUG[d["guide"]]
+        for t, _ in d["tools"]:
+            c = CELLAR.card(t, guide) or CELLAR.card(t)
+            tools[t] = {"b": bottle(t), "free": lower1(c["free"]), "a": link(t, cta_text(t, c["free"]), "btn ink", spot)}
+    return {"jobs": quiz.JOBS, "bonuses": quiz.BONUSES, "tools": tools,
+            "guides": {d["guide"]: short_title(GUIDES_BY_SLUG[d["guide"]]) for d in quiz.JOBS.values()}}
+
+
+def data_tag(data):
+    return '<script id="pair-data" type="application/json">' + json.dumps(data).replace("</", "<\\/") + "</script>"
+
+
+GUIDES_BY_SLUG = {a["slug"]: a for a in ARTICLES}
+
+
 def render_quiz():
     """/which-ai-tool.html: 5 questions -> 1 to 3 tools. Rules live in quiz.py (based on our guides, never on commissions)."""
     import quiz
-    links = {t: link(t, f"Visit {t}", "btn ink") for j in quiz.JOBS.values() for t, _ in j["tools"]}
-    data = {"jobs": quiz.JOBS, "bonuses": quiz.BONUSES, "links": links,
-            "guides": {g["slug"]: g["h1"] for g in ARTICLES}}
+    data = pairing_data("quiz")
     qs = ""
     for i, (key, label, opts) in enumerate(quiz.QUESTIONS):
         radios = "".join(
-            f'<label class="q-opt"><input type="radio" name="{key}" value="{v}"{" required" if j == 0 else ""}> <span>{t}</span></label>'
+            f'<label class="q-opt"><input type="radio" name="{key}" value="{v}"{" required" if j == 0 else ""}><span>{t}</span></label>'
             for j, (v, t) in enumerate(opts))
-        qs += f'<fieldset class="q"><legend><span class="q-n">{i + 1}/{len(quiz.QUESTIONS)}</span> {label}</legend>{radios}</fieldset>'
+        qs += f'<fieldset class="q" data-k="{key}"><legend><span class="q-n">Question {i + 1} of {len(quiz.QUESTIONS)}</span>{label}</legend><div class="opts">{radios}</div></fieldset>'
     rules = "".join(f"<li><strong>{quiz.QUESTIONS[0][2][[v for v, _ in quiz.QUESTIONS[0][2]].index(job)][1]}:</strong> "
                     f'{", ".join(t for t, _ in d["tools"])} (order of our <a href="/{d["guide"]}.html">guide</a>)</li>'
                     for job, d in quiz.JOBS.items())
     body = f"""
-<div class="wrap"><div class="article-top">
-  <div class="crumbs"><a href="/">Home</a> / Which AI tool?</div>
+<div class="top quiz-top"><div class="wrap">
   <h1>Which AI tool should you use? Answer 5 questions</h1>
   <p class="standfirst">Tell us the job, your budget, your languages and how often you'll use it. We'll pour one to three tools from our guides, with the reason for each.</p>
 </div></div>
-<div class="paper"><div class="wrap"><div class="paper-grid"><nav class="toc" aria-label="On this page"><strong>On this page</strong><a href="#quiz">The questions</a><a href="#how-it-works">How it works</a></nav><article>
-<p class="notice">Some results link to tools through affiliate links. They never change the result. <a href="/disclosure.html">Disclosure</a></p>
-<form id="quiz" class="quiz">{qs}<button class="btn" type="submit">Show my pairing</button></form>
+<div class="linen"><div class="wrap narrow">
+<form id="quiz" class="quiz"><div class="progress" aria-hidden="true"><i></i></div>{qs}
+<div class="q-nav"><button class="btn line" type="button" data-back hidden>Back</button><button class="btn ink" type="button" data-next hidden>Next</button><button class="btn ink" type="submit">Show my pairing</button></div>
+<p class="err" role="alert" hidden></p></form>
 <div id="quiz-result" class="quiz-result" hidden aria-live="polite"></div>
+<p class="notice">Some results link to tools through affiliate links. They never change the result. <a href="/disclosure.html">Disclosure</a></p>
+<article class="plain">
 <h2 id="how-it-works">How it works</h2>
 <p>The result comes from fixed rules written in this page's code, not from an AI and not from commissions: the rules do not know which links pay us. For each job, tools start in the order of the matching guide on this site, then your answers add or remove points (for example, a free-only budget favours tools with a real free plan, several languages favour tools our guides rate for multilingual work, a team favours tools with sharing and approval features). The reasons you see are taken from our tool cards.</p>
 <ul>{rules}</ul>
 <p class="small-note">Prices and plans change often: check each tool's official pricing page before you buy.</p>
-</article></div></div></div>
-<style>
-.quiz .q{{border:1px solid rgba(36,26,29,.15);border-radius:var(--r-md);padding:14px 18px;margin:0 0 16px}}
-.quiz legend{{font:600 20px/1.3 var(--display);padding:0 6px}}.q-n{{color:var(--oxblood);font-size:15px;margin-right:4px}}
-.q-opt{{display:flex;gap:10px;align-items:baseline;padding:6px 0;cursor:pointer}}
-.quiz-result{{margin:26px 0;padding:22px;border-radius:var(--r-md);background:#f4ede2;border:1px solid rgba(36,26,29,.12)}}
-.quiz-result h2{{margin-top:0}}.rec{{display:flex;gap:16px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(36,26,29,.1)}}
-.rec h3{{margin:0 0 6px}}.rec ul{{margin:6px 0 10px;padding-left:18px}}
-</style>
-<script id="quiz-data" type="application/json">{json.dumps(data).replace("</", "<\\/")}</script>
-<script>
-(function(){{
-  var D=JSON.parse(document.getElementById('quiz-data').textContent);
-  var form=document.getElementById('quiz'), out=document.getElementById('quiz-result');
-  form.addEventListener('submit',function(e){{
-    e.preventDefault();
-    var a={{}};new FormData(form).forEach(function(v,k){{a[k]=v}});
-    if(Object.keys(a).length<5){{alert('Please answer the 5 questions.');return}}
-    var job=D.jobs[a.job], n=job.tools.length;
-    var scored=job.tools.map(function(t,i){{return {{tool:t[0],why:[t[1]],score:(n-i)*2}}}});
-    D.bonuses.forEach(function(b){{
-      if((b[0]===a.job||b[0]==='*')&&a[b[2]]===b[3]){{
-        scored.forEach(function(s){{if(s.tool===b[1]){{s.score+=b[4];if(b[5])s.why.push(b[5])}}}});
-      }}
-    }});
-    scored.sort(function(x,y){{return y.score-x.score}});
-    var top=scored.filter(function(s){{return s.score>0}}).slice(0,3);
-    var h='<h2>Your pairing</h2>';
-    top.forEach(function(s,i){{
-      h+='<div class="rec"><div><p class="rank">'+(i?'Also worth a taste':'Our first pick for you')+'</p><h3>'+s.tool+'</h3><ul>'+
-        s.why.map(function(w){{return '<li>'+w+'</li>'}}).join('')+'</ul>'+D.links[s.tool]+'</div></div>';
-    }});
-    h+='<p>Read the full comparison: <a href="/'+job.guide+'.html">'+D.guides[job.guide]+'</a>.</p>';
-    out.innerHTML=h;out.hidden=false;out.scrollIntoView({{behavior:'smooth',block:'start'}});
-    try{{if(window.umami)umami.track('tool-quiz-done',{{job:a.job,budget:a.budget,lang:a.lang,volume:a.volume,team:a.team,top:top.map(function(s){{return s.tool}}).join(', ')}})}}catch(err){{}}
-  }});
-}})();
-</script>"""
+</article></div></div>
+{data_tag(data)}"""
     schema = {"@context": "https://schema.org", "@type": "WebPage", "name": "Which AI tool should you use?",
               "description": "A 5-question quiz that recommends AI tools from The Tool Sommelier's guides.", "url": f"{SITE}/which-ai-tool.html"}
     return page("Which AI Tool Should You Use? A 5-Question Quiz", "Answer 5 questions on your job, budget, languages and volume and get 1 to 3 AI tools from our guides, with the reason for each.",
@@ -459,65 +513,95 @@ def related_reading(a):
     sibs += [g for g in ARTICLES if g["slug"] != a["slug"] and g not in sibs]
     out = ""
     if notes:
-        out += '<h2 id="from-the-journal">Questions people ask</h2><ul class="related">' + "".join(
+        out += '<h2 id="from-the-journal">Questions people ask</h2><ul class="lines">' + "".join(
             f'<li><a href="/blog/{q["slug"]}.html">{q["h1"]}</a></li>' for q in notes) + "</ul>"
-    out += '<div class="more-notes"><h2>More pairings</h2><ul>' + "".join(
-        f'<li><a href="/{g["slug"]}.html">{g["h1"]}</a></li>' for g in sibs[:4]) + "</ul></div>"
+    out += '<h2>More pairings</h2><ul class="lines">' + "".join(
+        f'<li><a href="/{g["slug"]}.html">{g["h1"]}</a></li>' for g in sibs[:4]) + "</ul>"
     return out
 
 
-CARTE = [
-    ("A voiceover that sounds human", "ElevenLabs", "best-ai-voice-generators.html#elevenlabs"),
-    ("Training videos, no camera", "Synthesia", "best-ai-video-generators.html#synthesia"),
-    ("Your face, in any language", "HeyGen", "synthesia-vs-heygen.html#heygen"),
-    ("Meeting notes for free", "Fathom", "best-ai-meeting-note-takers.html#fathom"),
-    ("Edit a podcast like a doc", "Descript", "best-ai-voice-generators.html#descript"),
-    ("On-brand marketing copy", "Jasper", "best-ai-writing-tools.html#jasper"),
-]
+JOB_CHIPS = [("voiceover", "make a voiceover"), ("presenter", "put a presenter on screen"), ("faceless", "make a faceless video"),
+             ("edit", "edit a recording"), ("meetings", "take meeting notes"), ("transcribe", "transcribe interviews"),
+             ("translate", "dub a video"), ("writing", "write copy"), ("listen", "listen to documents")]
+
+
+def wine_list(title, items, keep=6):
+    """Column of the wine list. items = (text, right side, href). Beyond `keep`, the rest folds."""
+    if not items:
+        return ""
+    li = [f'<li><a href="/{h}"><span>{t}</span><i></i><b>{r}</b></a></li>' for t, r, h in items]
+    more = f'<details><summary>Show {len(li) - keep} more</summary><ul>{"".join(li[keep:])}</ul></details>' if len(li) > keep + 1 else ""
+    return f'<div class="wl"><h4>{title}</h4><ul>{"".join(li[:keep] if more else li)}</ul>{more}</div>'
 
 
 def render_home():
-    latest = sorted(POSTS, key=lambda p: p["date"], reverse=True)[:3]
-    journal = (f'<section class="section"><div class="wrap"><div class="section-head"><h2>From the Journal</h2>'
-               f'<p>Quick answers to the questions people ask before they choose. <a href="/blog/">All notes</a></p></div>'
-               f'<div class="post-grid">{"".join(post_card(p) for p in latest)}</div></div></section>') if latest else ""
-    carte = "".join(f'<li><a href="/{href}"><span class="job">{job}</span><span class="leader"></span><span class="tool">{tool}</span></a></li>'
-                    for job, tool, href in CARTE)
-    cards = ""
-    for i, a in enumerate(ARTICLES):
-        seals = "".join(seal(p["tool"]) for p in a["picks"][:4]) or (seal(a["plans"]["tool"]) if a.get("plans") else "")
-        cls = "label feature" if i < 2 else "label"
-        cards += f"""
-<a class="{cls}" href="/{a['slug']}.html"><div class="seals">{seals}</div>
-<p class="kind">{a['category']}</p><h3>{a['h1']}</h3><p>{a['description']}</p><span class="open">Read the guide</span></a>"""
+    import quiz
+    first = quiz.JOBS[JOB_CHIPS[0][0]]
+    chips = "".join(f'<a class="chip" href="/{quiz.JOBS[k]["guide"]}.html" data-job="{k}"{" aria-current=true" if i == 0 else ""}>{t}</a>'
+                    for i, (k, t) in enumerate(JOB_CHIPS))
+    data = pairing_data("home")
+    tops = [t for t, _ in first["tools"]][:3]
+    t0 = data["tools"][tops[0]]
+
+    cellar = ""
+    for aid, _, name, line, main in AREAS:
+        arts = [a for a in ARTICLES if CELLAR.area(a) == aid]
+        guides = [a for a in arts if a["category"] not in ("Head-to-head", "Pricing")]
+        guides.sort(key=lambda a: a["slug"] != main)
+        duels = [a for a in arts if a["category"] == "Head-to-head"]
+        prices = [a for a in arts if a["category"] == "Pricing"]
+        shelf = "".join(f'<a class="on-shelf" href="/{g}.html#{slug(t)}">{bottle(t)}<b>{t}</b><span>{lab}</span></a>'
+                        for t, lab, g in CELLAR.shelf(aid, main))
+        cellar += f"""
+<section class="area" id="{aid}">
+  <header><h3>{name}</h3><p>{line}</p></header>
+  <div class="shelf" tabindex="0" role="group" aria-label="{name}: the tools">{shelf}</div>
+  <div class="lists">{wine_list("Guides", [(short_title(a), a["picks"][0]["tool"], a["slug"] + ".html") for a in guides])}
+  {wine_list("Head-to-head", [(short_title(a), "", a["slug"] + ".html") for a in duels])}
+  {wine_list("Prices", [(short_title(a), f"{len(a['plans']['rows'])} plans", a["slug"] + ".html") for a in prices])}</div>
+</section>"""
+
+    ranked = [a for a in ARTICLES if a["category"] not in ("Head-to-head", "Pricing") and a["picks"]]
+    unpaid = sum(not LINKS[a["picks"][0]["tool"]]["aff"] for a in ranked)
+    latest = sorted(POSTS, key=lambda p: p["date"], reverse=True)[:8]
+    notes = "".join(f'<li><a href="/blog/{p["slug"]}.html">{p["h1"]}</a></li>' for p in latest)
     body = f"""
-<div class="wrap hero">
-  <div>
-    <h1>Every job has its perfect AI pairing.</h1>
-    <p class="lede">A sommelier doesn't pour the most expensive bottle. They pour the right one. We compare AI tools the same way: by the job you need done.</p>
-    <div class="hero-actions"><a class="btn" href="/which-ai-tool.html">Find my tool in 5 questions</a><a class="btn quiet" href="#guides">Browse the guides</a></div>
+<div class="top home-top"><div class="wrap">
+  <h1>Tell us the job. We&rsquo;ll pour the right AI tool.</h1>
+  <p class="standfirst">Independent comparisons of {len(CELLAR.best)} AI tools. Pick what you need to do: you get one clear recommendation, and the reason behind it.</p>
+  <div class="order"><p id="need">I need to</p><div class="chips" role="group" aria-labelledby="need">{chips}</div></div>
+  <div class="trio" id="trio" aria-hidden="true">{"".join(bottle(t) for t in tops)}</div>
+</div></div>
+<div class="linen serve"><div class="wrap">
+  <div class="served" id="served" aria-live="polite">
+    <div><p class="tag">Our first pour</p><p class="name">{tops[0]}</p></div>
+    <div><p class="who">{first["tools"][0][1]}</p><p class="free"><b>Free option:</b> {t0["free"]}.</p>
+    <p class="act">{t0["a"]}<a href="/{first["guide"]}.html">Read the comparison</a></p></div>
+    <div class="also"><p>Also worth a taste</p>{"".join(f'<a href="/{first["guide"]}.html">{t}</a>' for t in tops[1:])}
+    <a class="tune" href="/which-ai-tool.html?job={JOB_CHIPS[0][0]}">Tune it to my budget and team</a></div>
   </div>
-  <div class="carte">
-    <h2>Tonight's pairings</h2>
-    <p class="sub">What you need, and what to pour</p>
-    <ol>{carte}</ol>
-    <p class="foot">Tap a pairing to read why.</p>
-  </div>
-</div>
-<section class="section" id="guides"><div class="wrap">
-  <div class="section-head"><h2>The cellar</h2><p>In-depth comparisons for the jobs people actually hire AI for: voice, video, meetings and writing.</p></div>
-  <div class="cellar">{cards}</div>
+  <p class="notice">{NOTICE}</p>
+</div></div>
+<section class="linen cellar" id="guides"><div class="wrap">
+  <div class="head"><h2>The cellar, by job</h2><p>{len(CELLAR.best)} tools, {len(ARTICLES)} comparisons. Every bottle has one job it does best: tap it to read why.</p></div>
+  {cellar}
 </div></section>
-{journal}
-<section class="section"><div class="wrap">{newsletter_block("home")}</div></section>
-<section class="section"><div class="wrap">
-  <div class="section-head"><h2>How we choose a pairing</h2><p>The same three questions behind every recommendation.</p></div>
+<section class="oath"><div class="wrap">
+  <p class="claim">In {unpaid} of our {len(ranked)} guides, the tool we pour first pays us nothing.</p>
+  <p class="sub">Some links earn us a commission, at no cost to you. None of them can buy a place in the order. <a href="/about.html">How we pick</a></p>
   <div class="method">
     <div><h3>What's the job?</h3><p>We start from the task, a voiceover, a meeting recap, a training video, never from the tool.</p></div>
-    <div><h3>What does it really cost?</h3><p>Free plans, limits, and the plan most people end up needing.</p></div>
+    <div><h3>What does it really cost?</h3><p>Free plans, limits, and the plan most people end up needing. Read on the vendor's own pages.</p></div>
     <div><h3>Who is it for?</h3><p>A solo creator and a 500-person company rarely need the same tool.</p></div>
   </div>
-</div></section>"""
+</div></section>
+<section class="linen asked"><div class="wrap">
+  <div class="head"><h2>Questions people ask first</h2><p>Short, straight answers from <a href="/blog/">the Journal</a>.</p></div>
+  <ul class="lines two">{notes}</ul>
+  {quiz_band()}
+  {newsletter_block("home")}
+</div></section>
+{data_tag(data)}"""
     schema = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebSite", "name": NAME, "url": SITE + "/", "description": TAGLINE},
         {"@type": "Organization", "name": NAME, "url": SITE + "/", "logo": SITE + "/assets/logo.png",
@@ -545,11 +629,10 @@ def tool_links(text):
     return re.sub(r"\{\{tool:([^}]+)\}\}", rep, text)
 
 
-def post_card(p):
-    seals = "".join(seal(t, 40) for t in p["tools"][:3])
-    return (f'<a class="post-card" href="/blog/{p["slug"]}.html"><div class="seals">{seals}</div>'
-            f'<p class="kind">{p["category"]} &middot; {fmt_date(p["date"])}</p><h3>{p["h1"]}</h3>'
-            f'<p>{p["description"]}</p><span class="open">Read the note</span></a>')
+def post_row(p):
+    area = CATEGORY_AREA.get(p["category"], "work")
+    return (f'<li data-area="{area}"><a href="/blog/{p["slug"]}.html">{bottle(p["tools"][0])}<span><b>{p["h1"]}</b>'
+            f'<small>{p["description"]}</small></span><time datetime="{p["date"]}">{fmt_date(p["date"])}</time></a></li>')
 
 
 def render_post(p):
@@ -564,33 +647,38 @@ def render_post(p):
     related = sorted(others, key=lambda q: q["guide"] != p["guide"])[:3]
     related_html = "".join(f'<li><a href="/blog/{q["slug"]}.html">{q["h1"]}</a></li>' for q in related)
     faq_html = "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in p["faq"])
-    seals = "".join(seal(t) for t in p["tools"][:4])
+    t0 = p["tools"][0]
+    c0 = CELLAR.card(t0, g)
+    served = pour(c0, "The bottle in question", "post") if c0 else ""
+    bar = sticky([(t0, "Best for " + lower1(c0["best_for"]), "Try free" if cta_text(t0, c0["free"]).startswith("Try") else "Visit")] if c0 else [])
+    line = "".join(bottle(t) for t in p["tools"][:3])
     body = f"""
-<div class="wrap">
-<div class="article-top">
-  <div class="crumbs"><a href="/">Home</a> / <a href="/blog/">Journal</a></div>
-  <h1>{p['h1']}</h1>
-  <p class="standfirst">{p['description']}</p>
-  <div class="seals">{seals}</div>
-  <div class="meta">{p['category']}, {fmt_date(p['date'])}, {p['read']} min read</div>
-</div>
-</div>
-<div class="paper simple"><div class="wrap"><div class="paper-grid">
+<div class="top"><div class="wrap top-grid">
+  <div class="top-copy">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Journal</a></p>
+    <h1>{p['h1']}</h1>
+    <p class="standfirst">{p['description']}</p>
+    <p class="meta">{fmt_date(p['date'])}, {p['read']} min read</p>
+  </div>
+  <div class="row n{min(3, len(p['tools']))}" aria-hidden="true">{line}</div>
+</div></div>
+<div class="linen note"><div class="wrap narrow">
 <article>
-<p class="notice">Contains affiliate links. <a href="/disclosure.html">Disclosure</a></p>
+<p class="notice">{NOTICE}</p>
 <div class="verdict"><h2>The short answer</h2>{tool_links(p['answer'])}</div>
+{served}
 {tool_links(p['body'])}
 {f'<div class="faq"><h2 id="faq">FAQ</h2>{faq_html}</div>' if p['faq'] else ''}
-<aside class="pairing-box">
-  <p class="kind">The full pairing</p>
+<aside class="full-pairing">
   <h2>{g['h1']}</h2>
   <p>{g['description']}</p>
-  <a class="btn ink" href="/{g['slug']}.html">Read the guide</a>
+  <a class="btn cream" href="/{g['slug']}.html">Read the guide</a>
 </aside>
 {newsletter_block()}
-{f'<div class="more-notes"><h2>More from the Journal</h2><ul>{related_html}</ul></div>' if related_html else ''}
+{f'<h2>More from the Journal</h2><ul class="lines">{related_html}</ul>' if related_html else ''}
 </article>
-</div></div></div>"""
+</div></div>
+{bar}"""
     url = f"{SITE}/blog/{p['slug']}.html"
     graph = [{"@type": "BlogPosting", "headline": p["h1"], "description": p["description"],
               "datePublished": dt["published"], "dateModified": dt["modified"],
@@ -611,16 +699,16 @@ def render_post(p):
 
 def render_blog_index():
     posts = sorted(POSTS, key=lambda p: p["date"], reverse=True)
-    cards = "".join(post_card(p) for p in posts)
+    used = {CATEGORY_AREA.get(p["category"], "work") for p in posts}
+    chips = '<button class="chip" type="button" data-f="" aria-pressed="true">All</button>' + "".join(
+        f'<button class="chip" type="button" data-f="{i}" aria-pressed="false">{n}</button>' for i, n, *_ in AREAS if i in used)
     body = f"""
-<div class="wrap">
-<div class="article-top">
-  <div class="crumbs"><a href="/">Home</a> / Journal</div>
+<div class="top journal-top"><div class="wrap">
   <h1>The Journal</h1>
   <p class="standfirst">Short, straight answers to the questions people ask before they pick an AI tool. Each note points to the full pairing guide.</p>
-</div>
-</div>
-<section class="section journal"><div class="wrap"><div class="post-grid">{cards}</div></div></section>"""
+  <div class="chips" id="filter" hidden>{chips}</div>
+</div></div>
+<div class="linen"><div class="wrap"><ul class="notes" id="notes">{"".join(post_row(p) for p in posts)}</ul>{quiz_band()}</div></div>"""
     schema = {"@context": "https://schema.org", "@type": "Blog", "name": f"{NAME} Journal", "url": f"{SITE}/blog/"}
     return page(f"The Journal: quick answers about AI tools | {NAME}",
                 "Short, honest answers to common questions about AI tools: free plans, pricing tiers, how-tos and comparisons for voice, video, meetings and writing.",
@@ -628,8 +716,8 @@ def render_blog_index():
 
 
 def simple(title, slug_, description, inner):
-    body = (f'<div class="wrap"><div class="article-top"><h1>{title}</h1></div></div>'
-            f'<div class="paper simple"><div class="wrap"><div class="paper-grid"><article>{inner}</article></div></div></div>')
+    body = (f'<div class="top"><div class="wrap narrow"><h1>{title}</h1></div></div>'
+            f'<div class="linen"><div class="wrap narrow"><article>{inner}</article></div></div>')
     return page(f"{title} | {NAME}", description, f"{slug_}.html", body, og=f"{SITE}/assets/og/home.png")
 
 
@@ -695,7 +783,7 @@ def main():
     pages["disclosure.html"] = simple("Affiliate disclosure", "disclosure", "How The Tool Sommelier earns money.", DISCLOSURE)
     pages["privacy.html"] = simple("Privacy policy", "privacy", "Privacy policy of The Tool Sommelier.", PRIVACY.format(date=TODAY.strftime('%B %d, %Y')))
     pages["legal.html"] = simple("Legal notice", "legal", "Legal notice (mentions légales) of The Tool Sommelier.", LEGAL)
-    pages["404.html"] = simple("Page not found", "404", "Page not found.", '<p>This bottle is not in our cellar. <a href="/">Back to the guides →</a></p>')
+    pages["404.html"] = simple("Page not found", "404", "Page not found.", '<p>This bottle is not in our cellar. <a href="/">Back to the guides</a></p>')
     pages["which-ai-tool.html"] = render_quiz()
     pages["blog/index.html"] = render_blog_index()
     for p in POSTS:

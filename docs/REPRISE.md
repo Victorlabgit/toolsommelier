@@ -11,6 +11,15 @@ Site d'affiliation en anglais qui compare des outils IA (voix, vidéo, réunions
 - Mesure : Umami (site `ad65cc86-b768-4880-a7d9-c9a12f0486d1`, événements `affiliate-click` / `outbound-click`, propriété `tool`) + Google Analytics après consentement (barre cookies, 29/11).
 - Search Console et Bing Webmaster vérifiés, sitemap envoyé. Trafic encore très faible (lancement novembre 2026).
 
+## Présentation (22/12/2026)
+- `design.py` : système visuel. Chaque outil est une bouteille dessinée en code (aucun logo de marque) ; la forme dépend du domaine (AREAS). Un nouvel outil ajouté à LINKS et à un guide a sa bouteille, sa place sur l'étagère et ses boutons automatiquement.
+- `assets/site.js` : choix du besoin sur l'accueil, quiz une question à la fois, filtre du Journal, barre qui suit. `assets/style.css` : Gloock (titres) + Manrope (texte).
+- Texte des boutons : `cta_text()` lit le champ `free` du pick. « Yes… » → « Try X free » ; « free trial » → « See X's free trial » ; sinon « Visit X ». Le champ `free` doit donc rester exact.
+- Nouveau guide dont le premier pick est « Best overall » : ajouter son sujet dans `TOPIC` (design.py). Nouvelle catégorie d'article : la rattacher dans `CATEGORY_AREA`.
+- Phrase « In N of our M guides, the tool we pour first pays us nothing » : calculée à chaque build à partir de LINKS (`"aff"`).
+- Newsletter : `NEWSLETTER_ON = False` dans build.py (jamais envoyée) ; le quiz la remplace.
+- Umami : propriété `spot` sur les clics sortants (hero, table, pick, bar, plans, post, home, quiz) ; événement `home-order` (métier choisi sur l'accueil).
+
 ## Affiliations
 - Actives (LINKS `"aff": True`) : ElevenLabs, Murf AI, InVideo AI, Synthesia (`?via=toolsommelier`, Rewardful), Fireflies.ai (`?fpr=toolsommelier`, FirstPromoter), tl;dv (Cello), Rytr (`?via=toolsommelier`, Rewardful, email confirmé le 29/11).
 - InVideo AI : accepté le 03/12/2026 (Impact) ; lien https://invideo.sjv.io/m4YLj1 en ligne le 08/12 (pick du guide best-ai-video-generators + mention dans best-ai-tools-for-youtube-creators).
