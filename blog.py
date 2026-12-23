@@ -21,6 +21,62 @@ Fields:
 
 POSTS = [
 {
+"slug": "can-you-use-invideo-ai-commercially",
+"title": "Can You Use InVideo AI Commercially? Rights Explained",
+"h1": "Can you use InVideo AI commercially? What its terms and help center say",
+"description": "Can you use InVideo AI commercially? Its terms grant a worldwide, royalty-free licence to your videos, with limits on stock media, watermarks and likenesses.",
+"date": "2026-12-23",
+"category": "Video",
+"read": 5,
+"guide": "best-ai-video-generators",
+"tools": ["InVideo AI", "Synthesia", "Pictory"],
+"answer": "<p>Yes. InVideo's help center says you can use the videos you make, including for commercial work, and its terms of service grant a worldwide, royalty-free licence to use and commercialise your outputs. The limits: stock media stays under its own licence, free-plan outputs may carry a watermark you must not remove, and you need the rights to any real person, voice, logo or song you put in.</p>",
+"body": """
+<p>Before you put an AI video in a client ad, a course or a monetized channel, you want a clear answer: can you use InVideo AI commercially? InVideo answers it in two places, its help center article on licensing and commercial use and its terms of service (last updated November 19, 2026). Here is what both say, read on December 23, 2026. We summarize InVideo's own documents; this is not legal advice, and we did not run a test of our own for this article.</p>
+
+<h2>The short answer from InVideo</h2>
+<p>InVideo's licensing page says: "You can use the videos you make, including for commercial work, under the invideo terms of service", and adds that the terms are the final word. A separate help article on rights is just as direct: "You have complete rights to all the videos that you make with invideo."</p>
+<p>The terms of service turn that into a licence. Section 4(h) grants a "perpetual, irrevocable, worldwide, royalty-free, non-exclusive licence to use, reproduce, modify, distribute, perform, display and commercialise Outputs you generate through the Services." For generated media, the help center sums it up as: you may "use, change, share and sell it, worldwide, with no royalty".</p>
+
+<h2>Uploads, generated media and stock: three different rules</h2>
+<p>A finished InVideo video usually mixes three kinds of material, and InVideo treats each one differently:</p>
+<ul>
+<li><strong>Your uploads.</strong> "You keep ownership of the files you bring in." You also stay responsible for them: the terms say you are solely responsible for your content and the consequences of using it.</li>
+<li><strong>Generated media</strong> (AI clips, voices, music, images). Covered by the commercial licence above, "subject always to these Terms, applicable law and third-party rights".</li>
+<li><strong>Stock media</strong> (iStock, Storyblocks, Shutterstock and InVideo's own library). It "stays under its own license, and you get no exclusive rights to it." The terms add that your rights in an output that includes licensed content follow that content's licence terms.</li>
+</ul>
+<p>In practice: the video is yours to sell or publish, but a stock clip inside it is not yours to resell on its own. Paid stock shows InVideo's stock mark on the timeline and, per the help center, exports clean.</p>
+
+<h2>Free plan, watermark and ownership caveats</h2>
+<ul>
+<li><strong>Watermark.</strong> The terms say outputs generated without a paid plan "may carry a visible watermark or other usage restrictions" that you must not remove unless your plan allows it. Our note on <a href="/blog/is-invideo-ai-free.html">whether InVideo AI is free</a> covers the free tier.</li>
+<li><strong>No guaranteed ownership.</strong> The same terms say InVideo does "not promise that you will own, or be able to enforce, any rights in an Output", and that outputs "may not be unique": another user may get a similar result. A licence to use is not the same as an exclusive trademark-grade asset.</li>
+<li><strong>Clearances are on you.</strong> You are "responsible for obtaining any rights or clearances you need before you use, publish or distribute an Output".</li>
+</ul>
+<p>Plans and prices change and differ by region, so check the {{tool:InVideo AI|official InVideo pricing page}} before a paid project.</p>
+
+<h2>YouTube, ads and music</h2>
+<p>For creators, InVideo's help center says: "You can monetize the videos you make with invideo AI avatars on any platform." Music is the usual trap. InVideo's documentation says its stock and generated music are covered, but "A song you did not make or license is not covered", and a platform can mute or block a video that carries it. Its licensing page also lists, as an open question, whether a platform such as YouTube can raise a content claim on a stock music track. If a claim lands, the help center points to support via live chat.</p>
+<p>For ads, InVideo's guide on AI disclosure reminds you that TikTok, Meta and Google each have their own labelling rules, and recommends adding a short "Made with AI" label. You set the platform toggle yourself.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Real people and brands.</strong> InVideo says you must not generate a real person's likeness or voice, or another company's logo or character, without the right to use it, and should clone only a voice you have the right to use.</li>
+<li><strong>Exclusive assets.</strong> If you need a logo-grade, exclusive visual, the non-exclusive licence and the "may not be unique" clause are a poor fit.</li>
+<li><strong>Regulated ads.</strong> For political, health or finance ads, InVideo itself says to ask your legal or compliance team.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>For client videos, faceless channels and social ads, InVideo's rights are broad enough: export on a paid plan, keep a list of the stock and music you used, and never drop in a song you have not licensed. Our step-by-step on <a href="/blog/how-to-make-a-video-with-invideo-ai.html">how to make a video with InVideo AI</a> shows the workflow. If you mostly turn blog posts into videos, weigh it against {{tool:Pictory}} in <a href="/invideo-vs-pictory.html">InVideo AI vs Pictory</a>; for presenter-led training, {{tool:Synthesia}} is the usual alternative, compared in <a href="/synthesia-vs-invideo.html">Synthesia vs InVideo AI</a>. The full field is in our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a>, and that <a href="/best-ai-video-generators.html">AI video generator comparison</a> pairs each tool with the job it does best.</p>
+""",
+"faq": [
+ ("Can I sell videos made with InVideo AI?", "Yes, according to InVideo. Its terms grant a worldwide, royalty-free licence to use, distribute and commercialise the outputs you generate, and its help center says you may use, change, share and sell generated media. Stock media inside the video stays under its own licence."),
+ ("Can I monetize InVideo AI videos on YouTube?", "InVideo's help center says you can monetize videos made with its AI avatars on any platform. Use stock or generated music: InVideo says a song you did not make or license is not covered."),
+ ("Does the InVideo AI free plan allow commercial use?", "InVideo's terms say outputs made without a paid plan may carry a visible watermark or other usage restrictions that you must not remove. For client or monetized work, check your plan and the terms before publishing."),
+ ("Do I own the copyright in InVideo AI outputs?", "InVideo's terms say it does not promise that you will own or be able to enforce rights in an output, and that outputs may not be unique. You get a broad non-exclusive licence to use them, which is not the same as exclusive ownership."),
+],
+},
+{
 "slug": "how-to-use-fireflies-with-google-meet",
 "title": "How to Use Fireflies.ai With Google Meet: Setup Guide",
 "h1": "How to use Fireflies.ai with Google Meet: settings, invites and limits",

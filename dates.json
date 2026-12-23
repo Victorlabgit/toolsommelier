@@ -94,6 +94,11 @@
   "modified": "2026-11-27",
   "published": "2026-11-27"
  },
+ "blog/can-you-use-invideo-ai-commercially": {
+  "hash": "d297787f8055",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "blog/can-you-use-murf-ai-commercially": {
   "hash": "bc32f6a7e67f",
   "modified": "2026-12-17",
@@ -333,6 +338,9 @@
  },
  "og:blog-can-you-use-elevenlabs-commercially": {
   "sig": "657ea1c18d"
+ },
+ "og:blog-can-you-use-invideo-ai-commercially": {
+  "sig": "05538747b2"
  },
  "og:blog-can-you-use-murf-ai-commercially": {
   "sig": "91f189b2e8"
