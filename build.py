@@ -138,6 +138,10 @@ LINKS = {
     "Plus AI":     {"url": "https://plusai.com",      "aff": False},
     "Beautiful.ai":{"url": "https://www.beautiful.ai", "aff": False},
     "Pitch":       {"url": "https://pitch.com",       "aff": False},
+    "Wix":         {"url": "https://www.wix.com/ai-website-builder", "aff": False},
+    "Hostinger":   {"url": "https://www.hostinger.com/ai-website-builder", "aff": False},
+    "Framer":      {"url": "https://www.framer.com", "aff": False},
+    "Durable":     {"url": "https://durable.com", "aff": False},
 }
 
 CATALOG = Catalog(ARTICLES, LINKS)

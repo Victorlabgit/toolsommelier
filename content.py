@@ -2400,4 +2400,77 @@ ARTICLES = [
  ("Which alternative keeps meeting data in the EU?", "On the pages we read, tl;dv is the one that states meetings, transcripts and notes are stored and processed inside the European Union. Read AI lists EU hosting on its Enterprise+ plan. Check each vendor's trust or security page if data location is a requirement."),
 ],
 },
+{
+"slug": "best-ai-website-builders",
+"category": "Design",
+"checked": "2026-12-23",
+"title": "Best AI Website Builders (2026): 4 Picks Compared",
+"h1": "The best AI website builders, paired to the site you need",
+"description": "Best AI website builders, from official pages: Wix for an all-round site, Hostinger with hosting and email included, Framer for designers, Durable for services.",
+"read": 8,
+"intro": """<p>The best AI website builders all start the same way: describe your business, and a first version of the site appears in seconds or minutes. What separates them is everything after that first draft. One gives you a full site platform with a chat agent and drag-and-drop editing, one bundles hosting, a domain and email, one is a design canvas for people who care about every pixel, and one is really a small-business toolkit with a CRM and bookings attached. Each pick below is paired with one of those jobs.</p>
+<p>We built this guide from each vendor's official site and pricing page, read on December 23, 2026. We did not run tests of our own, and we do not quote prices because plans and promotions change often: check the official pages before you pay. If you also need the words for your pages, see our <a href="/best-ai-writing-tools.html">best AI writing tools</a> guide.</p>""",
+"verdict": """<ul>
+<li><strong>Best overall:</strong> Wix.</li>
+<li><strong>Best with hosting, domain and email included:</strong> Hostinger AI Website Builder.</li>
+<li><strong>Best for designers and startups:</strong> Framer.</li>
+<li><strong>Best for local service businesses:</strong> Durable.</li>
+</ul>""",
+"picks": [
+ {"tool": "Wix", "label": "Best overall",
+  "best_for": "Small businesses, shops and creators who want an AI first draft and a full site platform behind it",
+  "free": "Yes, a free plan that never expires, on a free Wix address (per Wix)",
+  "note": "A well-rounded house blend that suits most tables.",
+  "body": """Wix's AI website builder page says you "create a website with AI by describing what you want", and that the AI builds custom pages, content and business tools in seconds. You then refine the site in two ways: by asking Aria, the built-in AI agent that Wix says is trained in web design and business strategy, or with the drag-and-drop editor. Wix lists AI writing tools, smart image editing, built-in SEO tools and recommendations, including for what it calls AI visibility, and business tools wired in for online stores and booking pages. The free plan never expires and includes hosting, the editor, templates and essential marketing tools; premium plans add a free domain for one year, more storage and collaborators, with a 14-day money-back guarantee on paid plans. It is the most complete platform here, which also means more menus to learn than a single-purpose builder.""",
+  "pros": ["Free plan that never expires (per Wix)", "AI agent and drag-and-drop editing on the same site", "Stores, bookings and SEO tools built in"],
+  "cons": ["Custom domain needs a premium plan", "A large platform: more to learn than a simple builder"]},
+ {"tool": "Hostinger", "label": "Best with hosting included",
+  "best_for": "Budget-minded owners who want the site, hosting, domain and mailboxes from one place",
+  "free": "Free trial, no credit card required (per Hostinger)",
+  "note": "Good value by the carafe, with the bread and water included.",
+  "body": """Hostinger's AI Website Builder creates a site from a text description and offers two ways to work: a manual mode that generates a starting site you edit with drag and drop, and an agentic mode that Hostinger describes as "a fully conversational experience where both building and customizing happen through a chat with AI". Its page says hosting, domain and email are included: the custom domain is free for the first year on the listed plans, with mailboxes on every plan. An AI SEO Assistant helps with meta titles and descriptions, and the FAQ mentions built-in AI tools to write blog posts and product descriptions. Check the plan grid closely: on the entry Premium plan, ecommerce, the logo maker and the creative writer are not listed; they appear on Unlimited and Pro. Hostinger offers a free trial without a card and a 30-day money-back guarantee, but no permanent free plan.""",
+  "pros": ["Hosting, domain and email in one package (per Hostinger)", "Manual or chat-based building", "Free trial with no card, 30-day money-back guarantee"],
+  "cons": ["No permanent free plan", "Ecommerce, logo maker and creative writer only on the higher plans"]},
+ {"tool": "Framer", "label": "Best for designers",
+  "best_for": "Designers, startups and agencies who want a polished marketing site they can shape on a canvas",
+  "free": "Yes, a Free plan on a Framer domain, with 500 AI credits a month (per Framer)",
+  "note": "Sleek and precise, for the guest who notices the glassware.",
+  "body": """Framer is a visual design tool with a CMS and hosting built in, and its AI page says "Framer AI turns a prompt into a real site, then refines it with you on the canvas". The agent creates editable pages, sections, copy and visuals, can update existing sites and CMS items, fix SEO, build a custom code component from a described interaction and review a site before publishing for contrast issues, typos, missing alt text and SEO gaps. The pricing page lists a Free plan on a free Framer domain with 500 AI credits a month; paid site plans (Basic and Pro) add a custom domain, more AI credits, CMS items, bandwidth and pages. The trade-off is the learning curve: Framer gives you real design control, which is more than a café owner who wants a menu page online needs. AI usage is metered in credits.""",
+  "pros": ["Design control on a visual canvas, with CMS and hosting", "AI review before publishing (typos, alt text, SEO gaps)", "Free plan to build and publish on a Framer domain"],
+  "cons": ["Custom domain needs a paid site plan", "Steeper learning curve for non-designers; AI is metered in credits"]},
+ {"tool": "Durable", "label": "Best for local services",
+  "best_for": "Tradespeople, coaches and local service businesses who want a site that also books and tracks customers",
+  "free": "Yes, a Free plan on a durable.site subdomain, with 300 AI credits (per Durable)",
+  "note": "A practical everyday pour, made for the working lunch.",
+  "body": """Durable presents itself as "a complete business builder, not just a website tool". Its home page promises to get you online in 30 seconds, then lists a CRM ("all your leads and customers in one place"), bookings from your website, built-in payment processing, an AI blog generator, brand builder, logo generator and business name generator, and SEO aimed at search engines and AI assistants. It names home services, health and wellness, professional services, food and events among its target trades. The Free plan gives an SEO-optimized site on a free durable.site subdomain, 300 AI credits and a CRM limited to 10 customers; the Launch plan adds a custom domain, unlimited bookings synced to your calendar, lead capture and more AI credits, and Grow adds automatic site translation and unlimited team members. It is less flexible on design than Wix or Framer: choose it for the business tools, not for a bespoke look.""",
+  "pros": ["CRM, bookings and payments next to the site", "Fast first draft aimed at service businesses", "Free plan to try it on a durable.site subdomain"],
+  "cons": ["Free CRM limited to 10 customers (per Durable)", "Less design freedom than Wix or Framer"]},
+],
+"extra": [
+ ("Side by side", """<p>The four builders target different owners, so compare them on the site you need rather than on feature counts alone.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Built for</th><th>How the AI builds</th><th>Free option</th><th>Business tools</th><th>Custom domain</th></tr>
+<tr><td>Wix</td><td>All-round sites, shops, bookings</td><td>Prompt, then the Aria agent or drag and drop</td><td>Free plan that never expires</td><td>Ecommerce, bookings, SEO tools</td><td>Premium plans (free for one year)</td></tr>
+<tr><td>Hostinger</td><td>Site plus hosting, domain and email</td><td>Manual mode or chat-based agentic mode</td><td>Free trial, no card</td><td>Ecommerce on Unlimited and Pro</td><td>Included, free for the first year</td></tr>
+<tr><td>Framer</td><td>Designed marketing sites</td><td>Prompt to editable pages on a canvas, AI review</td><td>Free plan, 500 AI credits a month</td><td>CMS, automations</td><td>Paid site plans</td></tr>
+<tr><td>Durable</td><td>Local service businesses</td><td>Site in about 30 seconds, then AI tools</td><td>Free plan, 300 AI credits</td><td>CRM, bookings, payments, blog</td><td>Launch plan and up</td></tr>
+</table></div>
+<p class="small-note">Sources: each vendor's official website builder and pricing pages, checked on December 23, 2026. Plans and limits change often: check them before you buy.</p>"""),
+ ("What an AI website builder still needs from you", """<p>None of these tools knows your business better than you do. The first draft is a starting point: replace generic claims with your real services, prices, opening hours and photos, and check every page on a phone. For search, write your own titles and descriptions for the pages that matter; our <a href="/best-ai-seo-content-tools.html">best AI SEO content tools</a> guide covers the tools that help. If visitors ask the same questions every day, an assistant from our <a href="/best-ai-chatbots-for-customer-support.html">best AI chatbots for customer support</a> guide can sit on the site, and forms can feed your other apps with the tools in <a href="/best-ai-automation-tools.html">best AI automation tools</a>. Finally, check what happens if you leave: a site built on one of these platforms usually stays on that platform.</p>"""),
+],
+"how_to_choose": """<ul>
+<li><strong>You want one platform that can grow into a shop or a booking site?</strong> Wix.</li>
+<li><strong>You want the site, hosting, domain and mailboxes on one bill?</strong> Hostinger AI Website Builder.</li>
+<li><strong>You or your designer care about every detail of the layout?</strong> Framer.</li>
+<li><strong>You run a local service and mostly need people to find you, book and pay?</strong> Durable.</li>
+<li><strong>You only need a one-page pitch or event page?</strong> An AI presentation tool may be enough: see <a href="/best-ai-presentation-makers.html">best AI presentation makers</a>, where Gamma also lists websites among its formats.</li>
+<li><strong>Test before you pay.</strong> Generate the same business description in two builders, then compare how much you have to rewrite and how the site looks on a phone.</li>
+</ul>""",
+"faq": [
+ ("What is the best AI website builder?", "It depends on the site: Wix for an all-round site that can grow into a store or booking site, Hostinger for hosting, domain and email in one package, Framer for design control, and Durable for local service businesses that want a CRM and bookings."),
+ ("Is there a free AI website builder?", "Yes. Wix lists a free plan that never expires, Framer a Free plan on a Framer domain with 500 AI credits a month, and Durable a Free plan on a durable.site subdomain with 300 AI credits. Hostinger offers a free trial without a card rather than a permanent free plan."),
+ ("Can I use my own domain with an AI website builder?", "Yes, but usually on a paid plan. Wix includes a free domain for one year on premium plans, Hostinger includes a custom domain free for the first year, Framer adds a custom domain on its paid site plans and Durable from its Launch plan."),
+ ("Do AI website builders write the text for me?", "They write a first draft. Wix lists AI writing tools, Hostinger mentions AI tools for blog posts and product descriptions, Framer's agent creates copy on the page and Durable includes an AI blog generator. Always replace generic text with your real services and details."),
+],
+},
 ]

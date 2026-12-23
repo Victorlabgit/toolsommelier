@@ -19,7 +19,8 @@ CATEGORY_AREA = {"Voice & audio": "voice", "Voice": "voice", "Video": "video", "
 GUIDE_AREA = {"best-ai-tools-for-course-creators": "video"}        # exceptions, by slug
 TOPIC = {"best-ai-transcription-software-for-interviews": "interviews", "best-ai-seo-content-tools": "SEO optimization",
          "best-ai-video-translation-tools": "translation", "best-ai-chatbots-for-customer-support": "support at scale",
-         "best-ai-presentation-makers": "AI slides", "best-ai-tools-for-podcasters": "podcast editing"}
+         "best-ai-presentation-makers": "AI slides", "best-ai-tools-for-podcasters": "podcast editing",
+         "best-ai-website-builders": "AI websites"}
 
 ACCENTS = ["#b3203c", "#1f6650", "#d8952a", "#27508f", "#7b2f63", "#0f7680", "#c2502b", "#2a2230"]
 INK = "#22141a"
