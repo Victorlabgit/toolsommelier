@@ -89,6 +89,11 @@
   "modified": "2026-12-11",
   "published": "2026-12-11"
  },
+ "best-tldv-alternatives": {
+  "hash": "54a66f03baa2",
+  "modified": "2026-12-23",
+  "published": "2026-12-23"
+ },
  "blog/can-you-use-elevenlabs-commercially": {
   "hash": "775b7f45f502",
   "modified": "2026-11-27",
@@ -332,6 +337,9 @@
  },
  "og:best-synthesia-alternatives": {
   "sig": "0dd7b9d063"
+ },
+ "og:best-tldv-alternatives": {
+  "sig": "4ff86a46be"
  },
  "og:blog": {
   "sig": "8de201c8b6"

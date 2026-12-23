@@ -2325,4 +2325,79 @@ ARTICLES = [
  ("Can I get a refund on Murf AI?", "Murf's pricing FAQ says payments already made against monthly or annual subscriptions are not eligible for a refund. You can cancel any time and keep access until the end of the billing cycle."),
 ],
 },
+{
+"slug": "best-tldv-alternatives",
+"category": "Productivity",
+"checked": "2026-12-23",
+"title": "Best tl;dv Alternatives (2026): 4 AI Meeting Note Takers",
+"h1": "The best tl;dv alternatives, paired to the way you meet",
+"description": "The best tl;dv alternatives compared from official pages: Fireflies for a searchable archive, Fathom for free notes, Otter for live transcripts, Read AI.",
+"read": 8,
+"intro": """<p>Looking for tl;dv alternatives? tl;dv is a well-made meeting recorder: its site says it transcribes and summarizes calls in 100+ languages, records with a bot, a bot-free desktop app or a mobile app, and stores meeting data on servers inside the European Union. But it is not the right glass for every table. Some teams want a bigger searchable archive with more integrations, some want unlimited notes without paying, some read the transcript live, and some want answers drawn from email and chat as well as meetings. Each tool below is a better pairing for one of those needs.</p>
+<p>We built this guide from each vendor's official site, pricing page and help center, checked on December 23, 2026. We did not run tests of our own, and we do not quote prices here because plans and promotions change often: check the official pages before you pay. If you are still deciding whether to leave at all, read <a href="/blog/is-tldv-free.html">is tl;dv free?</a> first, and see the wider field in our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a> guide.</p>""",
+"verdict": """<ul>
+<li><strong>Best overall alternative, for a searchable archive and integrations:</strong> Fireflies.ai.</li>
+<li><strong>Best free alternative:</strong> Fathom.</li>
+<li><strong>Best for live transcripts, lectures and interviews:</strong> Otter.ai.</li>
+<li><strong>Best if you want search across meetings, email and chat:</strong> Read AI.</li>
+</ul>""",
+"picks": [
+ {"tool": "Fireflies.ai", "label": "Best overall alternative",
+  "best_for": "Teams that want every call transcribed, searchable and pushed into the rest of their stack",
+  "free": "Yes: unlimited transcription, 400 minutes of storage per team, limited AI summaries (per Fireflies)",
+  "note": "A full-bodied all-rounder that pairs with almost anything.",
+  "body": """Fireflies is the closest like-for-like replacement for tl;dv, with the same headline language figure: its pricing page lists transcription in 100+ languages on every plan. Its notetaker joins Zoom, Google Meet and Microsoft Teams, and the Free plan already lists real-time notes and live transcriptions, meeting search, the AskFred AI assistant, file upload and a desktop app. Pro adds unlimited AI summaries and more storage per seat; Business adds unlimited storage, conversation intelligence and a multi-language mode; Enterprise adds SSO and SCIM and a HIPAA-ready option with a BAA. The trade-offs: free storage is capped per team, and some AI features are counted in AI credits. Our <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> pairing compares the two point by point, and <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> explains the free plan.""",
+  "pros": ["Transcription in 100+ languages on every plan (per Fireflies)", "Real-time notes, search and AskFred listed on the Free plan", "SSO, SCIM and a HIPAA-ready option on Enterprise"],
+  "cons": ["Free plan storage capped at 400 minutes per team", "Conversation intelligence starts on Business"]},
+ {"tool": "Fathom", "label": "Best free alternative",
+  "best_for": "Solo users and small teams who want unlimited recordings and summaries without paying",
+  "free": "Yes, free forever: unlimited recordings and transcriptions (per Fathom)",
+  "note": "Generous and easy-drinking, the house wine you pour every day.",
+  "body": """If what you want is free notes without a meeting cap, start with Fathom. Its pricing page describes a free-forever plan with unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls, and a choice of bot capture or bot-free capture, which it labels a beta feature for Mac; AI action items and Ask Fathom are listed as limited use on Free. It captures Zoom, Google Meet and Microsoft Teams calls. Premium adds advanced summaries and AI-generated action items, Team adds a shared workspace with Ask Fathom across team calls and HIPAA compliance with a standard BAA, and Business adds CRM field sync, Deal View and coaching metrics. The trade-off is languages: Fathom's help center lists transcripts in 38 languages but translated summaries in seven (English, Spanish, Portuguese, German, French, Italian and Dutch), against 100+ on tl;dv. See <a href="/tldv-vs-fathom.html">tl;dv vs Fathom</a> for the direct comparison.""",
+  "pros": ["Unlimited recordings and transcriptions on the free plan (per Fathom)", "Instant AI summaries, clips and search across calls", "Bot or bot-free capture"],
+  "cons": ["Summaries in seven languages (per Fathom's help center)", "CRM field sync sits on the Business plan"]},
+ {"tool": "Otter.ai", "label": "Best for live transcripts",
+  "best_for": "Students, journalists and teams who read the transcript live or record in person on a phone",
+  "free": "Yes: 300 minutes a month, up to 30 minutes per conversation (per Otter)",
+  "note": "A classic, dependable vintage.",
+  "body": """Otter is the pick when the transcript itself is the product. Its pricing page lists live transcription, a notetaker for Zoom, Microsoft Teams and Google Meet, and iOS and Android apps on the free Basic plan, so you can record a lecture or an interview in the room. Basic includes 300 meeting transcription minutes per user per month with a 30-minute cap per conversation; Pro raises that to 1,200 minutes and 90 minutes, and Business lists unlimited meeting transcription with a 4-hour cap. Each plan also includes a set number of AI Chat queries. Otter lists AI transcription in 17 languages, including English, French, Spanish, Japanese, Mandarin Chinese and German, so it is narrower than tl;dv for multilingual teams. Our <a href="/tldv-vs-otter.html">tl;dv vs Otter</a> pairing goes deeper.""",
+  "pros": ["Live transcription listed on the free plan", "Phone apps for in-person recording", "Clear, published limits on every plan"],
+  "cons": ["Per-conversation caps on Basic and Pro", "17 languages against 100+ on tl;dv"]},
+ {"tool": "Read AI", "label": "Best beyond meetings",
+  "best_for": "People who want one assistant to search meetings, email and chat, with feedback on how they speak",
+  "free": "Yes: 5 meetings a month, up to 1 hour each (per Read AI)",
+  "note": "A broad blend that reaches well past the meeting room.",
+  "body": """Read AI takes a wider view than tl;dv. Its pricing page lists Ask Read, which searches across meetings, email and messages, on every plan including Free, and Speaker Coach, which gives feedback on how you and the room are speaking. It works with Zoom, Microsoft Teams and Google Meet and lists desktop and mobile apps plus a Chrome extension. CRM integrations such as HubSpot and Salesforce sit among the premium integrations of the paid plans, and the plan list cites 20+ languages for meeting reports. Two limits to know before you switch: the free plan covers 5 meetings a month of up to an hour, and audio and video playback is listed only from the Enterprise plan up, where tl;dv lets you replay and clip your recordings. Read AI is the one pick here without a public affiliate program we could verify; it is on the list because nothing else in this guide searches email and chat. See also <a href="/fireflies-vs-read-ai.html">Fireflies vs Read AI</a>.""",
+  "pros": ["Search across meetings, email and messages", "Speaker Coach on every plan", "Desktop, mobile and browser apps"],
+  "cons": ["Free plan limited to 5 meetings a month (per Read AI)", "Audio and video playback listed only from the Enterprise plan"]},
+],
+"extra": [
+ ("Side by side", """<p>The four alternatives solve different problems, so compare them on how you meet rather than on feature counts alone.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Built for</th><th>Free plan</th><th>Languages listed</th><th>Ways to record</th></tr>
+<tr><td>Fireflies.ai</td><td>Searchable archive, integrations, sales teams</td><td>Yes: unlimited transcription, 400 minutes of storage per team, limited AI summaries</td><td>100+</td><td>Notetaker on Zoom, Meet and Teams; desktop app; file upload</td></tr>
+<tr><td>Fathom</td><td>Free notes for individuals and small teams</td><td>Yes, free forever: unlimited recordings and transcriptions</td><td>38 for transcripts, 7 for summaries</td><td>Bot, or bot-free capture (beta, Mac)</td></tr>
+<tr><td>Otter.ai</td><td>Live transcripts, lectures, interviews</td><td>Yes: 300 minutes a month, 30 minutes per conversation</td><td>17</td><td>Notetaker on Zoom, Teams and Meet; iOS and Android apps</td></tr>
+<tr><td>Read AI</td><td>Search across meetings, email and chat</td><td>Yes: 5 meetings a month, 1 hour each</td><td>20+</td><td>Zoom, Teams and Meet; desktop, mobile and Chrome apps</td></tr>
+<tr><td>tl;dv (for reference)</td><td>Multilingual teams, CRM notes, EU data</td><td>Yes, free forever; paid plans add AI features, integrations and admin controls</td><td>100+</td><td>Bot, bot-free desktop app, mobile app, Chrome extension, file upload, meeting link</td></tr>
+</table></div>
+<p class="small-note">Sources: each vendor's official pricing, product and help pages, checked on December 23, 2026. Plans and limits change often: check them before you buy.</p>"""),
+ ("When to stay with tl;dv", """<p>Switching is not always the right move. tl;dv remains the better pairing if your calls happen in many languages or your data has to stay in Europe: its site lists transcripts and summaries in 100+ languages with automatic language detection, and says meetings, transcripts and notes are stored and processed on servers inside the European Union, with SOC 2 and GDPR listed among its security credentials and a statement that meetings are never used to train AI. It also gives you more ways to capture a call than most rivals: a bot for Zoom, Google Meet and Microsoft Teams (plus Slack huddles and WhatsApp calls, per its FAQ), a desktop app that records without a bot, a mobile app for in-person meetings, a Chrome extension, file upload and pasted meeting links. Ask tl;dv answers questions across hundreds of meetings, CRM autofill updates fields such as HubSpot's from what was said, and on-screen consent can be requested before recording. If those are the features you rely on, picking the right tl;dv plan is the sensible call: start with <a href="/blog/is-tldv-free.html">is tl;dv free?</a>, then see <a href="/blog/how-to-use-tldv-with-google-meet.html">how to use tl;dv with Google Meet</a>, <a href="/blog/does-tldv-work-with-microsoft-teams.html">does tl;dv work with Microsoft Teams?</a> and <a href="/blog/is-tldv-gdpr-compliant.html">is tl;dv GDPR compliant?</a></p>"""),
+],
+"how_to_choose": """<ul>
+<li><strong>You want one searchable archive wired into many tools?</strong> Fireflies.ai; see <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>.</li>
+<li><strong>You just want free, unlimited meeting notes?</strong> Fathom, if your summaries can be in one of its seven languages; see <a href="/tldv-vs-fathom.html">tl;dv vs Fathom</a>.</li>
+<li><strong>You follow the transcript live, or record classes and interviews on your phone?</strong> Otter.ai; see <a href="/tldv-vs-otter.html">tl;dv vs Otter</a>.</li>
+<li><strong>You want answers drawn from meetings, email and chat together?</strong> Read AI.</li>
+<li><strong>Meetings in many languages, or data that must stay in the EU?</strong> Stay with tl;dv: none of the four matches both its 100+ languages and its EU hosting statement on the pages we read.</li>
+<li><strong>Test before you move.</strong> Record the same real meeting with two tools and compare the summary, the action items and how much fixing each needs. Always tell participants they are being recorded.</li>
+<li>For the full field, see our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a> guide, or the mirror views in <a href="/best-fireflies-alternatives.html">best Fireflies.ai alternatives</a> and <a href="/best-otter-ai-alternatives.html">best Otter.ai alternatives</a>.</li>
+</ul>""",
+"faq": [
+ ("What is the best alternative to tl;dv?", "It depends on how you meet: Fireflies.ai for a searchable archive with many integrations, Fathom for free unlimited notes, Otter.ai for live transcripts and in-person recording, and Read AI for search across meetings, email and chat."),
+ ("Is there a free alternative to tl;dv?", "Yes. Fathom describes a free-forever plan with unlimited recordings and transcriptions. Fireflies.ai, Otter.ai and Read AI also list free plans, each with limits: 400 minutes of storage per team on Fireflies, 300 minutes a month on Otter and 5 meetings a month on Read AI."),
+ ("Which tl;dv alternative supports the most languages?", "Fireflies.ai lists transcription in 100+ languages, the same figure tl;dv cites. Fathom lists transcripts in 38 languages and summaries in seven, Read AI cites 20+ and Otter.ai lists 17."),
+ ("Which alternative keeps meeting data in the EU?", "On the pages we read, tl;dv is the one that states meetings, transcripts and notes are stored and processed inside the European Union. Read AI lists EU hosting on its Enterprise+ plan. Check each vendor's trust or security page if data location is a requirement."),
+],
+},
 ]
