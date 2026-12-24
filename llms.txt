@@ -44,6 +44,7 @@
 - [Murf AI pricing explained: which plan fits your voiceovers?](https://toolsommelier.com/murf-ai-pricing.html): Murf AI pricing explained from its official page: Free, Creator, Business and Enterprise, what voice generation hours buy, Dub credits and the API rates.
 - [The best tl;dv alternatives, paired to the way you meet](https://toolsommelier.com/best-tldv-alternatives.html): The best tl;dv alternatives compared from official pages: Fireflies for a searchable archive, Fathom for free notes, Otter for live transcripts, Read AI.
 - [The best AI website builders, paired to the site you need](https://toolsommelier.com/best-ai-website-builders.html): Best AI website builders, from official pages: Wix for an all-round site, Hostinger with hosting and email included, Framer for designers, Durable for services.
+- [Fireflies.ai pricing explained: which plan fits your meetings?](https://toolsommelier.com/fireflies-pricing.html): Fireflies.ai pricing explained from its official page: Free, Pro, Business and Enterprise, per-seat prices, storage, AI credits and which plan to pick.
 
 ## Journal (quick answers)
 - [Murf AI voice cloning: what you can clone, on which plan, and how](https://toolsommelier.com/blog/murf-ai-voice-cloning.html): Murf AI voice cloning explained from Murf's own pages: no self-serve clone in Studio, instant clones through the API, and professional clones on Enterprise.

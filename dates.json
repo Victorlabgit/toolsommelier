@@ -254,6 +254,11 @@
   "modified": "2026-11-29",
   "published": "2026-11-29"
  },
+ "fireflies-pricing": {
+  "hash": "2838f0ef6e87",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "fireflies-vs-fathom": {
   "hash": "ad84b79c3cb8",
   "modified": "2026-11-27",
@@ -449,6 +454,9 @@
  },
  "og:elevenlabs-vs-speechify": {
   "sig": "0cd5823cf9"
+ },
+ "og:fireflies-pricing": {
+  "sig": "6f3ffe31ea"
  },
  "og:fireflies-vs-fathom": {
   "sig": "c2947c0360"
