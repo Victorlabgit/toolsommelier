@@ -46,6 +46,7 @@
 - [The best AI website builders, paired to the site you need](https://toolsommelier.com/best-ai-website-builders.html): Best AI website builders, from official pages: Wix for an all-round site, Hostinger with hosting and email included, Framer for designers, Durable for services.
 
 ## Journal (quick answers)
+- [Murf AI voice cloning: what you can clone, on which plan, and how](https://toolsommelier.com/blog/murf-ai-voice-cloning.html): Murf AI voice cloning explained from Murf's own pages: no self-serve clone in Studio, instant clones through the API, and professional clones on Enterprise.
 - [Can you use InVideo AI commercially? What its terms and help center say](https://toolsommelier.com/blog/can-you-use-invideo-ai-commercially.html): Can you use InVideo AI commercially? Its terms grant a worldwide, royalty-free licence to your videos, with limits on stock media, watermarks and likenesses.
 - [How to use Fireflies.ai with Google Meet: settings, invites and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-google-meet.html): How to use Fireflies.ai with Google Meet: the Workspace setting that lets the notetaker in, three ways to invite it, the bot-free options and their limits.
 - [ElevenLabs languages: which ones are supported, model by model](https://toolsommelier.com/blog/elevenlabs-languages.html): ElevenLabs languages depend on the model: 90+ on Eleven v4, 70+ on v3, 29 on Multilingual v2, 32 on Flash v2.5. What that means for voices and dubbing.

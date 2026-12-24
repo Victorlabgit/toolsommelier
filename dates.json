@@ -204,6 +204,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "blog/murf-ai-voice-cloning": {
+  "hash": "0a2c1b46bd78",
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
+ },
  "blog/rytr-chrome-extension": {
   "hash": "cec8535dea49",
   "modified": "2026-12-10",
@@ -414,6 +419,9 @@
  },
  "og:blog-is-tldv-gdpr-compliant": {
   "sig": "4169e43f68"
+ },
+ "og:blog-murf-ai-voice-cloning": {
+  "sig": "c911218628"
  },
  "og:blog-rytr-chrome-extension": {
   "sig": "d94663f8ee"

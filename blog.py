@@ -21,6 +21,59 @@ Fields:
 
 POSTS = [
 {
+"slug": "murf-ai-voice-cloning",
+"title": "Murf AI Voice Cloning: Who Gets It and How It Works",
+"h1": "Murf AI voice cloning: what you can clone, on which plan, and how",
+"description": "Murf AI voice cloning explained from Murf's own pages: no self-serve clone in Studio, instant clones through the API, and professional clones on Enterprise.",
+"date": "2026-12-24",
+"category": "Voice",
+"read": 5,
+"guide": "best-ai-voice-generators",
+"tools": ["Murf AI", "ElevenLabs"],
+"answer": "<p>Murf clones voices, but not as a self-serve feature in Murf Studio. Its pricing page and API documentation list Instant Voice Cloning through the Murf API (1 clone on the free API trial, 3 on pay as you go, 5 on Enterprise); Professional Voice Cloning, from up to 90 minutes of recordings in 1 to 4 weeks, is an Enterprise service that also works in Studio. Some help center articles still call cloning Enterprise-only, so confirm access with Murf first.</p>",
+"body": """
+<p>Murf AI voice cloning is one of the first things people check when they compare Murf with other voice generators: can you turn your own voice, or a presenter's, into a Murf voice? The answer depends on which part of Murf you use. Murf's help center, its pricing page and its API documentation all describe it, and they do not say exactly the same thing. Here is what each one says, read on December 24, 2026. We summarize Murf's own pages; we did not run a test of our own for this article.</p>
+
+<h2>Murf AI voice cloning in Studio vs the API</h2>
+<p>Murf Studio, the voiceover editor most people mean by "Murf", has no self-serve cloning. The help center is explicit: voice cloning "is not available as a self-serve feature in Murf Studio." On the pricing page, the only Studio plan that mentions cloning is Enterprise, which lists "Custom Voice Clones (Add-on)". The Free, Creator and Business plans list none.</p>
+<p>The Murf API is where cloning lives. The same pricing page lists instant voice clones on all three API plans: 1 on the free trial, 3 on pay as you go and 5 on Enterprise. The API documentation agrees: Instant Voice Cloning "is available on the Free, Pay as you go, and Enterprise plans." Murf's help center articles on cloning, however, still say "Both options are available exclusively to Enterprise customers through the Murf API", which is how Murf announced instant cloning on September 8, 2026. If you are not an Enterprise customer, confirm access with Murf support before you build around it.</p>
+
+<h2>Instant Voice Cloning: what the API asks for</h2>
+<p>Instant Voice Cloning builds a clone from one recording, usually within a few minutes, with "no studio session to book." According to the API documentation:</p>
+<ul>
+<li><strong>The sample:</strong> one recording of 10 seconds to 2 minutes, in WAV, MP3 or FLAC, at 24 kHz or more, up to 40 MB, with "clear, continuous speech from a single speaker". The help center and the September announcement mention a sample of up to 30 seconds.</li>
+<li><strong>Consent:</strong> a second recording of the same speaker reading Murf's statement: "This is my own voice, and I consent to Murf using this recording to create an AI clone of my voice." Murf checks that the words match and that the voice matches the sample, or the clone fails (unless Murf has waived the check for your workspace).</li>
+<li><strong>The result:</strong> a voice ID that your code uses with Murf's Falcon 2.1 model. A clone is fixed once created: to improve it, you make a new one from a better sample.</li>
+<li><strong>Limits:</strong> 1, 3 or 5 stored clones per workspace depending on the plan, and 25, 35 or 45 creation attempts a day. Every attempt counts, even a rejected file.</li>
+<li><strong>Cost:</strong> Murf says creating and keeping a clone carries no extra charge; you pay the standard Falcon 2.1 rate for the speech you generate. Rates are on the {{tool:Murf AI|official Murf pricing page}}, and we list every plan in <a href="/murf-ai-pricing.html">Murf AI pricing explained</a>.</li>
+</ul>
+<p>In short, instant cloning is a developer feature: you call the API with a key and your own code, not a button in the editor.</p>
+
+<h2>Professional Voice Cloning: the Enterprise route</h2>
+<p>For a flagship brand voice or long narration, Murf offers Professional Voice Cloning, run by its team. Its documentation describes the process: you share your requirements, choose a voice actor or provide your own voice data, record a custom script in a noise-free room, and Murf trains the voice from "less than 90 minutes" of high-quality recordings. Training "typically takes 1 to 4 weeks", and the speaker reads the same consent statement. Once ready, the voice is available in Murf Studio; the API documentation lists this option on the Enterprise plan, in Studio and through the API. Murf publishes no price for it and asks you to contact sales.</p>
+
+<h2>Which languages can a Murf clone speak?</h2>
+<p>Murf's API documentation says a clone "can speak any locale Falcon 2.1 supports, whatever language the sample was recorded in", so one clone per speaker is usually enough: you pick the output language on each request. Murf's voice cloning page puts it as "20+ languages, dialects, and accents" and says cloning preserves the original accent. Translating an existing video while keeping the speaker's voice is a different product: the help center points to Murf Dub for that.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Solo creators on a Studio plan.</strong> If you want to clone your voice inside the editor you already pay for, Murf does not offer it on Creator or Business.</li>
+<li><strong>Anyone without consent.</strong> Murf's documentation says to clone only "a voice you own or have clear, documented consent to clone", and its consent check enforces it. Its voice cloning page adds that using a voice without consent "can be considered illegal".</li>
+<li><strong>People who want a style menu.</strong> Murf's API FAQ says styles are not available on cloned voices: the clone keeps the delivery of your sample, so record it the way you want it to sound.</li>
+</ul>
+<p>On data, Murf says your reference audio and text are never used to train its models, and clones stay private to your workspace. Before you sell content made with any Murf voice, read <a href="/blog/can-you-use-murf-ai-commercially.html">can you use Murf AI commercially?</a></p>
+
+<h2>Our pairing note</h2>
+<p>If you narrate slides and courses with Murf's library voices, nothing changes: Murf's studio stays a fine pairing, and cloning is optional. If cloning your own voice is the point and you are neither a developer nor an Enterprise team, {{tool:ElevenLabs}} is the simpler pour: its pricing page lists Instant Voice Cloning from the Starter plan and Professional Voice Cloning from Creator. Our walkthrough on <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a> shows the steps, and <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf AI</a> compares the two side by side. For every option, see our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a>; that <a href="/best-ai-voice-generators.html">AI voice generator comparison</a> pairs each tool with the job it does best.</p>
+""",
+"faq": [
+ ("Can I clone my own voice in Murf Studio?", "Not as a self-serve feature. Murf's help center says voice cloning is not available as a self-serve feature in Murf Studio. The Studio Enterprise plan lists custom voice clones as an add-on, and a voice made through Professional Voice Cloning becomes available in Studio."),
+ ("Is Murf voice cloning free?", "Murf's pricing page lists one instant voice clone on the free API trial, and its documentation says creating and storing a clone costs nothing extra: you pay the standard Falcon 2.1 rate for the speech you generate. Professional Voice Cloning has no public price."),
+ ("How much audio does Murf need to clone a voice?", "For Instant Voice Cloning, Murf's API documentation asks for one recording of 10 seconds to 2 minutes, plus a consent recording; its help center mentions up to 30 seconds. Professional Voice Cloning uses up to 90 minutes of high-quality recordings and takes 1 to 4 weeks."),
+ ("Can I clone someone else's voice with Murf?", "Only with their consent. Murf asks the speaker to read a consent statement, checks it against the voice sample, and says to clone only a voice you own or have clear, documented consent to clone."),
+],
+},
+{
 "slug": "can-you-use-invideo-ai-commercially",
 "title": "Can You Use InVideo AI Commercially? Rights Explained",
 "h1": "Can you use InVideo AI commercially? What its terms and help center say",
