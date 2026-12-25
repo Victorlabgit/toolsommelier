@@ -21,7 +21,8 @@ TOPIC = {"best-ai-transcription-software-for-interviews": "interviews", "best-ai
          "best-ai-video-translation-tools": "translation", "best-ai-chatbots-for-customer-support": "support at scale",
          "best-ai-presentation-makers": "AI slides", "best-ai-tools-for-podcasters": "podcast editing",
          "best-ai-website-builders": "AI websites",
-         "best-invideo-ai-alternatives": "scripts and articles"}
+         "best-invideo-ai-alternatives": "scripts and articles",
+         "best-ai-grammar-checkers": "grammar checks"}
 
 ACCENTS = ["#b3203c", "#1f6650", "#d8952a", "#27508f", "#7b2f63", "#0f7680", "#c2502b", "#2a2230"]
 INK = "#22141a"

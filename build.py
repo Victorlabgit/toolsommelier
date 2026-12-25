@@ -144,6 +144,9 @@ LINKS = {
     "Durable":     {"url": "https://durable.com", "aff": False},
     "Fliki":       {"url": "https://fliki.ai", "aff": False},
     "VEED":        {"url": "https://www.veed.io", "aff": False},
+    "ProWritingAid":{"url": "https://prowritingaid.com", "aff": False},
+    "QuillBot":    {"url": "https://quillbot.com", "aff": False},
+    "LanguageTool":{"url": "https://languagetool.org", "aff": False},
 }
 
 CATALOG = Catalog(ARTICLES, LINKS)
