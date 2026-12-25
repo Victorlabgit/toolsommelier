@@ -69,7 +69,7 @@ POSTS = [
 """,
 "faq": [
  ("Is Grammarly's AI detector free?", "Yes, on Grammarly's website: you paste text or upload a document and get a percentage estimate of how much may be AI-generated. Inside Grammarly's apps, its plans page lists AI detection as unavailable on Free and included on Pro and Enterprise."),
- ("How accurate is the Grammarly AI detector?", "Grammarly's page claims 99% detection accuracy on the RAID benchmark, but its FAQ says no AI detector is 100% accurate, and its help center says the percentage should not be used as an objective source of truth. Short passages are harder to measure."),
+ ("How accurate is the Grammarly AI detector?", "Grammarly's page claims 99% detection accuracy and the top rank on the RAID benchmark, but its FAQ says no AI detector is 100% accurate, and its help center says the percentage should not be used as an objective source of truth. Short passages are harder to measure."),
  ("Can Grammarly detect ChatGPT or Claude?", "Grammarly says its detector can identify text produced by AI models like ChatGPT, Gemini, Claude and Microsoft Copilot. The result is an estimate, not proof: Grammarly says a detector cannot definitively conclude whether AI was used."),
  ("What is Grammarly Authorship?", "A feature that records how a document is written in Google Docs, Microsoft Word and Grammarly's docs, sorting text into typed, copied, AI-generated or AI-rephrased, with a replay of the writing history. Its help center says basic tracking is available to all users, including Free."),
 ],
