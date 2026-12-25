@@ -47,6 +47,7 @@
 - [Fireflies.ai pricing explained: which plan fits your meetings?](https://toolsommelier.com/fireflies-pricing.html): Fireflies.ai pricing explained from its official page: Free, Pro, Business and Enterprise, per-seat prices, storage, AI credits and which plan to pick.
 
 ## Journal (quick answers)
+- [Grammarly AI detector: what is free, what Pro adds, and how far to trust the score](https://toolsommelier.com/blog/grammarly-ai-detector.html): Grammarly AI detector explained from Grammarly's pages: a free web checker, AI detection inside Pro, free Authorship tracking, and why a score is no proof.
 - [Murf AI voice cloning: what you can clone, on which plan, and how](https://toolsommelier.com/blog/murf-ai-voice-cloning.html): Murf AI voice cloning explained from Murf's own pages: no self-serve clone in Studio, instant clones through the API, and professional clones on Enterprise.
 - [Can you use InVideo AI commercially? What its terms and help center say](https://toolsommelier.com/blog/can-you-use-invideo-ai-commercially.html): Can you use InVideo AI commercially? Its terms grant a worldwide, royalty-free licence to your videos, with limits on stock media, watermarks and likenesses.
 - [How to use Fireflies.ai with Google Meet: settings, invites and limits](https://toolsommelier.com/blog/how-to-use-fireflies-with-google-meet.html): How to use Fireflies.ai with Google Meet: the Workspace setting that lets the notetaker in, three ways to invite it, the bot-free options and their limits.
