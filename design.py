@@ -20,7 +20,8 @@ GUIDE_AREA = {"best-ai-tools-for-course-creators": "video"}        # exceptions,
 TOPIC = {"best-ai-transcription-software-for-interviews": "interviews", "best-ai-seo-content-tools": "SEO optimization",
          "best-ai-video-translation-tools": "translation", "best-ai-chatbots-for-customer-support": "support at scale",
          "best-ai-presentation-makers": "AI slides", "best-ai-tools-for-podcasters": "podcast editing",
-         "best-ai-website-builders": "AI websites"}
+         "best-ai-website-builders": "AI websites",
+         "best-invideo-ai-alternatives": "scripts and articles"}
 
 ACCENTS = ["#b3203c", "#1f6650", "#d8952a", "#27508f", "#7b2f63", "#0f7680", "#c2502b", "#2a2230"]
 INK = "#22141a"
@@ -38,7 +39,7 @@ GUIDE_SCENE = {"best-ai-tools-for-podcasters": "edit", "best-ai-video-translatio
                "best-ai-presentation-makers": "slides"}
 TOOL_SCENE = {"Descript": "edit", "Riverside": "edit", "Async": "edit", "Speechify": "listen", "InVideo AI": "faceless", "Pictory": "faceless",
               "Rask AI": "translate", "Sonix": "transcribe", "Happy Scribe": "transcribe", "Fin": "chat", "Tidio": "chat", "Chatbase": "chat",
-              "ChatBot": "chat", "Gamma": "slides", "Plus AI": "slides", "Beautiful.ai": "slides", "Pitch": "slides"}
+              "ChatBot": "chat", "Fliki": "faceless", "Gamma": "slides", "Plus AI": "slides", "Beautiful.ai": "slides", "Pitch": "slides"}
 WAVE = [14, 26, 40, 22, 52, 66, 38, 58, 30, 46, 70, 54, 28, 42, 62, 36, 20, 48, 68, 44, 26, 56, 34, 18, 40, 60, 46, 24, 50, 32, 16, 38, 54, 28, 12]
 
 

@@ -142,6 +142,8 @@ LINKS = {
     "Hostinger":   {"url": "https://www.hostinger.com/ai-website-builder", "aff": False},
     "Framer":      {"url": "https://www.framer.com", "aff": False},
     "Durable":     {"url": "https://durable.com", "aff": False},
+    "Fliki":       {"url": "https://fliki.ai", "aff": False},
+    "VEED":        {"url": "https://www.veed.io", "aff": False},
 }
 
 CATALOG = Catalog(ARTICLES, LINKS)
