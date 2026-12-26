@@ -21,6 +21,63 @@ Fields:
 
 POSTS = [
 {
+"slug": "fireflies-ai-languages",
+"title": "Fireflies.ai Languages: Which Ones and How to Set Them",
+"h1": "Fireflies.ai languages: what it transcribes, and how to set the right one",
+"description": "Fireflies.ai languages explained from its help center: 100+ for transcripts and summaries, a 60+ language mode for mixed calls, and the settings to use.",
+"date": "2026-12-26",
+"category": "Meetings",
+"read": 5,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["Fireflies.ai", "tl;dv"],
+"answer": "<p>Fireflies.ai transcribes and summarizes meetings in 100+ languages, regional variants included, according to its help center. Each meeting gets one language (a default, a per-meeting choice or Auto-Detect); for calls that mix languages, Multi-Language Mode (beta) covers 60+ languages, on the Business and Enterprise plans only. Its blog says it transcribes rather than translates: a French call gives French notes.</p>",
+"body": """
+<p>Fireflies.ai languages are among the first things an international team checks: will the notetaker cope with a sales call in German, or a meeting that hops between English and Hindi? Fireflies answers in its help center and its blog, read on December 26, 2026. We summarize Fireflies' own pages; we did not run a test of our own.</p>
+
+<h2>Fireflies.ai languages: the 100+ list</h2>
+<p>The help center says Fireflies "supports transcription and summaries in 100+ languages, including regional variants". Its table runs from Afrikaans to Yoruba, from the main business languages to smaller ones such as Icelandic, Swahili and Welsh. English comes in six options (Global, US, UK, Australia, India, New Zealand), and the list adds Brazilian and European Portuguese, Chinese for China and Taiwan, Canadian French, Swiss German and Latin American Spanish.</p>
+<p>The article names no plan restriction for this list. Two other lists are separate: the interface comes in 16 display languages (Settings, Personal, Language &amp; Appearance), a choice that "does not affect meeting transcription or summary languages", and the mode for mixed-language calls has its own, shorter list.</p>
+
+<h2>One language per meeting: default, Auto-Detect or per meeting</h2>
+<p>Unless you use Multi-Language Mode, Fireflies transcribes each meeting in one language. The setting is in the web app under Settings, Recording &amp; Privacy (Personal tab), then <strong>Meeting language</strong> in the Recording section; the same dropdown sits in the Meeting Settings window opened from the Home page. It starts on English (Global), so change it before your first call in another language. You have three choices:</p>
+<ul>
+<li><strong>A default language</strong> for all future meetings, if your team always meets in the same language.</li>
+<li><strong>Auto-detect</strong>, which "automatically transcribes based on the primary language spoken" but "can identify only one primary language per meeting".</li>
+<li><strong>A language for one meeting:</strong> on the Upcoming tab, click the language icon next to the meeting; your default stays as it is. Fireflies says this works only for meetings you own or host, with the Fireflies meeting toggle on.</li>
+</ul>
+<p>For a recording you upload, choose the language before you upload it. For the notetaker setup itself, see <a href="/blog/how-to-use-fireflies-with-zoom.html">how to use Fireflies.ai with Zoom</a> or <a href="/blog/how-to-use-fireflies-with-google-meet.html">with Google Meet</a>.</p>
+
+<h2>Mixed-language calls: Multi-Language Mode (beta)</h2>
+<p>For meetings where people switch languages, Fireflies offers Multi-Language Mode, still labelled beta: select <strong>Multi-Language (Auto-Detect)</strong> in the same dropdown before the meeting starts, or before an uploaded file is transcribed. The help center says it detects speech "at a word level", so a speaker who switches between English and Hindi mid-sentence stays in the transcript, each language inline. Three limits:</p>
+<ul>
+<li><strong>Plans:</strong> "This feature is available for Business and Enterprise plans only." Our <a href="/fireflies-pricing.html">Fireflies.ai pricing explained</a> lists what those plans include.</li>
+<li><strong>A shorter list:</strong> 60+ languages rather than 100+, because, in Fireflies' words, the mode "requires a more advanced detection process".</li>
+<li><strong>One summary language:</strong> the summary is generated in the dominant language spoken during the meeting, and changing only the summary language "isn't supported yet".</li>
+</ul>
+
+<h2>Transcription, not translation, and fixing a wrong language</h2>
+<p>Fireflies' blog is explicit: "Most AI meeting tools, including Fireflies, do transcription. For example, when you have a call in French, Fireflies produces a French transcript, a French summary, and French action items." Readers who do not speak the meeting's language will need their own translation step.</p>
+<p>After a meeting, the help center describes one way to change its language: re-transcription. Open the meeting, click the language shown below its title (or the three-dot menu, then <strong>Update Language</strong>), choose a language and click <strong>Reprocess</strong>. Fireflies says it generates a new transcript and summary in that language in around 2 to 5 minutes. Its stated uses: a meeting transcribed in the wrong language, or a transcript and summary needed "in another supported language". The catches: only the owner or host can do it, at most 3 times per meeting, and "Any manual edits you've made to the transcript will be lost." If only the summary is in the wrong language, use <strong>Regenerate notes</strong> in the recap's three-dot menu.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Mixed-language teams on Free or Pro.</strong> Multi-Language Mode needs Business or Enterprise; on other plans, Auto-Detect keeps only the dominant language.</li>
+<li><strong>Teams that need live translation.</strong> Fireflies' blog says it transcribes in the language spoken, and the articles we read describe no live translation.</li>
+<li><strong>Anyone who takes accuracy figures at face value.</strong> Fireflies' blog claims "99% accuracy in English and 95% accuracy in other languages" and says accuracy depends on audio quality, speaker accents and background noise. Record a short test call in your language before you roll it out.</li>
+<li><strong>Guests in other people's meetings.</strong> Per-meeting language and re-transcription belong to the owner or host.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>For a team that meets in one language other than English, Fireflies is a straightforward pairing: set that language as your default on day one and keep per-meeting changes for the exceptions. If people switch languages within the same call, budget for Business, where Multi-Language Mode starts. In our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>, Fireflies is the pick for sales teams that live in their CRM and {{tool:tl;dv}} the pick for multilingual teams; <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> compares the two side by side. Current plans are on the {{tool:Fireflies.ai|official Fireflies site}}, and that <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> pairs each tool with the way you meet.</p>
+""",
+"faq": [
+ ("How many languages does Fireflies.ai support?", "Fireflies' help center lists 100+ languages for transcription and summaries, regional variants included, such as six English options. Multi-Language Mode, for calls that mix languages, covers 60+."),
+ ("Can Fireflies transcribe a meeting in two languages?", "Yes, with Multi-Language Mode (beta), on the Business and Enterprise plans only. It detects languages at the word level, even mid-sentence, and writes the summary in the dominant language."),
+ ("Does Fireflies translate meetings?", "Its blog says Fireflies does transcription: a French call produces a French transcript, summary and action items. After a meeting, the owner or host can re-transcribe it in another supported language, up to 3 times."),
+ ("How do I change the language in Fireflies?", "Open Settings, then Recording & Privacy, and pick a Meeting language under Recording; the default is English (Global). For one upcoming meeting you own, click the language icon on the Upcoming tab."),
+],
+},
+{
 "slug": "grammarly-ai-detector",
 "title": "Grammarly AI Detector: Is It Free and Is It Accurate?",
 "h1": "Grammarly AI detector: what is free, what Pro adds, and how far to trust the score",

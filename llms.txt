@@ -49,6 +49,7 @@
 - [The best AI grammar checkers, paired to the way you write](https://toolsommelier.com/best-ai-grammar-checkers.html): The best AI grammar checkers compared from official pages: Grammarly for everyday writing, ProWritingAid for long drafts, QuillBot and LanguageTool.
 
 ## Journal (quick answers)
+- [Fireflies.ai languages: what it transcribes, and how to set the right one](https://toolsommelier.com/blog/fireflies-ai-languages.html): Fireflies.ai languages explained from its help center: 100+ for transcripts and summaries, a 60+ language mode for mixed calls, and the settings to use.
 - [Grammarly AI detector: what is free, what Pro adds, and how far to trust the score](https://toolsommelier.com/blog/grammarly-ai-detector.html): Grammarly AI detector explained from Grammarly's pages: a free web checker, AI detection inside Pro, free Authorship tracking, and why a score is no proof.
 - [Murf AI voice cloning: what you can clone, on which plan, and how](https://toolsommelier.com/blog/murf-ai-voice-cloning.html): Murf AI voice cloning explained from Murf's own pages: no self-serve clone in Studio, instant clones through the API, and professional clones on Enterprise.
 - [Can you use InVideo AI commercially? What its terms and help center say](https://toolsommelier.com/blog/can-you-use-invideo-ai-commercially.html): Can you use InVideo AI commercially? Its terms grant a worldwide, royalty-free licence to your videos, with limits on stock media, watermarks and likenesses.

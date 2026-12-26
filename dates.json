@@ -144,6 +144,11 @@
   "modified": "2026-12-21",
   "published": "2026-12-21"
  },
+ "blog/fireflies-ai-languages": {
+  "hash": "46f3fa230a0c",
+  "modified": "2026-12-26",
+  "published": "2026-12-26"
+ },
  "blog/grammarly-ai-detector": {
   "hash": "94383e507da3",
   "modified": "2026-12-25",
@@ -403,6 +408,9 @@
  },
  "og:blog-elevenlabs-languages": {
   "sig": "9799cef11a"
+ },
+ "og:blog-fireflies-ai-languages": {
+  "sig": "0ebbd231f3"
  },
  "og:blog-grammarly-ai-detector": {
   "sig": "ed72876e43"
