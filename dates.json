@@ -299,6 +299,11 @@
   "modified": "2026-12-07",
   "published": "2026-12-07"
  },
+ "invideo-ai-pricing": {
+  "hash": "cc8873873f44",
+  "modified": "2026-12-26",
+  "published": "2026-12-26"
+ },
  "invideo-vs-pictory": {
   "hash": "47feb145459a",
   "modified": "2026-12-10",
@@ -504,6 +509,9 @@
  },
  "og:home": {
   "sig": "a1ab562594"
+ },
+ "og:invideo-ai-pricing": {
+  "sig": "c41ab58bd0"
  },
  "og:invideo-vs-pictory": {
   "sig": "595d01b39c"
