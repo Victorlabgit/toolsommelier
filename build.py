@@ -147,6 +147,10 @@ LINKS = {
     "ProWritingAid":{"url": "https://prowritingaid.com", "aff": False},
     "QuillBot":    {"url": "https://quillbot.com", "aff": False},
     "LanguageTool":{"url": "https://languagetool.org", "aff": False},
+    "OpusClip":    {"url": "https://www.opus.pro", "aff": False},
+    "Vizard":      {"url": "https://vizard.ai", "aff": False},
+    "Klap":        {"url": "https://klap.app", "aff": False},
+    "Submagic":    {"url": "https://www.submagic.co", "aff": False},
 }
 
 CATALOG = Catalog(ARTICLES, LINKS)

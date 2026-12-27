@@ -9,6 +9,11 @@
   "modified": "2026-12-16",
   "published": "2026-12-16"
  },
+ "best-ai-clip-makers": {
+  "hash": "608c56bd1634",
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
+ },
  "best-ai-grammar-checkers": {
   "hash": "31879f145642",
   "modified": "2026-12-25",
@@ -334,6 +339,9 @@
  },
  "og:best-ai-chatbots-for-customer-support": {
   "sig": "cc47cad61c"
+ },
+ "og:best-ai-clip-makers": {
+  "sig": "49dbf7fc51"
  },
  "og:best-ai-grammar-checkers": {
   "sig": "c76d0ea5f3"

@@ -2744,4 +2744,70 @@ ARTICLES = [
  ("Can I get a refund from InVideo AI?", "Cancelling stops the renewal but does not trigger a refund. InVideo reviews refund requests case by case; its help center says a plan can qualify only if you ask within the refund window in its terms and have not used it in that billing period."),
 ],
 },
+# ---------------------------------------------------------------------------
+{
+"slug": "best-ai-clip-makers",
+"category": "Video",
+"checked": "2026-12-27",
+"title": "Best AI Clip Makers (2026): 4 Picks Compared",
+"h1": "The best AI clip makers, paired to the videos you record",
+"description": "The best AI clip makers compared from official pages: OpusClip overall, Vizard for long recordings, Klap for daily posting and Submagic for captions.",
+"read": 7,
+"intro": """<p>One podcast episode, webinar or stream can feed a week of Shorts, Reels and TikToks, if someone finds the moments worth cutting. AI clip makers do that first pass: they transcribe the video, pick moments that stand on their own, reframe them to vertical and add animated captions, then you review, trim and post. Where they differ is what they count (minutes of source video, clips or runs), how long a video they accept and what their free tier lets you export.</p>
+<p>We built this guide from each vendor's official site, pricing page and help center, checked on December 27, 2026. We did not run tests of our own, and we do not quote prices here because plans and promotions change often: check the official pages before you pay. If you need to edit the full episode before clipping it, see our <a href="/best-ai-tools-for-podcasters.html">best AI tools for podcasters</a>; for the rest of a channel's workflow, our <a href="/best-ai-tools-for-youtube-creators.html">best AI tools for YouTube creators</a>.</p>""",
+"verdict": """<ul>
+<li><strong>Best overall, including videos with little talking:</strong> OpusClip.</li>
+<li><strong>Best for long recordings, such as webinars and full episodes:</strong> Vizard.</li>
+<li><strong>Best for posting clips every day:</strong> Klap.</li>
+<li><strong>Best for captions and short-form polish:</strong> Submagic.</li>
+</ul>""",
+"picks": [
+ {"tool": "OpusClip", "label": "Best overall", "best_for": "Creators who want the fullest clipping toolkit, from podcasts to videos with little dialogue", "free": "Yes: 60 credits a month, one per minute of video, with a watermark (per OpusClip)",
+  "note": "A complete, well-built pour that suits most tables.",
+  "body": """OpusClip is our first pour because it handles the widest range of videos. You paste a video link or upload a file (up to 10 hours, per its help center), choose a clip length, and its AI cuts clips, reframes them to vertical and adds animated captions with emoji and keyword highlights. Its ClipAnything model goes beyond talking heads: OpusClip says it uses "visual, audio, and sentiment cues", works on "videos with little to no dialogue" and takes plain-language prompts such as "Find all the touchdowns". Credits are counted on the source, at "1 credit per minute of the original video imported". Per its pricing page, Free gives 60 credits a month with watermarked clips up to 1080p, no editing and exports available for 3 days; Starter adds the virality score, captions in 20+ languages, the editor, filler and silence removal and auto-posting to YouTube Shorts, TikTok and Instagram Reels; Pro adds AI B-roll, a social scheduler, 16:9 and 1:1 formats, export to Premiere Pro and DaVinci Resolve, API access and a two-seat team workspace. The trade-offs: long sources use credits quickly, and its help center lists over 25 video languages, most of them still marked beta.""",
+  "pros": ["ClipAnything finds moments even in videos with little dialogue", "Free plan with clips up to 1080p (watermarked)", "Pro adds B-roll, scheduling and Premiere Pro or DaVinci Resolve export"],
+  "cons": ["Every minute of the source video uses a credit", "Most of its 25+ video languages are still in beta (per OpusClip)"]},
+ {"tool": "Vizard", "label": "Best for long recordings", "best_for": "Podcasters, trainers and teams who clip webinars, talks and full episodes", "free": "Yes: 60 credits a month, 720p exports with a watermark (per Vizard)",
+  "note": "Patient and generous, for the full-length bottle.",
+  "body": """Vizard is the pick when the source runs for hours. Its pricing table lists uploads of up to 10 hours and 30GB on paid plans, against 60 minutes and 1GB on Free, with the same credit rule as OpusClip: "uploading one minute of video costs 1 credit". AI clipping, auto reframe, auto subtitles, emojis, keyword highlights and auto B-rolls are ticked on every plan, Free included, and Vizard says it generates subtitles in 50+ languages and translates them into 180+. The Creator plan removes the watermark and adds 4K exports, 100GB of storage, subtitle translation, SRT transcripts, face tracking and scheduled posts to six platforms; Business adds team members, brand kits and custom fonts. The same credits also pay for Vizard Agent, its AI video agent. The trade-offs: Free exports in 720p, caps exported clips at 10 minutes and keeps videos for 3 days, and collaboration starts only on Business.""",
+  "pros": ["Uploads of up to 10 hours on paid plans", "AI clipping, auto reframe and auto B-rolls on the free plan", "Subtitles in 50+ languages, translatable into 180+ (per Vizard)"],
+  "cons": ["Free exports are 720p, watermarked and kept 3 days", "Team members and brand kits start on Business"]},
+ {"tool": "Klap", "label": "Best for posting every day", "best_for": "Creators who publish clips daily and would rather pay per clip than per minute of video", "free": "No free plan: downloading and posting clips needs a paid plan (per Klap)",
+  "note": "A dependable house pour for every day of the week.",
+  "body": """Klap counts what it makes, not what you upload. Its pricing FAQ says each short it generates counts as one clip and that "the length of your source video doesn't use up your plan", with sources of up to 3 hours. You paste a YouTube link or drop a file; it picks the most interesting topics, reframes the speaker and adds animated captions, and its AI Reframe 2 adds layouts such as split screen, screencasts and gaming. Every plan includes AI clipping with a virality score, 99+ languages, an editor with b-roll and hook text, unlimited social accounts, post analytics, and scheduling and publishing to TikTok, YouTube, Instagram, LinkedIn and Facebook, with no watermark on exports; the plans are sized by clips a month. The trade-offs: there is no free tier to test exports, although its refund terms let you ask for a refund during your first month, and Klap says it works on "any content where there's speech", so silent or music-only footage is not its job.""",
+  "pros": ["Clips counted per clip, whatever the length of the source", "Scheduling and publishing to five networks on every plan", "Transcription and captions in 99+ languages (per Klap)"],
+  "cons": ["No free plan for downloading or posting clips", "Made for speech, not for silent or music-only footage"]},
+ {"tool": "Submagic", "label": "Best for captions", "best_for": "Short-form creators for whom animated captions and polish matter most", "free": "Free to try: a free account can run Magic Clips once a month, but exports need a paid plan (per Submagic)",
+  "note": "Bright and lively, made for the short pour.",
+  "body": """Submagic is built around animated captions, and that is where it leads: its site lists captions and subtitles in 118 languages, word-by-word styles, emojis, B-roll, zooms, silence and bad-take removal and publishing to social platforms, on the web and in iPhone and Android apps. Magic Clips is its clip maker: upload an MP4 or MOV, import from Google Drive or paste a YouTube link, and it cuts vertical clips of up to about 90 seconds from videos of up to 3 hours, each with a virality score split into hook, emotion, story and shareability. A run uses 8 credits whatever the length, and exporting the clips uses none. A free account gets 15 credits a month, enough for one run, but "Exporting the clips needs a paid plan". Starter, Pro and Business include 45, 120 and 300 credits, which the pricing page turns into 5, 15 and 37 long videos clipped a month, with exports in 1080p, 2K and 4K; caption translation into 38 languages is on Pro and Business. The trade-off: the number of long videos you can clip each month is capped, so it suits a weekly show better than a daily stream.""",
+  "pros": ["Animated captions in 118 languages (per Submagic)", "Magic Clips takes YouTube links and videos up to 3 hours", "A run costs the same credits, whatever the length"],
+  "cons": ["A free account cannot export clips", "Monthly runs are capped (5 long videos on Starter)"]},
+],
+"extra": [
+ ("Side by side", """<p>The four tools do the same first pass, so compare them on what they count, how long a source they accept and what you can export for free.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Built for</th><th>What your plan counts</th><th>Longest source</th><th>Free option</th><th>Languages listed</th></tr>
+<tr><td>OpusClip</td><td>All-round clipping, including videos with little dialogue</td><td>1 credit per minute of source video</td><td>10 hours</td><td>60 credits a month; watermarked clips up to 1080p, exportable for 3 days</td><td>Over 25 video languages, most in beta</td></tr>
+<tr><td>Vizard</td><td>Webinars, talks and full episodes</td><td>1 credit per minute uploaded</td><td>10 hours on paid plans, 60 minutes on Free</td><td>60 credits a month; 720p exports with a watermark, kept 3 days</td><td>Subtitles in 50+, translation into 180+</td></tr>
+<tr><td>Klap</td><td>Posting clips every day</td><td>Each clip generated</td><td>3 hours</td><td>None: downloading and posting need a paid plan</td><td>99+</td></tr>
+<tr><td>Submagic</td><td>Captions and short-form polish</td><td>8 credits per long video run</td><td>3 hours</td><td>15 credits a month: one Magic Clips run, no export</td><td>118 for captions; translation into 38 on Pro and Business</td></tr>
+</table></div>
+<p class="small-note">Sources: each vendor's official pricing, product and help pages, checked on December 27, 2026. Plans and limits change often: check them before you buy.</p>"""),
+ ("What a clip maker will not do for you", """<p>Every tool here makes a first cut; none of them knows your audience. A virality score is a guess about which clips to review first, not a forecast: Submagic says its own score is "the AI's estimate, not a promise of views". Watch each clip before you post it, check that it makes sense without the minute before it, and fix names and jargon in the captions. Count your usage the way each vendor does: a two-hour episode uses 120 credits on OpusClip or Vizard, one run on Submagic, and on Klap only the clips it generates. Finally, clip only videos you have the right to reuse: pasting a YouTube link does not give you the rights to someone else's show.</p>"""),
+],
+"how_to_choose": """<ul>
+<li><strong>You want one tool for most videos, including sport or gameplay with little talking?</strong> OpusClip.</li>
+<li><strong>Your webinars, talks or episodes run longer than an hour?</strong> Vizard.</li>
+<li><strong>You post several clips a day from long shows?</strong> Klap, which counts clips rather than minutes.</li>
+<li><strong>Captions are the main course?</strong> Submagic.</li>
+<li><strong>Test with one real episode.</strong> Run the same recording, under an hour, through the free tiers of OpusClip, Vizard and Submagic and compare which moments each one picks before you pay.</li>
+<li>To edit the full recording first, see our <a href="/best-ai-tools-for-podcasters.html">best AI tools for podcasters</a>; to make a video from a prompt instead of a recording, see our <a href="/best-ai-video-generators.html">best AI video generators</a> and <a href="/invideo-vs-pictory.html">InVideo AI vs Pictory</a>.</li>
+</ul>""",
+"faq": [
+ ("What is the best AI clip maker?", "For most creators, OpusClip: its ClipAnything model works even on videos with little dialogue, and its free plan exports watermarked clips up to 1080p. Vizard suits long recordings, Klap daily posting and Submagic captions-first editing."),
+ ("Is there a free AI clip maker?", "Yes, with limits. OpusClip and Vizard both give 60 credits a month, one per minute of video, with watermarked exports (up to 1080p on OpusClip, 720p on Vizard). Submagic's free account can run Magic Clips once a month but not export, and Klap has no free plan."),
+ ("Can I clip a YouTube video with AI?", "Yes. OpusClip's help center lists YouTube among the free plan's sources, Vizard's home page asks for a YouTube link, and Klap and Submagic's Magic Clips both accept one. Clip only videos you have the right to reuse."),
+ ("How do AI clip makers count usage?", "Differently. OpusClip and Vizard charge 1 credit per minute of source video, Klap counts each clip it generates whatever the length of the source, and Submagic charges 8 credits per long video of up to 3 hours."),
+],
+},
 ]
