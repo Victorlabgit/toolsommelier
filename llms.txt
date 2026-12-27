@@ -50,6 +50,7 @@
 - [InVideo AI pricing explained: which plan fits the videos you make?](https://toolsommelier.com/invideo-ai-pricing.html): InVideo AI pricing explained from its official pages: Starter, Plus, Max, Team, Scale, Enterprise, the Christmas sale, credits, seats and which plan to pick.
 
 ## Journal (quick answers)
+- [How to make a video with Synthesia, step by step](https://toolsommelier.com/blog/how-to-make-a-video-with-synthesia.html): How to make a video with Synthesia: start in Studio, write each scene's script, pick an avatar and a voice, preview for free, then generate and share it.
 - [Fireflies.ai languages: what it transcribes, and how to set the right one](https://toolsommelier.com/blog/fireflies-ai-languages.html): Fireflies.ai languages explained from its help center: 100+ for transcripts and summaries, a 60+ language mode for mixed calls, and the settings to use.
 - [Grammarly AI detector: what is free, what Pro adds, and how far to trust the score](https://toolsommelier.com/blog/grammarly-ai-detector.html): Grammarly AI detector explained from Grammarly's pages: a free web checker, AI detection inside Pro, free Authorship tracking, and why a score is no proof.
 - [Murf AI voice cloning: what you can clone, on which plan, and how](https://toolsommelier.com/blog/murf-ai-voice-cloning.html): Murf AI voice cloning explained from Murf's own pages: no self-serve clone in Studio, instant clones through the API, and professional clones on Enterprise.

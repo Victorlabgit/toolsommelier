@@ -21,6 +21,63 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-make-a-video-with-synthesia",
+"title": "How to Make a Video With Synthesia: Step by Step",
+"h1": "How to make a video with Synthesia, step by step",
+"description": "How to make a video with Synthesia: start in Studio, write each scene's script, pick an avatar and a voice, preview for free, then generate and share it.",
+"date": "2026-12-27",
+"category": "Video",
+"read": 5,
+"guide": "best-ai-video-generators",
+"tools": ["Synthesia", "HeyGen"],
+"answer": "<p>To make a video with Synthesia, open Studio, start from a prompt (Assistant, on paid plans), a template or a PowerPoint file, write the script scene by scene, then choose an avatar and a voice. Previews are free; <strong>Generate</strong> renders the video and uses credits. Share a link, or download an MP4 from Starter up: free Basic videos carry a watermark and cannot be downloaded.</p>",
+"body": """
+<p>How to make a video with Synthesia comes down to order: script first, then avatar and voice, then a free preview before you spend credits on the real render. This note follows Synthesia's help center and pricing page, read on December 27, 2026; we did not run a test of our own.</p>
+
+<h2>Studio or Syren: pick your route first</h2>
+<p>Synthesia offers two ways in. <strong>Studio</strong> is its scene-by-scene editor, made, in the help center's words, "for presenter-led videos that have to be exact and repeatable", such as training and onboarding. <strong>Syren</strong>, still in beta, is an AI video agent: you describe the video, attach documents or slides, and it builds a draft that you change by chatting. Syren is selected by default on the home page: switch the selector next to the send arrow to Studio, the route this note follows. On the free Basic plan, Syren videos stop at 3 minutes, against 60 on paid plans.</p>
+
+<h2>Steps 1 and 2: start the video, then write the script</h2>
+<p><strong>Start.</strong> The help center offers several starting points:</p>
+<ul>
+<li><strong>Assistant</strong>, listed on Starter, Pro, Team and Enterprise: on Home, select Video, choose Studio in the creation mode dropdown and describe the topic, the audience and the objective, adding PDFs, slides or URLs if you like. Pick a duration, a delivery style and a template, review the outline, then generate. Under More, Import script hands Assistant a finished script instead (a blank line starts a new scene). Assistant itself "does not consume credits".</li>
+<li><strong>A template:</strong> the pricing page lists 60+ templates on every plan, Basic included.</li>
+<li><strong>A PowerPoint file:</strong> slides become scenes and speaker notes become the script; see <a href="/blog/synthesia-powerpoint-to-video.html">how to turn a PowerPoint into a video with Synthesia</a>.</li>
+</ul>
+<p><strong>Write.</strong> "Scripts in Synthesia are scene-based, not video-based": each scene has its own script, of up to 5 minutes, and scene breaks act as natural pauses, so split long text. The pause button on the timeline toolbar adds 1 second by default. Expand, in the script box, opens a Storyboard view of every scene, with find and replace.</p>
+
+<h2>Step 3: choose the avatar, the voice and the format</h2>
+<ul>
+<li><strong>Avatar:</strong> in the Avatar tab of the top menu, pick a stock avatar, a Personal Avatar or one made with Avatar Builder. To swap it, choose a replacement in the inspector, then <strong>Change All</strong> to update every scene with the same speaker. Avatars of yourself are covered in <a href="/blog/synthesia-custom-avatar.html">how to create a Synthesia custom avatar</a>.</li>
+<li><strong>Voice and language:</strong> type the script in your language; Synthesia detects it, and the voice selection bar lists voices and accents. Pick the avatar first, because the help center says voice choice depends on the avatar's gender. For non-English scripts, it advises previewing the voice and asking a native speaker to check pronunciation-critical lines.</li>
+<li><strong>Format:</strong> the dropdown next to the video title switches between landscape 16:9, portrait 9:16, square 1:1, tall 4:5 and wide 5:4.</li>
+</ul>
+
+<h2>Steps 4 and 5: preview, generate, then share or download</h2>
+<p><strong>Preview.</strong> The play button next to Generate previews the whole video, the one in the script box a single scene. Credits are used, says the pricing page, "when something is generated, never while you're editing or previewing". The catch: avatars are not animated in previews, so lip-sync only shows in the generated video (Enterprise adds a Scene Preview of single scenes).</p>
+<p><strong>Generate.</strong> Select Generate, add a title, and switch on burned-in captions if the downloaded file needs them, since the default closed captions are not embedded in an MP4. On self-serve plans, a typical finished minute uses about 100 credits, recalculated when you regenerate after edits; <a href="/synthesia-pricing.html">Synthesia pricing explained</a> lists what each plan includes.</p>
+<p><strong>Share or download.</strong> Share, then Create link, gives a page that viewers can watch without a Synthesia account, and embedded videos update when you edit them. From Starter up, the download menu offers an MP4 in Full HD 1080p, WAV audio, an XLIFF file for translation and SRT or VTT captions. Password protection starts on Pro; SCORM export for an LMS is an Enterprise feature.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Free users who need a file.</strong> Basic includes Studio, but neither MP4 downloads nor Assistant, and its videos carry a Synthesia watermark.</li>
+<li><strong>Interactive videos as files.</strong> Videos with buttons or branching cannot be downloaded as MP4: they play inside Synthesia, in an embed or, on Enterprise, through a SCORM package.</li>
+<li><strong>Live-action projects.</strong> The help center says Synthesia "may be less suitable" for traditional filming or hands-on procedures with real-world footage.</li>
+<li><strong>Phone-only creators.</strong> Synthesia runs in the browser and, in its words, "works best on desktop".</li>
+<li><strong>Social creators who want their own face on screen.</strong> {{tool:HeyGen}} may suit you better; see <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a>.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>For a first training video, start from a short script you already trust: one idea per scene, a preview of each, then a short render to check lip-sync and pronunciation before you spend credits on the full piece. In our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a>, Synthesia is the pick for training, onboarding and internal communication videos. Current plans are on the {{tool:Synthesia|official Synthesia site}}, and that <a href="/best-ai-video-generators.html">AI video generator comparison</a> pairs each tool with the job it does best.</p>
+""",
+"faq": [
+ ("Can you make a Synthesia video for free?", "Yes. The free Basic plan includes Studio and Syren, with 10 minutes of Studio video or dubbing a month plus 500 credits, per Synthesia's help center. Its videos carry a watermark, and Studio videos cannot be downloaded."),
+ ("Does previewing a Synthesia video use credits?", "No. Synthesia's pricing page says credits are used when something is generated, never while you edit or preview. The trade-off: the avatar only moves and lip-syncs in the generated video."),
+ ("How long does Synthesia take to generate a video?", "Synthesia gives no fixed time: its help center lists stages from moderation to finalizing and says longer videos and busy periods take longer. Up to 10 videos can generate at once; the rest are queued."),
+ ("Can I download a Synthesia video as an MP4?", "Yes, on Starter, Pro, Team and Enterprise: an MP4 in Full HD 1080p, plus WAV audio and SRT or VTT captions. Basic users cannot download, and videos with interactive elements cannot be exported as MP4."),
+],
+},
+{
 "slug": "fireflies-ai-languages",
 "title": "Fireflies.ai Languages: Which Ones and How to Set Them",
 "h1": "Fireflies.ai languages: what it transcribes, and how to set the right one",
