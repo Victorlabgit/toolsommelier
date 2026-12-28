@@ -334,6 +334,11 @@
   "modified": "2026-12-22",
   "published": "2026-12-22"
  },
+ "murf-vs-lovo": {
+  "hash": "d00c059e9e75",
+  "modified": "2026-12-28",
+  "published": "2026-12-28"
+ },
  "murf-vs-wellsaid": {
   "hash": "ae5a3c5daeb5",
   "modified": "2026-12-05",
@@ -545,6 +550,9 @@
  },
  "og:murf-ai-pricing": {
   "sig": "47daf1576a"
+ },
+ "og:murf-vs-lovo": {
+  "sig": "991ec3c22f"
  },
  "og:murf-vs-wellsaid": {
   "sig": "c840e99ffd"

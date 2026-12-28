@@ -1046,6 +1046,59 @@ ARTICLES = [
          ('Can I try both for free?',
           "Synthesia has a free Basic plan with a watermark. InVideo's pricing page lists only paid plans, while its help center describes a weekly free tier; check your account's usage page after "
           'sign-up.')]},
+# ---------------------------------------------------------------------------
+{
+"slug": "murf-vs-lovo",
+"category": "Head-to-head",
+"checked": "2026-12-28",
+"title": "Murf AI vs LOVO: Which AI Voiceover Tool to Pick?",
+"h1": "Murf AI vs LOVO: a voiceover studio, or voice and video in one tool?",
+"description": "Murf AI vs LOVO (Genny) compared from their official pages: voices, languages, voice cloning, video editing, free options, commercial rights and plans.",
+"read": 7,
+"intro": """<p>Murf AI and LOVO are often shortlisted together, and Murf even publishes its own page comparing the two. Both turn a script into a voiceover with AI voices, both offer voice cloning in some form, and both size their plans by how much voice you generate.</p>
+<p>The difference is what sits around the voice. Murf is a voiceover studio: fine control over every word, and integrations with Canva, PowerPoint and Google Slides, made for slides, courses and explainers. LOVO's product, Genny, wraps the voice in a video tool, with a timeline editor, automatic subtitles and AI script and image generation. Everything below comes from each vendor's official pages, checked on December 28, 2026; we did not run tests of our own.</p>""",
+"verdict": """<p><strong>Choose Murf AI if</strong> you narrate slides, training and explainers and want word-level control over pitch, speed and pauses, with a free plan to test the voices first.</p>
+<p><strong>Choose LOVO if</strong> you make videos and want the voiceover, the edit and the subtitles in one tool, or want to clone your own voice on an entry-level plan.</p>""",
+"picks": [
+ {"tool": "Murf AI", "label": "Pick for slide and course voiceovers", "best_for": "Teams narrating presentations, training and explainers in a voiceover studio", "free": "Yes, 10 minutes of voice generation, no downloads (per Murf)",
+  "note": "A clean, dependable pour, made for the meeting room.",
+  "body": "Murf is a voiceover studio: paste a script, choose among 200+ voices, then set pitch, speed and pauses per sentence or per word, with a pronunciation editor for names. Its pricing page measures the Studio in voice generation time: 10 minutes on the free plan, which has no downloads, 24 hours a year on Creator, 96 on Business and unlimited on Enterprise. All paid plans include commercial rights over Studio voiceovers, but not broadcast rights. Creator adds the Canva integration; Business adds PowerPoint and Google Slides, a business licence and Say It My Way. In the Studio, custom voice clones are an Enterprise add-on, while Murf's API plans list 1 to 5 instant voice clones; see <a href=\"/blog/murf-ai-voice-cloning.html\">Murf AI voice cloning</a>. Murf lists 30+ languages and accents on its Studio plans and says it is SOC 2 and ISO 27001 certified.",
+  "pros": ["Word-level control over pitch, speed and pauses", "Canva, PowerPoint and Google Slides integrations, by plan", "Free plan with no time limit to test the voices"],
+  "cons": ["The free plan cannot download audio", "Studio voice cloning only as an Enterprise add-on"]},
+ {"tool": "LOVO", "label": "Pick for voice plus video", "best_for": "Creators and marketers who want voiceover, subtitles and a video editor in one tool", "free": "Free trial of Pro for 14 days, then a limited free plan (per LOVO)",
+  "note": "A generous blend: voice, picture and subtitles in one glass.",
+  "body": "LOVO's product, Genny, puts an AI voice generator inside a video tool: a timeline editor, an auto subtitle generator, voice cloning, an AI writer for scripts and an AI art generator. Its pricing page lists 500+ voices in 100+ languages and counts voice generation in hours a month: 2 on Basic, 5 on Pro and 20 on Pro+, while LOVO's help center says to email it above 30 hours a month. Basic lists 5 voice clones, commercial rights, unlimited downloads and Full HD 1080p export; Pro moves to unlimited voice cloning and adds team collaboration and AI generation of scripts, images and sound effects. LOVO's help center says new accounts get a 14-day free trial of Pro, then a free plan with limited features, which the pricing page does not detail. Enterprise adds API support and service-level agreements.",
+  "pros": ["Voiceover, video editing and subtitles in one place", "Voice cloning from the entry plan (5 voices on Basic)", "500+ voices in 100+ languages, per LOVO"],
+  "cons": ["Free plan limits are not spelled out on the pricing page", "Voice generation capped in hours on every plan"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Murf AI</th><th>LOVO</th></tr>
+<tr><td>Built for</td><td>Voiceover studio for slides, courses and explainers</td><td>Voiceover plus video editor and subtitles (Genny)</td></tr>
+<tr><td>Voices and languages</td><td>200+ voices; 30+ languages and accents on Studio plans</td><td>500+ voices in 100+ languages</td></tr>
+<tr><td>Voice generation</td><td>10 minutes (Free), 24 hours a year (Creator), 96 hours a year (Business), unlimited (Enterprise)</td><td>2 hours a month (Basic), 5 (Pro), 20 (Pro+), custom (Enterprise)</td></tr>
+<tr><td>Voice cloning</td><td>Studio: Enterprise add-on; API: 1 to 5 instant clones by plan</td><td>5 clones on Basic, unlimited from Pro</td></tr>
+<tr><td>Free option</td><td>Free plan: 10 minutes, 10 projects, no downloads, no time limit</td><td>14-day trial of Pro, then a limited free plan</td></tr>
+<tr><td>Commercial rights</td><td>All paid plans; broadcast rights as an Enterprise add-on</td><td>Listed from Basic</td></tr>
+<tr><td>Around the voice</td><td>Canva (Creator), PowerPoint and Google Slides (Business)</td><td>Auto subtitles (120 to 300 minutes a month by plan), AI writer, AI images</td></tr>
+</table></div>
+<p class="small-note">Sources: Murf's official pricing and text-to-speech pages; LOVO's official pricing and Genny pages and its help center. Checked on December 28, 2026. Plans and limits change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>A narrated slide deck or e-learning module:</strong> Murf, for word-level control, with PowerPoint and Google Slides on Business.</li>
+<li><strong>A YouTube or social video with voiceover and subtitles:</strong> LOVO, whose Genny editor cuts the video and writes the subtitles in the same place.</li>
+<li><strong>Your own cloned voice on a small budget:</strong> LOVO, which lists 5 voice clones on Basic; in Murf's Studio, clones are an Enterprise add-on.</li>
+<li><strong>Testing before you pay:</strong> Murf's free plan has no time limit but no downloads; LOVO starts with a 14-day trial of Pro. See <a href="/blog/is-murf-ai-free.html">is Murf AI free?</a>.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>is the voice the product, or one layer of a video?</strong> If you deliver narration for slides, courses or explainers and want to direct every word, start with Murf. If you deliver finished videos and want the voice, the edit and the subtitles in one tool, start with LOVO. Render the same one-minute script in both before you pay, and check that your plan's commercial rights cover where the audio will be used.</p>
+<p>Comparing more voice tools? Our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a> also covers ElevenLabs, Descript and Speechify, and our <a href="/best-murf-ai-alternatives.html">best Murf AI alternatives</a> guide includes LOVO. Weighing Murf against an enterprise rival? Read <a href="/murf-vs-wellsaid.html">Murf AI vs WellSaid</a>.</p>""",
+"faq": [
+ ("Is LOVO better than Murf?", "Neither is better overall. Murf suits voiceovers for slides, courses and explainers, with word-level control; LOVO suits creators who want voice, a video editor and subtitles in one tool."),
+ ("Do Murf and LOVO have free plans?", "Murf's pricing page lists a free plan with 10 minutes of voice generation and 10 projects, with no downloads and no time limit. LOVO's help center describes a 14-day free trial of Pro, then a free plan with limited features."),
+ ("Can I clone my voice on Murf or LOVO?", "On LOVO, yes from Basic, which lists 5 voice clones, and Pro lists unlimited cloning. On Murf, Studio voice clones are an Enterprise add-on, while its API plans list 1 to 5 instant voice clones."),
+ ("Can I use Murf and LOVO voiceovers commercially?", "Yes, on paid plans. Murf says all paid plans include commercial rights over Studio voiceovers, but not broadcast rights. LOVO lists commercial rights from its Basic plan."),
+],
+},
 {
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
