@@ -179,6 +179,11 @@
   "modified": "2026-12-27",
   "published": "2026-12-27"
  },
+ "blog/how-to-make-an-audiobook-with-elevenlabs": {
+  "hash": "fe04f24d0354",
+  "modified": "2026-12-28",
+  "published": "2026-12-28"
+ },
  "blog/how-to-use-fireflies-with-google-meet": {
   "hash": "9d59510e538e",
   "modified": "2026-12-22",
@@ -444,6 +449,9 @@
  },
  "og:blog-how-to-make-a-video-with-synthesia": {
   "sig": "e9106fa544"
+ },
+ "og:blog-how-to-make-an-audiobook-with-elevenlabs": {
+  "sig": "c3da320823"
  },
  "og:blog-how-to-use-fireflies-with-google-meet": {
   "sig": "93aa21c60a"

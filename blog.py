@@ -21,6 +21,63 @@ Fields:
 
 POSTS = [
 {
+"slug": "how-to-make-an-audiobook-with-elevenlabs",
+"title": "How to Make an Audiobook With ElevenLabs: Step by Step",
+"h1": "How to make an audiobook with ElevenLabs, step by step",
+"description": "How to make an audiobook with ElevenLabs: upload an EPUB or PDF, cast the narrator and characters, fix pronunciations, review, then export or publish.",
+"date": "2026-12-28",
+"category": "Voice",
+"read": 5,
+"guide": "best-ai-voice-generators",
+"tools": ["ElevenLabs", "Descript"],
+"answer": "<p>To make an audiobook with ElevenLabs, choose <strong>Create an Audiobook</strong>, upload the book as an EPUB or PDF, pick one narrator or a multi-voice cast, then check the chapters, voices and pronunciations it detects. Narration is generated paragraph by paragraph: listen to every chapter, then export MP3 or WAV files, or publish to ElevenReader and partners such as Spotify. To sell the book, use a paid plan: the free plan lists no commercial licence.</p>",
+"body": """
+<p>How to make an audiobook with ElevenLabs is mostly a question of checking: the tool narrates a whole book from one file, but the chapters, the voices and the unusual names are yours to verify before anyone listens. This note follows ElevenLabs' audiobook guide, help center and pricing page, read on December 28, 2026; we did not produce a book of our own.</p>
+
+<h2>Before you start: file, plan and rights</h2>
+<ul>
+<li><strong>The file.</strong> The audiobook guide lists EPUB and PDF imports. A clean file with real chapter headings gives the tool its best chance to split the book correctly.</li>
+<li><strong>The plan.</strong> The help center says Studio, where audiobooks are made, is available on every plan, the free one included. The pricing page lists 3 Studio projects on Free and 20 on Starter, and converts each plan's credits into approximate minutes of text to speech: about 10 a month on Free, 30 on Starter, 121 on Creator and 600 on Pro. A book runs for hours, so count before you start; <a href="/elevenlabs-pricing.html">ElevenLabs pricing explained</a> lists every plan.</li>
+<li><strong>The licence and the rights.</strong> Starter is the first plan that lists a commercial licence. If the audiobook will be sold or monetized, read <a href="/blog/can-you-use-elevenlabs-commercially.html">can you use ElevenLabs commercially?</a> first, and make sure you hold the audio rights to the text.</li>
+</ul>
+
+<h2>Steps 1 and 2: upload the book, then check its structure</h2>
+<p><strong>Upload.</strong> Choose Create an Audiobook, upload the file, then pick <strong>Single cast</strong>, one narrator for the whole book, or <strong>Multi cast</strong>, a narrator plus voices for the characters. Choose a model as well: for long-form work, the guide recommends Eleven Multilingual v2.</p>
+<p><strong>Check the structure.</strong> ElevenLabs extracts the metadata, the chapters and the cover art. Keep, replace or remove the cover, and select the sections to narrate, such as the dedication, prologue, chapters and epilogue. The guide asks you to check this structure carefully: a chapter missed here stays missing all the way to the export.</p>
+
+<h2>Steps 3 and 4: cast the voices, then fix pronunciations</h2>
+<p><strong>Cast.</strong> In Multi cast, ElevenLabs detects the characters and proposes a voice for each, with up to 150 detected voices per book. The guide calls that detection "a starting point", so go through every character assignment, preview the voices and change the ones that do not fit. The voice picker filters by language, accent, category, gender and age. To narrate in your own voice, Professional Voice Cloning starts on Creator; see <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a>.</p>
+
+<p><strong>Pronunciations.</strong> The tool pre-fills the unusual names and terms it finds in the book. Review that list, add aliases (a respelling the voice reads instead) and preview each term in context, so a name is settled once for the whole book. Per the guide, phoneme rules only work with English models.</p>
+<h2>Step 5: generate, review, then export or publish</h2>
+<p><strong>Generate and review.</strong> Select Create audiobook. Narration is generated paragraph by paragraph inside each chapter, each paragraph can take its own settings, and the timeline can add music and sound effects. One rule to remember: changing a voice or the model does not update audio already generated. You regenerate it, and regeneration uses credits. The guide also asks for a full listen before you export or publish.</p>
+<ul>
+<li><strong>Export.</strong> Under Publish, then Export, download the whole project or single chapters, as one file or as a ZIP with one file per chapter, in MP3 or WAV. Subtitles and timeline data (AAF) are offered too. Sections not generated yet are generated during the export, which uses credits.</li>
+<li><strong>Publish.</strong> The guide lists ElevenReader, ElevenLabs' listening app, and partner platforms such as Spotify and InAudio. An ElevenReader submission covers your author profile, the metadata, distribution, payouts and agreements, then a review before the book goes live, and ElevenLabs says no exclusivity is required. Spotify began accepting ElevenLabs-narrated audiobooks in February 2025, and ElevenLabs notes that the export process has changed since then: follow its current help article.</li>
+<li><strong>Original audio or dynamic narration.</strong> Original audio is a fixed recording. With dynamic narration, listeners choose the voice as they play, but music and sound effects are left out.</li>
+</ul>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Free plan users who want to sell.</strong> About 10 minutes of text to speech a month and no listed commercial licence: enough to test a chapter, not to release a book.</li>
+<li><strong>Audible-first authors.</strong> ElevenLabs' audiobook guide does not list Audible or ACX among its destinations. Check each retailer's rules on digitally narrated books before you produce for it.</li>
+<li><strong>Word or plain-text manuscripts.</strong> The audiobook guide lists EPUB and PDF imports only, so export the manuscript to one of those formats first.</li>
+<li><strong>Authors who want to read the book themselves.</strong> If your own recorded voice is the point, an editor such as {{tool:Descript}}, which edits audio by editing the transcript, fits better.</li>
+<li><strong>Anyone in a hurry on a long book.</strong> Chapters, characters and names are detected automatically, not finally: plan the time to listen to every chapter.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>Start with one chapter you know well: single cast, the recommended model and a filled-in pronunciation list, then a careful listen before you commit credits to the whole book. In our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a>, ElevenLabs is the pick for the most natural voices, cloning and dubbing; weighing it against a studio-style rival? Read <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf AI</a>. Current plans are on the {{tool:ElevenLabs|official ElevenLabs site}}, and that <a href="/best-ai-voice-generators.html">AI voice generator comparison</a> pairs each tool with the job it does best.</p>
+""",
+"faq": [
+ ("Can I make an audiobook with ElevenLabs for free?", "You can test one. Studio is available on the free plan, which the pricing page lists with 3 Studio projects and about 10 minutes of text to speech a month, but no commercial licence. Selling a full book calls for a paid plan with enough credits."),
+ ("Which file formats does ElevenLabs accept for audiobooks?", "ElevenLabs' audiobook guide lists EPUB and PDF imports. Exports come as MP3 or WAV, for the whole book or chapter by chapter, with subtitles and AAF timeline data as options."),
+ ("Can each character have a different voice?", "Yes. Multi cast detects the characters and proposes a voice for each, up to 150 detected voices per book. ElevenLabs calls the detection a starting point, so check every assignment."),
+ ("Can I publish an ElevenLabs audiobook on Spotify?", "Spotify is among the partner platforms in ElevenLabs' audiobook guide, next to ElevenReader and InAudio. ElevenLabs says the Spotify export process has changed since February 2025, so follow its current help article."),
+ ("Does regenerating a paragraph cost credits?", "Yes. Changing a voice or a model does not update audio already generated: you regenerate it, which uses credits. Sections still ungenerated at export time are generated then, also using credits."),
+],
+},
+{
 "slug": "how-to-make-a-video-with-synthesia",
 "title": "How to Make a Video With Synthesia: Step by Step",
 "h1": "How to make a video with Synthesia, step by step",
