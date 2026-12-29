@@ -159,6 +159,11 @@
   "modified": "2026-12-25",
   "published": "2026-12-25"
  },
+ "blog/grammarly-languages": {
+  "hash": "fef55de504e8",
+  "modified": "2026-12-29",
+  "published": "2026-12-29"
+ },
  "blog/how-to-clone-your-voice-with-elevenlabs": {
   "hash": "21cfd5cd5ee5",
   "modified": "2026-12-01",
@@ -442,6 +447,9 @@
  },
  "og:blog-grammarly-ai-detector": {
   "sig": "ed72876e43"
+ },
+ "og:blog-grammarly-languages": {
+  "sig": "39c9524d66"
  },
  "og:blog-how-to-clone-your-voice-with-elevenlabs": {
   "sig": "8050c965f5"

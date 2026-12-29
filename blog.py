@@ -21,6 +21,68 @@ Fields:
 
 POSTS = [
 {
+"slug": "grammarly-languages",
+"title": "Grammarly Languages: Which Ones and What Works in Each",
+"h1": "Grammarly languages: which ones it checks, and what works in each",
+"description": "Grammarly languages explained from its own pages: 24 beyond English on every plan, full suggestions in six, translation in 19, and what Free users get.",
+"date": "2026-12-29",
+"category": "Writing",
+"read": 5,
+"guide": "best-ai-grammar-checkers",
+"tools": ["Grammarly", "LanguageTool"],
+"answer": "<p>Grammarly is no longer English-only: its help center lists 24 other languages, from Spanish and French to Korean, Hindi and Chinese, on every plan, Free included. The depth varies by language. Spelling and basic grammar work in all of them, while advanced suggestions and paragraph rewrites, both paid, cover six languages: English, Spanish, French, German, Portuguese and Italian.</p>",
+"body": """
+<p>Grammarly languages are a recent addition: Grammarly added its first five languages beyond English, as a beta, in September 2025, then 17 more in March 2026. This note follows Grammarly's help center, its languages page and those two announcements, read on December 29, 2026; we did not test the languages ourselves.</p>
+
+<h2>Grammarly languages: the full list</h2>
+<p>Besides English, Grammarly's help center lists 24 languages: Spanish, French, Italian, German, Portuguese, Turkish, Polish, Dutch, Czech, Ukrainian, Vietnamese, Hungarian, Swedish, Romanian, Indonesian, Slovak, Danish, Finnish, Norwegian, Tagalog, Korean, Hindi, Japanese and Chinese. It says multilingual suggestions are included in all Grammarly plans: Free, Pro, Enterprise and Education.</p>
+<p>The count depends on the page you read. The languages page lists 23 languages besides English (Japanese appears there only among the translation languages), and its FAQ still mentions "23 supported languages (including English)". For English, the help center lists five varieties Grammarly recognizes: American, British, Canadian, Australian and Indian. For the other languages, the FAQ says Grammarly "does not recognize language variations" yet, even though its list shows Brazilian Portuguese or Mexican Spanish.</p>
+
+<h2>What works in each language</h2>
+<p>Grammarly shows red underlines for spelling and basic grammar, and blue underlines for advanced grammar, clarity, fluency and tone. Which ones you get depends on the language:</p>
+<div class="table-scroll"><table class="compare">
+<tr><th>Feature</th><th>Languages</th><th>Plan</th></tr>
+<tr><td>Spelling and basic grammar (red underlines)</td><td>Every supported language</td><td>All plans, Free included</td></tr>
+<tr><td>Advanced grammar, clarity, fluency and tone (blue underlines)</td><td>English, Spanish, French, German, Portuguese, Italian</td><td>Paid; Free users can accept 3 a day</td></tr>
+<tr><td>Paragraph-level rewrites</td><td>The same six (the help center lists Ukrainian too)</td><td>Paid</td></tr>
+<tr><td>In-line translation</td><td>19 languages and variants</td><td>Paid</td></tr>
+</table></div>
+<p class="small-note">Source: Grammarly's languages page and help center, read on December 29, 2026. Support keeps expanding: check the official pages before you rely on a language.</p>
+<p>The 17 languages added on March 11, 2026, from Turkish and Polish to Korean and Hindi, are still described as a beta. Grammarly's announcement says they get "grammar and error correction for now", with clarity, tone and fluency suggestions to come "soon", and that real-time corrections need the browser extension or the desktop app installed.</p>
+
+<h2>How to set your language, or mix two</h2>
+<p>Most of the time there is nothing to set. Per the languages page, Grammarly recognizes the language as you type, as long as it is one it supports, and gives suggestions in several languages even within the same document. To set a language preference yourself, the help center gives three routes:</p>
+<ul>
+<li><strong>On the web:</strong> the Language settings page of your Grammarly account.</li>
+<li><strong>On Windows:</strong> click the floating Grammarly widget, then the gear icon, open Customization and choose your option next to "I write in".</li>
+<li><strong>On a Mac:</strong> click the Grammarly icon in the menu bar, select Settings, open Customization and choose your option next to "I write in".</li>
+</ul>
+<p>Choosing between American, British, Canadian, Australian and Indian English has its own help article, "How to Select Your English Dialect".</p>
+
+<h2>On mobile, and for translation</h2>
+<p>Phones get less than computers. The languages page says multilingual support on iOS covers spelling and grammar in 17 languages. On Android, it covers spelling and grammar in 24 languages, plus clarity and fluency in six: English, Spanish, French, Portuguese, German and Italian.</p>
+<p>Translation is a separate, paid feature. The languages page lists in-line translation in 19 languages and variants: Chinese, Dutch, American and British English, French, German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese and Brazilian Portuguese, Spanish with its Argentine and Mexican variants, Swedish, Turkish and Ukrainian.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Free users who mostly write in another language.</strong> Red underlines are free everywhere, but the deeper suggestions are paid and cover six languages; on Free, the languages page caps them at 3 accepted blue suggestions a day.</li>
+<li><strong>Writers in the newest languages.</strong> The 17 languages added in March 2026 get grammar and error correction only for now: no clarity, tone or fluency suggestions yet.</li>
+<li><strong>Regional spellings beyond English.</strong> If Swiss German, or Belgian or Canadian French, matters to you, {{tool:LanguageTool}} is built for it: its help center lists 31 languages, with regional variants of English, French, German, Portuguese and Dutch.</li>
+<li><strong>Languages outside the list.</strong> Arabic, Russian and Greek, for instance, appear on none of Grammarly's lists; LanguageTool's help center includes all three.</li>
+<li><strong>Anyone who needs translation more than checking.</strong> In-line translation is paid and limited to the 19 languages and variants above.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>Grammarly is the pick when you write mostly in English, sometimes in Spanish, French, German, Portuguese or Italian, and want one checker that follows you into every app: in our <a href="/best-ai-grammar-checkers.html">guide to the best AI grammar checkers</a>, it is the best overall pick for everyday writing. If several languages and regional spellings are your daily work, start with LanguageTool instead. Before you lean on Grammarly's AI features, read our note on the <a href="/blog/grammarly-ai-detector.html">Grammarly AI detector</a>. Current plans are on the {{tool:Grammarly|official Grammarly site}}, and that <a href="/best-ai-grammar-checkers.html">AI grammar checker comparison</a> pairs each tool with the writer it fits.</p>
+""",
+"faq": [
+ ("How many languages does Grammarly support?", "Besides English, Grammarly's help center lists 24 languages, from Spanish and French to Korean, Hindi, Japanese and Chinese. Its languages page lists 23, without Japanese, so the count depends on the page you read."),
+ ("Does Grammarly work in Spanish, French or German?", "Yes. With Portuguese and Italian, they are the best-supported languages after English: spelling and basic grammar are free, while advanced suggestions and paragraph rewrites are paid features, per Grammarly's languages page."),
+ ("Is Grammarly's multilingual support free?", "Partly. Red underlines (spelling and basic grammar) are free in every supported language. Blue underlines (advanced grammar, clarity, fluency and tone) are paid, with up to 3 accepted a day on Free; paragraph rewrites and in-line translation are paid too."),
+ ("Can Grammarly check two languages in the same document?", "Yes. Grammarly's languages page says it recognizes the language as you type and gives suggestions in several languages, even within the same document."),
+],
+},
+{
 "slug": "how-to-make-an-audiobook-with-elevenlabs",
 "title": "How to Make an Audiobook With ElevenLabs: Step by Step",
 "h1": "How to make an audiobook with ElevenLabs, step by step",

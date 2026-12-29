@@ -52,6 +52,7 @@
 - [The best AI clip makers, paired to the videos you record](https://toolsommelier.com/best-ai-clip-makers.html): The best AI clip makers compared from official pages: OpusClip overall, Vizard for long recordings, Klap for daily posting and Submagic for captions.
 
 ## Journal (quick answers)
+- [Grammarly languages: which ones it checks, and what works in each](https://toolsommelier.com/blog/grammarly-languages.html): Grammarly languages explained from its own pages: 24 beyond English on every plan, full suggestions in six, translation in 19, and what Free users get.
 - [How to make an audiobook with ElevenLabs, step by step](https://toolsommelier.com/blog/how-to-make-an-audiobook-with-elevenlabs.html): How to make an audiobook with ElevenLabs: upload an EPUB or PDF, cast the narrator and characters, fix pronunciations, review, then export or publish.
 - [How to make a video with Synthesia, step by step](https://toolsommelier.com/blog/how-to-make-a-video-with-synthesia.html): How to make a video with Synthesia: start in Studio, write each scene's script, pick an avatar and a voice, preview for free, then generate and share it.
 - [Fireflies.ai languages: what it transcribes, and how to set the right one](https://toolsommelier.com/blog/fireflies-ai-languages.html): Fireflies.ai languages explained from its help center: 100+ for transcripts and summaries, a 60+ language mode for mixed calls, and the settings to use.
