@@ -1099,6 +1099,60 @@ ARTICLES = [
  ("Can I use Murf and LOVO voiceovers commercially?", "Yes, on paid plans. Murf says all paid plans include commercial rights over Studio voiceovers, but not broadcast rights. LOVO lists commercial rights from its Basic plan."),
 ],
 },
+# ---------------------------------------------------------------------------
+{
+"slug": "invideo-vs-fliki",
+"category": "Head-to-head",
+"checked": "2026-12-29",
+"title": "InVideo AI vs Fliki: Which AI Video Maker to Pick?",
+"h1": "InVideo AI vs Fliki: a video built from a prompt, or a video carried by its voice?",
+"description": "InVideo AI vs Fliki compared from their official pages: prompt-to-video with generative models versus voice-led text-to-video, free options, credits and plans.",
+"read": 7,
+"intro": """<p>InVideo AI vs Fliki is a comparison people make because both turn a few lines of text into a finished video with an AI voiceover, stock footage and subtitles. Both price their plans in credits, and both now plug in generative video models such as Seedance, Kling and Google Veo.</p>
+<p>The difference is where they start. InVideo AI starts from a prompt: it writes the script, builds the scenes and lets you change the video by describing what you want, with ElevenLabs among its voice models. Fliki starts from the words to be spoken: it splits your text into scenes and voices them, with 2,000+ voices in 80+ languages and voice clones by plan. Everything below comes from each vendor's official pages, checked on December 29, 2026, while both showed Christmas sales; we did not run tests of our own.</p>""",
+"verdict": """<p><strong>Choose InVideo AI if</strong> you want a finished video from one prompt, with generated scenes from models such as Seedance, Kling and Veo, editing by plain-language commands or on a timeline, and seats for a small team.</p>
+<p><strong>Choose Fliki if</strong> the narration carries your video: you start from a script or any text you already have, want a wide choice of voices in 80+ languages or your own cloned voice, and want a free plan to test it first.</p>""",
+"picks": [
+ {"tool": "InVideo AI", "label": "Pick for prompt-to-video", "best_for": "Faceless explainers, social clips and ads built from a prompt, with generated scenes", "free": "No free plan listed on the pricing page (per InVideo)",
+  "note": "A bold, modern blend with a long list of grapes.",
+  "body": "InVideo AI starts from a prompt. Describe the video, and its AI video generator builds a script with an opening, a sequence of scenes and a closing message, then adds AI-generated scenes, stock footage or your own uploads, an AI voiceover, music and subtitles. You change it by describing what you want, from replacing a scene to adjusting the voiceover or music, or in the editor's timeline. Its pricing page lists generative models such as Seedance 2.6 (in 4K on Plus and Max), Kling 4.5, Google Veo 3.1 and Nano Banana Pro, with ElevenLabs and ElevenLabs Music for audio; its ElevenLabs voice cloning page says a clone needs under two minutes of clean audio and works in 29 languages. Plans are priced per seat in credits: 400 a month on Starter, 2,000 on Plus and 5,000 on Max, with up to 5, 10 or 20 seats. InVideo's help center says timeline edits and exports use no credits, while generation, transcripts and paid stock do, and that unused plan credits do not roll over. Full details in <a href=\"/invideo-ai-pricing.html\">InVideo AI pricing explained</a>.",
+  "pros": ["A full video from one prompt, edited by describing changes", "Many generative models (Seedance, Kling, Veo) under one credit balance", "Timeline edits and exports use no credits (per InVideo)"],
+  "cons": ["No free plan listed on the pricing page", "Priced per seat, and unused credits do not roll over"]},
+ {"tool": "Fliki", "label": "Pick for voice-led videos", "best_for": "Creators whose videos are carried by narration, in many languages", "free": "Yes: 3 credits a month, 720p, with a watermark (per Fliki)",
+  "note": "A light, aromatic pour where the voice leads the glass.",
+  "body": "Fliki starts from the words to be spoken: paste your text and it segments it into scenes, voices them and pairs each scene with stock footage, images or AI-generated clips, before you review, brand and export the video. Its text-to-video page lists 2,000+ AI voices in 80+ languages and 100+ dialects, voice cloning from a 30-second sample (in 32 languages), AI avatars and generative models such as Seedance 2.5, Veo 3.1 and Kling 3. Per its pricing page, Free gives 3 credits a month at 720p, with a watermark and no commercial rights; Standard gives 180 credits, 1080p, videos up to 15 minutes, 1 voice clone and commercial rights; Premium gives 600 credits, videos up to 40 minutes, 3 voice clones, all AI avatars, API access and team collaboration. Credits follow duration: Fliki's credits guide charges voiceovers per minute of audio and AI video per second, and charges every export again. The trade-offs: each re-export costs credits, and paid plans are priced per user.",
+  "pros": ["2,000+ AI voices in 80+ languages and 100+ dialects (per Fliki)", "Voice cloning from a 30-second sample, from Standard", "A free plan to test, with no credit card"],
+  "cons": ["Free plan: 720p, watermark, no commercial rights", "Every export uses credits again (per Fliki)"]},
+],
+"extra": [
+ ("Side by side", """<div class="table-scroll"><table class="compare">
+<tr><th></th><th>InVideo AI</th><th>Fliki</th></tr>
+<tr><td>Starts from</td><td>A prompt: script, scenes, voiceover, music and subtitles generated for you</td><td>Your text: split into scenes, voiced, then paired with visuals</td></tr>
+<tr><td>Free option</td><td>None listed on the pricing page</td><td>Free: 3 credits a month, 720p, watermark, no commercial rights</td></tr>
+<tr><td>Entry paid plan</td><td>Starter: $10 per seat/month billed yearly ($120 a year), shown as 50% off $20</td><td>Standard: $28 per user/month billed monthly; yearly billing shown at 40% off</td></tr>
+<tr><td>Higher plans</td><td>Plus: $30 per seat/month billed yearly ($360 a year), shown as 50% off $60; Max: $37 per seat/month billed yearly, shown as 75% off $150 ("$450 today for 1 year. Then $1,800/year")</td><td>Premium: $88 per user/month billed monthly; Enterprise: custom pricing</td></tr>
+<tr><td>Credits a month</td><td>400, 2,000 or 5,000 per seat; timeline edits and exports use none</td><td>3, 180 or 600; voiceover by the minute, AI video by the second, every export charged</td></tr>
+<tr><td>Voices and cloning</td><td>ElevenLabs among its audio models; ElevenLabs voice cloning in 29 languages</td><td>300 standard voices on Free, 2,000+ on Premium, in 80+ languages; 1 clone on Standard, 3 on Premium</td></tr>
+<tr><td>Generative video</td><td>Seedance 2.6 (4K on Plus and Max), Kling 4.5, Google Veo 3.1 and more</td><td>Seedance 2.5, Veo 3.1, Kling 3 and more</td></tr>
+</table></div>
+<p class="small-note">Prices in US dollars as displayed on <a href="https://invideo.io/pricing/" rel="nofollow noopener" target="_blank">InVideo's pricing page</a> and <a href="https://fliki.ai/pricing" rel="nofollow noopener" target="_blank">Fliki's pricing page</a> on December 29, 2026, during their Christmas sales (InVideo: "Up to 75% off" on yearly plans; Fliki: 40% off yearly Standard and Premium). InVideo says its plans differ by region. Other details: each vendor's official product pages, Fliki's credits guide and InVideo's help center. Plans and limits change often: check them before you buy.</p>"""),
+ ("Which one for your job?", """<ul>
+<li><strong>A faceless YouTube video or Short from one idea:</strong> InVideo AI, which writes the script and builds the scenes from your prompt.</li>
+<li><strong>A narrated explainer from a script you already wrote:</strong> Fliki, which voices your text scene by scene, with a wide choice of voices.</li>
+<li><strong>The same video in many languages, or in your own voice:</strong> Fliki lists 80+ languages and voice cloning from Standard; InVideo offers ElevenLabs voice cloning in 29 languages.</li>
+<li><strong>Generated, cinematic scenes rather than stock footage:</strong> InVideo AI, with Seedance 2.6 in 4K on Plus and Max.</li>
+<li><strong>Testing before you pay:</strong> Fliki's free plan; for InVideo, see <a href="/blog/is-invideo-ai-free.html">is InVideo AI free?</a>.</li>
+</ul>"""),
+],
+"how_to_choose": """<p>Ask one question: <strong>does your video start from an idea, or from a script?</strong> If you have an idea and want the tool to write and build the video, start with InVideo AI. If you have the words, and the voice is what viewers will remember, start with Fliki. Make the same one-minute video in both before you pay, and count the credits it used: InVideo charges for generation but not for timeline edits or exports, while Fliki charges by duration and again at every export.</p>
+<p>Comparing more video tools? Our <a href="/best-invideo-ai-alternatives.html">best InVideo AI alternatives</a> guide includes Fliki, and our <a href="/best-ai-video-generators.html">best AI video generators</a> guide covers the wider field. Weighing InVideo against another faceless-video tool? Read <a href="/invideo-vs-pictory.html">InVideo AI vs Pictory</a>.</p>""",
+"faq": [
+ ("Is Fliki better than InVideo AI?", "Neither is better overall. InVideo AI suits videos built from a prompt, with generated scenes and editing by plain-language commands; Fliki suits narration-led videos made from your own text, with many voices and languages."),
+ ("Do InVideo AI and Fliki have free plans?", "Fliki's pricing page lists a Free plan with 3 credits a month, 720p exports, a watermark and no commercial rights. InVideo's pricing page lists only paid plans, although its FAQ says a cancelled account moves to a Free plan."),
+ ("Which is cheaper, InVideo AI or Fliki?", "On December 29, 2026, during both Christmas sales, InVideo's Starter was shown at $10 per seat a month billed yearly, and Fliki's Standard at $28 per user a month billed monthly, with 40% off yearly billing. They count credits differently, so compare what one of your videos costs in each."),
+ ("Can I clone my voice in InVideo AI or Fliki?", "Yes in both. Fliki lists 1 voice clone on Standard and 3 on Premium, from a 30-second sample. InVideo's ElevenLabs voice cloning page says a clone needs under two minutes of clean audio and works in 29 languages, without naming the plans."),
+],
+},
 {
 "slug": "best-ai-meeting-note-takers",
 "category": "Productivity",
