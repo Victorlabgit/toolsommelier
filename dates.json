@@ -214,6 +214,11 @@
   "modified": "2026-11-26",
   "published": "2026-11-26"
  },
+ "blog/is-fireflies-ai-safe": {
+  "hash": "db66f1d0cf00",
+  "modified": "2026-12-30",
+  "published": "2026-12-30"
+ },
  "blog/is-invideo-ai-free": {
   "hash": "a895f7275bdf",
   "modified": "2026-12-15",
@@ -485,6 +490,9 @@
  },
  "og:blog-is-fireflies-ai-free": {
   "sig": "cf9bb8c2ee"
+ },
+ "og:blog-is-fireflies-ai-safe": {
+  "sig": "15a0626173"
  },
  "og:blog-is-invideo-ai-free": {
   "sig": "36b435680f"

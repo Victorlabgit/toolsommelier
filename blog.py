@@ -21,6 +21,75 @@ Fields:
 
 POSTS = [
 {
+"slug": "is-fireflies-ai-safe",
+"title": "Is Fireflies.ai Safe? Security, Privacy and Compliance",
+"h1": "Is Fireflies.ai safe? What it secures, and the settings to change first",
+"description": "Is Fireflies.ai safe? Its pages list SOC 2 Type II, GDPR and no AI training on meetings, but recaps and share links start wide open. What to change first.",
+"date": "2026-12-30",
+"category": "Meetings",
+"read": 6,
+"guide": "best-ai-meeting-note-takers",
+"tools": ["Fireflies.ai", "tl;dv"],
+"answer": "<p>Fireflies.ai documents serious security: its help center lists SOC 2 Type II, ISO/IEC 42001 and GDPR compliance, AES-256 encryption at rest and TLS 1.2+ in transit, and Fireflies says your meetings are not used to train AI models. HIPAA is possible only on Enterprise, with Private Storage and a signed agreement. The real risk sits in the defaults: Fireflies starts out joining all your meetings, emailing recaps to everyone invited and letting anyone with the link open the notes, so change those first.</p>",
+"body": """
+<p>Is Fireflies.ai safe? It is what a client or an IT team asks the day Fred, the Fireflies notetaker, shows up in a call. This note follows Fireflies' security page, privacy policy and help center, read on December 30, 2026. It is a reading of official documents, not a security audit or legal advice.</p>
+
+<h2>What Fireflies' security pages say</h2>
+<p>Fireflies' help center lists three frameworks: SOC 2 Type II, "independently audited annually"; ISO/IEC 42001, an independent certification for responsible AI governance; and GDPR compliance. HIPAA and FERPA options come further down, and Fireflies says it is listed in the EU-U.S. Data Privacy Framework. The technical basics are there too:</p>
+<ul>
+<li><strong>Encryption:</strong> 256-bit AES for data at rest, from emails and calendar events to transcripts, and TLS 1.2+ for data in transit.</li>
+<li><strong>Location:</strong> by default, data is stored and processed in the United States, on AWS and Google Cloud.</li>
+<li><strong>Staff access:</strong> Fireflies says its teams cannot see your meeting content by default, and that any access needs your explicit permission, typically for support.</li>
+<li><strong>Testing:</strong> continuous automated scanning and a HackerOne-powered bug bounty program.</li>
+</ul>
+<p>Certificates describe how the vendor runs its systems, not who inside or outside your company can open a recording: that part lives in your settings.</p>
+
+<h2>Does Fireflies use your meetings to train AI?</h2>
+<p>No, according to Fireflies. Its privacy policy, last updated on September 28, 2026, says it does not use personal information for AI model training and contractually prohibits its vendors from doing so. It also describes a "Zero Data Retention policy" for meeting content: audio, video, transcripts and summaries are not stored by third-party vendors after processing, nor used to train internal or external models. And Fireflies says it does not sell meeting data, sharing it only with the subprocessors listed in its Trust Center.</p>
+<p>Two passages deserve a careful read. <strong>Voice:</strong> to tell speakers apart, Fireflies' service providers may extract "voice characteristics", which the policy says may count as biometric identifiers in some jurisdictions; Fireflies says this data is not used to identify anyone and never reaches its own servers. <strong>Marketing:</strong> the policy says identifiers such as names, email addresses and cookie IDs, and activity on its website, go to advertising partners, which some US state laws treat as a "sale" or "sharing". That concerns accounts and browsing, not meeting content, and you can opt out.</p>
+
+<h2>The defaults to change before your first call</h2>
+<p>Most Fireflies privacy surprises come from three settings, found under Settings, Recording &amp; Privacy (Personal tab), and in the Meeting Settings window of the Home page:</p>
+<ul>
+<li><strong>Auto-join.</strong> Fireflies is set to join all calendar meetings by default. Choose "Only meetings that I own", "Only meetings with teammates" or "Only when I invite fred@fireflies.ai", or turn off Auto-record meetings. Recording Rules can still make it join, so check them too.</li>
+<li><strong>Recap emails.</strong> The default is "Everyone on the invite", internal and external guests alike. "Only me and participants from my Fireflies team" or "Only me" keeps recaps in-house.</li>
+<li><strong>Meeting privacy.</strong> The default, "Teammates &amp; Anyone with Link", means a forwarded recap opens the meeting for whoever clicks. Participants, Teammates or Only Owner are tighter, and Fireflies offers to apply the new choice to the past meetings you hosted as well.</li>
+</ul>
+<p>Admins can set recap and privacy defaults for the whole workspace in the Team tab. Two more points. On the Free plan, accounts created since September 1, 2026 get 3 meeting transcriptions, and unlimited transcription only applies with auto-join on "All meetings with web-conf link" and recaps sent to "Everyone on the invite", the two widest settings. And on Enterprise, a Super Admin "bypasses all meeting privacy restrictions", including meetings marked Only Me.</p>
+
+<h2>Consent and compliance: what depends on your plan</h2>
+<p>Fireflies joins as a visible participant; on Zoom, a recording consent pop-up can keep it out if anyone declines. Where no such prompt appears, its help center warns that a visible notetaker and a chat message "alone may not meet consent laws", and offers two settings to switch on: an email to participants one hour before the meeting, with a link to decline, and a message pinned in the meeting chat. Anyone in the call can remove the notetaker from the participant list, and Fireflies says it will not rejoin unless the meeting restarts. With the desktop app, which records without a bot, consent signals are on by default; switch one off and informing people becomes your job. Platform setup is in <a href="/blog/how-to-use-fireflies-with-google-meet.html">how to use Fireflies.ai with Google Meet</a>.</p>
+<p>The stricter controls are paid, mostly on Enterprise:</p>
+<ul>
+<li><strong>GDPR paperwork:</strong> for Business and Enterprise customers, a data processing addendum makes Fireflies a processor that acts on your instructions.</li>
+<li><strong>HIPAA:</strong> Enterprise only, with Private Storage and a signed Business Associate Agreement; Fireflies says removing or downgrading any of the three disables it.</li>
+<li><strong>Retention:</strong> auto-delete after a period you choose, for everything or format by format, and "What Fireflies keeps", which can drop the audio once the transcript is made, are Enterprise features, like SSO and SCIM.</li>
+<li><strong>External sharing:</strong> password-protected links, with an optional expiry, are on Business and Enterprise.</li>
+<li><strong>Deletion:</strong> on any plan, closing your account deletes the related personal information within 30 days, per the privacy policy.</li>
+</ul>
+<p>Our <a href="/fireflies-pricing.html">Fireflies.ai pricing explained</a> lists what each plan includes.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Healthcare teams below Enterprise.</strong> Without Enterprise, Private Storage and a signed BAA, keep patient information out of Fireflies.</li>
+<li><strong>Teams that need data to stay in Europe.</strong> Fireflies stores and processes data in the US by default, and Private Storage keeps processing on its US servers. {{tool:tl;dv}}, based in Aachen, Germany, says in its privacy policy that data is primarily stored and processed in the EEA; read <a href="/blog/is-tldv-gdpr-compliant.html">is tl;dv GDPR compliant?</a> before you decide.</li>
+<li><strong>Free users who want tight sharing.</strong> Unlimited free transcription requires the widest auto-join and recap settings.</li>
+<li><strong>Employees who expect "Only me" to be absolute.</strong> On Enterprise, a Super Admin can open every meeting.</li>
+<li><strong>Anyone who wants to record quietly.</strong> Fireflies is built to be seen, and its help center says recording without consent can violate privacy laws.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>Fireflies is a reasonable pairing for teams that want documented certifications and a clear no-training commitment, on one condition: change auto-join, recap emails and meeting privacy before the first client call. In our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>, Fireflies is the pick for sales teams that live in their CRM; <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> compares it with its European rival. Current plans are on the {{tool:Fireflies.ai|official Fireflies site}}, and that <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> pairs each tool with the way you meet.</p>
+""",
+"faq": [
+ ("Is Fireflies.ai safe to use?", "Fireflies documents SOC 2 Type II, ISO/IEC 42001 and GDPR compliance, plus AES-256 encryption at rest and TLS 1.2+ in transit. In practice, safety depends on settings: by default it joins all calendar meetings, emails recaps to everyone invited and lets anyone with the link view the meeting."),
+ ("Does Fireflies.ai use my meetings to train AI?", "No, according to its privacy policy: Fireflies does not use personal information for AI model training, contractually prohibits its vendors from doing so, and applies a zero data retention policy to meeting content at third-party vendors."),
+ ("Is Fireflies.ai HIPAA compliant?", "Only on Enterprise. Fireflies says it is HIPAA-ready with Private Storage and a signed Business Associate Agreement, and that HIPAA compliance switches off if any of the three is removed or downgraded."),
+ ("Where does Fireflies store meeting data?", "By default in the United States, on AWS and Google Cloud, per its help center. Enterprise Private Storage keeps meeting data in dedicated storage or your own bucket, but processing still happens on Fireflies' US servers."),
+ ("How do I stop Fireflies from joining my meetings?", "Turn off Auto-record meetings in Settings, Recording & Privacy, or set auto-join to \"Only when I invite fred@fireflies.ai\". During a call, anyone can remove Fireflies from the participant list; Fireflies says it will not rejoin unless the meeting restarts."),
+],
+},
+{
 "slug": "grammarly-languages",
 "title": "Grammarly Languages: Which Ones and What Works in Each",
 "h1": "Grammarly languages: which ones it checks, and what works in each",
