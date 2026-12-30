@@ -19,6 +19,11 @@
   "modified": "2026-12-25",
   "published": "2026-12-25"
  },
+ "best-ai-help-desk-software": {
+  "hash": "179f9a5c7214",
+  "modified": "2026-12-30",
+  "published": "2026-12-30"
+ },
  "best-ai-meeting-note-takers": {
   "hash": "c6127140ed21",
   "modified": "2026-11-26",
@@ -370,6 +375,9 @@
  },
  "og:best-ai-grammar-checkers": {
   "sig": "c76d0ea5f3"
+ },
+ "og:best-ai-help-desk-software": {
+  "sig": "30a7a63c8a"
  },
  "og:best-ai-meeting-note-takers": {
   "sig": "6a960f7939"

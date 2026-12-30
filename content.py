@@ -2917,4 +2917,69 @@ ARTICLES = [
  ("How do AI clip makers count usage?", "Differently. OpusClip and Vizard charge 1 credit per minute of source video, Klap counts each clip it generates whatever the length of the source, and Submagic charges 8 credits per long video of up to 3 hours."),
 ],
 },
+{
+"slug": "best-ai-help-desk-software",
+"category": "Customer support",
+"checked": "2026-12-30",
+"title": "Best AI Help Desk Software (2026): 4 Picks Compared",
+"h1": "The best AI help desk software, paired to your support team",
+"description": "The best AI help desk software compared from official pages: Zendesk overall, Freshdesk for growing teams, Help Scout for small teams, Zoho Desk on a budget.",
+"read": 8,
+"intro": """<p>A help desk is where support work lives: every email, chat and message becomes a ticket that someone owns until it is solved. The AI part has grown fast. Each tool below now offers an AI agent that answers customers from your help content, and an assistant that drafts, summarizes or sorts for your team. Where they differ is how they bill that AI (per resolution, per session or in tokens), which plan it starts on, and whether there is a free way in.</p>
+<p>We built this guide from each vendor's official website, pricing page and product pages, checked on December 30, 2026. We did not run tests of our own, and we do not quote prices here because plans change often: check the official pages before you buy. If you only need a bot on your website rather than a full help desk, see our <a href="/best-ai-chatbots-for-customer-support.html">best AI chatbots for customer support</a>.</p>""",
+"verdict": """<ul>
+<li><strong>Best overall, for teams that want AI agents on every channel:</strong> Zendesk.</li>
+<li><strong>Best for growing teams that want an AI agent from the first plan:</strong> Freshdesk.</li>
+<li><strong>Best for small teams moving off a shared email inbox:</strong> Help Scout.</li>
+<li><strong>Best on a budget, or inside the Zoho suite:</strong> Zoho Desk.</li>
+</ul>""",
+"picks": [
+ {"tool": "Zendesk", "label": "Best overall", "best_for": "Support teams that want AI agents on messaging, email and voice, with room to grow", "free": "No free plan; a 14-day free trial, no credit card required (per Zendesk)",
+  "note": "A full-bodied classic that ages well with the team.",
+  "body": """Zendesk is the reference help desk, and its AI has grown around the ticket. Its pricing page splits the plans in two: Support, for teams that have "outgrown a shared inbox" and need email ticketing, and the Suite, which adds messaging and live chat, telephony, an AI knowledge base, Action Builder and AI Agents. Those AI agents answer on messaging, email and voice, work from your knowledge, policies and customer context, and act in other systems through APIs and MCP; Zendesk lists support for 80+ languages and built-in testing before you go live. The plan cards list AI Agents from Suite Team up, and the pricing FAQ says they are billed on "automated resolutions": requests the AI solves without a human, beyond your plan's allowance. For the team itself, Suite Professional adds Admin Copilot and AI writing tools, while Copilot, which suggests next steps, drafts replies and runs approved actions, is a paid add-on, included in Suite Enterprise + Copilot. The 14-day trial opens Suite Professional with Copilot. The trade-offs: per-agent plans, add-ons and resolution billing add up, and the full AI assistant is not in the base price.""",
+  "pros": ["AI agents on messaging, email and voice, with actions in other systems", "Mature ticketing, routing and reporting for growing teams", "14-day trial of Suite Professional with Copilot, no card"],
+  "cons": ["No free plan, and Copilot is a paid add-on below Enterprise", "AI agents billed per automated resolution beyond the allowance"]},
+ {"tool": "Freshdesk", "label": "Best for growing teams", "best_for": "Growing support teams that want an AI agent from the first plan", "free": "No free plan on its pricing page; a 14-day free trial of the Enterprise plan (per Freshdesk)",
+  "note": "Generous and easy-drinking, a house pour that scales.",
+  "body": """Freshdesk, from Freshworks, puts its AI agent on every plan: Growth, Pro and Enterprise all list Freddy AI Agent, with the first 500 sessions included. Its FAQ is clear that those 500 sessions are a one-time allowance per account; after that you buy session packs, and an email session counts as a 72-hour window from the customer's first message, whatever the number of replies. Freddy AI comes in three parts: AI Agents for self-service across chat, email and voice, Copilot for agent assistance, and Insights for trends and root causes. Copilot is a paid add-on on Pro and Enterprise, and Insights is listed on Enterprise. Pro also adds a multilingual help desk, custom dashboards and intelligent routing. Freshdesk says AI onboarding is included free, and it connects customer data to other AI tools through MCP. The trade-offs: once the first 500 sessions are used, the AI agent is metered, Copilot is not offered on Growth, and the trial runs on Enterprise, so check which features your plan keeps.""",
+  "pros": ["Freddy AI Agent listed on every plan, Growth included", "First 500 AI agent sessions included, once per account", "Free AI onboarding, per Freshdesk"],
+  "cons": ["AI agent sessions are paid packs after the first 500", "Copilot is a paid add-on, not offered on Growth"]},
+ {"tool": "Help Scout", "label": "Best for small teams", "best_for": "Small teams moving from a shared Gmail or Outlook inbox to real support", "free": "Yes: up to 5 users, 1 shared inbox and 25 contacts a month, without AI tools (per Help Scout)",
+  "note": "Light and approachable, the bottle you open on a Tuesday.",
+  "body": """Help Scout feels like email, which is the point: a shared inbox, a knowledge base and a Beacon widget for chat and help articles, built for teams that have outgrown Gmail. Its AI comes in two layers. In the inbox, AI Assist expands, shortens, edits or translates text from Standard up, while AI Drafts, replies drafted from past conversations and help content, and AI Summarize come with Plus and Pro. For customers, Envoy is an add-on billed per resolution, from Standard up: its built-in agent, Scout, answers on your website, in your app and by email from your help center, web pages and Google Docs, stays away from the topics you exclude and hands the rest to your team with the context. You can test it in private first, or connect Claude, ChatGPT or your own agent through the Help Scout MCP or API. Help Scout says it is SOC 2 Type 2 certified and "never trains AI with your data", and Pro includes HIPAA compliance and SSO. The trade-offs: the free plan has no AI and counts only 25 contacts a month, AI Drafts start on Plus, and phone support comes through integrations.""",
+  "pros": ["Free plan for up to 5 users", "Envoy's AI agent billed only per resolution", "Connects Claude, ChatGPT or your own agent through MCP or API"],
+  "cons": ["No AI tools on the free plan, and 25 contacts a month", "AI Drafts and summaries start on Plus"]},
+ {"tool": "Zoho Desk", "label": "Best on a budget", "best_for": "Budget-conscious teams, and businesses already running on Zoho apps", "free": "Yes: a free edition for 3 users with email ticketing, and a 15-day trial of paid plans without a card (per Zoho)",
+  "note": "Unpretentious and good value, the bistro bottle.",
+  "body": """Zoho Desk is the value pick, and its AI does not start on the top plan. The free edition gives 3 users email ticketing "forever", and the 15-day trial of a paid plan needs no credit card, falling back to the free plan when it ends. The paid editions climb step by step. Express already includes AI Agents, built on Zoho's own model or your own key, with pre-built agents and up to 30 million free tokens a month, plus generative AI through your own OpenAI key. Standard adds live chat, WhatsApp and other messaging apps, a knowledge base and Answer Bot, which replies to customers from your help articles. Professional adds Zia, Zoho's built-in AI, which summarizes ticket threads, reads their tone, drafts replies and fills in ticket fields, along with telephony and a help center in 40+ languages. Enterprise adds Guided Conversations and skill-based routing. Zoho says Zia's generative AI comes "at no additional cost", and its pricing page says it has no third-party trackers or ads and does not sell your data. The trade-offs: the free edition is email-only, with no AI, and on Express generative AI needs your own OpenAI key.""",
+  "pros": ["Free edition for 3 users, and a 15-day trial without a card", "AI Agents from the first paid plan, with free monthly tokens", "Zia's generative AI at no additional cost, per Zoho"],
+  "cons": ["The free edition is email-only, with no AI", "Zia's built-in AI starts on Professional"]},
+],
+"extra": [
+ ("Side by side", """<p>All four turn conversations into tickets; compare them on where the AI starts, what it costs to run and what you can try for free.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Built for</th><th>Free option</th><th>AI agent for customers</th><th>AI help for your team</th><th>How the AI agent is counted</th></tr>
+<tr><td>Zendesk</td><td>Teams that want AI on every channel</td><td>14-day trial, no card</td><td>AI Agents from Suite Team: messaging, email, voice</td><td>Copilot add-on, included in Suite Enterprise + Copilot</td><td>Per automated resolution beyond the plan allowance</td></tr>
+<tr><td>Freshdesk</td><td>Growing teams</td><td>14-day trial of Enterprise</td><td>Freddy AI Agent on every plan: chat, email, voice</td><td>Copilot add-on on Pro and Enterprise</td><td>First 500 sessions once, then session packs</td></tr>
+<tr><td>Help Scout</td><td>Small teams leaving a shared inbox</td><td>Free plan: 5 users, 25 contacts a month, no AI</td><td>Envoy add-on from Standard: website, in-app, email</td><td>AI Assist from Standard; AI Drafts and summaries on Plus and Pro</td><td>Per resolution</td></tr>
+<tr><td>Zoho Desk</td><td>Tight budgets and Zoho users</td><td>Free edition for 3 users; 15-day trial, no card</td><td>AI Agents from Express; Answer Bot from Standard</td><td>Zia built in on Professional and Enterprise</td><td>Up to 30 million free tokens a month, or your own key</td></tr>
+</table></div>
+<p class="small-note">Sources: each vendor's official pricing and product pages, checked on December 30, 2026. Plans and AI allowances change often: check them before you buy.</p>"""),
+ ("What an AI help desk will not do for you", """<p>An AI agent is only as good as the help content behind it: before you switch one on, update the ten articles that answer your most common questions, and decide which topics it must never handle. Then read how your vendor counts its work, because the units differ. Zendesk bills a resolution only when the AI solves a request without a human; Help Scout counts one only if the customer gets an AI answer and does not escalate, search the knowledge base, ask more questions or say they need more help; Freshdesk counts sessions, and Zoho Desk tokens. Keep a visible path to a person, review AI conversations every week in the first month, and check what each vendor does with your data before you connect real customer conversations.</p>"""),
+],
+"how_to_choose": """<ul>
+<li><strong>You run a growing support team across chat, email and phone?</strong> Zendesk.</li>
+<li><strong>You want an AI agent from the first plan, and to trial everything first?</strong> Freshdesk.</li>
+<li><strong>Your team still answers customers from a shared Gmail or Outlook inbox?</strong> Help Scout, starting on its free plan.</li>
+<li><strong>Every euro counts, or your business already runs on Zoho?</strong> Zoho Desk.</li>
+<li><strong>Test with your real questions.</strong> Load the same help articles into two trials, ask both AI agents your ten most common customer questions, and count how many answers you would send unchanged.</li>
+<li>If you only need a bot on your website, see our <a href="/best-ai-chatbots-for-customer-support.html">best AI chatbots for customer support</a>; to connect your help desk to the rest of your tools, see our <a href="/best-ai-automation-tools.html">best AI automation tools</a>.</li>
+</ul>""",
+"faq": [
+ ("What is the best AI help desk software?", "It depends on your team. Zendesk suits teams that want AI agents across messaging, email and voice; Freshdesk suits growing teams that want an AI agent on every plan; Help Scout suits small teams leaving a shared inbox; Zoho Desk suits tight budgets."),
+ ("Is there a free AI help desk?", "Help Scout has a free plan for up to 5 users and Zoho Desk a free edition for 3 users, but neither includes AI: Help Scout's free plan lists no AI tools, and Zoho's free edition covers email ticketing. Zendesk and Freshdesk offer 14-day free trials."),
+ ("How is AI billed in help desk software?", "Differently. Zendesk bills AI agents per automated resolution beyond the plan allowance, Help Scout bills Envoy per resolution, Freshdesk includes 500 AI agent sessions once and then sells packs, and Zoho Desk includes up to 30 million free tokens a month for AI agents."),
+ ("What is the difference between a help desk and an AI chatbot?", "A help desk manages every customer conversation as a ticket, across email, chat and other channels, for your whole team. An AI chatbot answers customers automatically; the four help desks here include one, and our guide to AI chatbots for customer support covers standalone bots."),
+],
+},
 ]

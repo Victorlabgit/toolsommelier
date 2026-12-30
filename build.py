@@ -151,6 +151,10 @@ LINKS = {
     "Vizard":      {"url": "https://vizard.ai", "aff": False},
     "Klap":        {"url": "https://klap.app", "aff": False},
     "Submagic":    {"url": "https://www.submagic.co", "aff": False},
+    "Zendesk":     {"url": "https://www.zendesk.com", "aff": False},
+    "Freshdesk":   {"url": "https://www.freshworks.com/freshdesk/", "aff": False},
+    "Help Scout":  {"url": "https://www.helpscout.com", "aff": False},
+    "Zoho Desk":   {"url": "https://www.zoho.com/desk/", "aff": False},
 }
 
 CATALOG = Catalog(ARTICLES, LINKS)

@@ -23,7 +23,8 @@ TOPIC = {"best-ai-transcription-software-for-interviews": "interviews", "best-ai
          "best-ai-website-builders": "AI websites",
          "best-invideo-ai-alternatives": "scripts and articles",
          "best-ai-grammar-checkers": "grammar checks",
-         "best-ai-clip-makers": "clipping any video"}
+         "best-ai-clip-makers": "clipping any video",
+         "best-ai-help-desk-software": "AI help desks"}
 
 ACCENTS = ["#b3203c", "#1f6650", "#d8952a", "#27508f", "#7b2f63", "#0f7680", "#c2502b", "#2a2230"]
 INK = "#22141a"
@@ -38,10 +39,11 @@ SCENE_AREA = {"voiceover": "voice", "edit": "voice", "listen": "voice", "present
 AREA_SCENE = {"voice": "voiceover", "video": "presenter", "meetings": "meetings", "writing": "writing", "work": "auto"}
 GUIDE_SCENE = {"best-ai-tools-for-podcasters": "edit", "best-ai-video-translation-tools": "translate", "best-ai-tools-for-youtube-creators": "faceless",
                "best-ai-transcription-software-for-interviews": "transcribe", "best-ai-chatbots-for-customer-support": "chat",
-               "best-ai-presentation-makers": "slides"}
+               "best-ai-presentation-makers": "slides", "best-ai-help-desk-software": "chat"}
 TOOL_SCENE = {"Descript": "edit", "Riverside": "edit", "Async": "edit", "Speechify": "listen", "InVideo AI": "faceless", "Pictory": "faceless",
               "Rask AI": "translate", "Sonix": "transcribe", "Happy Scribe": "transcribe", "Fin": "chat", "Tidio": "chat", "Chatbase": "chat",
-              "ChatBot": "chat", "Fliki": "faceless", "Gamma": "slides", "Plus AI": "slides", "Beautiful.ai": "slides", "Pitch": "slides"}
+              "ChatBot": "chat", "Fliki": "faceless", "Gamma": "slides", "Plus AI": "slides", "Beautiful.ai": "slides", "Pitch": "slides",
+              "Zendesk": "chat", "Freshdesk": "chat", "Help Scout": "chat", "Zoho Desk": "chat"}
 WAVE = [14, 26, 40, 22, 52, 66, 38, 58, 30, 46, 70, 54, 28, 42, 62, 36, 20, 48, 68, 44, 26, 56, 34, 18, 40, 60, 46, 24, 50, 32, 16, 38, 54, 28, 12]
 
 
