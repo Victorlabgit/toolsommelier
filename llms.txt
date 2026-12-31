@@ -7,6 +7,11 @@
 - [Réserver](https://toolsommelier.com/reserver)
 - [Devenir commercial](https://toolsommelier.com/commerciaux)
 
+## Conseils (en français)
+- [Et si une IA répondait au téléphone à votre place ?](https://toolsommelier.com/conseils/repondre-au-telephone-avec-une-ia): Une IA peut décrocher, renseigner vos clients et prendre un rendez-vous. Ce qu'elle fait, son prix pour dix appels par jour, et quand garder une personne.
+- [Et si personne n'écrivait plus les comptes rendus ?](https://toolsommelier.com/conseils/compte-rendu-de-reunion-automatique): Fathom, tl;dv et Fireflies écrivent le compte rendu pendant la visio. Ce que chaque version gratuite comprend vraiment, et laquelle prendre à quelques-uns.
+- [Arrêtez de recopier vos devis dans Excel](https://toolsommelier.com/conseils/ne-plus-recopier-les-devis): Un devis signé peut remplir votre tableau et préparer la facture tout seul. Les étapes avec Make, le piège de la version gratuite, et quand ne rien changer.
+
 ## Guides in English (independent comparisons of AI software)
 - [The best AI voice generators, paired to your project](https://toolsommelier.com/best-ai-voice-generators.html): ElevenLabs, Murf AI, Descript and Speechify compared: which AI voice generator fits voiceovers, podcasts, e-learning or listening to documents.
 - [The best AI video generators, paired to the video you need](https://toolsommelier.com/best-ai-video-generators.html): Synthesia, HeyGen, Runway and Descript compared: the right AI video tool for avatar videos, translation, creative clips or editing your own footage.

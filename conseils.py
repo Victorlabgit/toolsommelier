@@ -1,0 +1,162 @@
+"""Conseils : les articles en français de toolsommelier.com, pour les patrons de petites et moyennes entreprises.
+
+Ligne du 31/12/2026 (décision du propriétaire) : on écrit pour un patron de 1 à 249 salariés qui n'y connaît rien en IA.
+Un article = une tâche qui fait perdre du temps (téléphone, devis, relances, comptes rendus, plannings, mails, formation…),
+ce qu'un outil peut y faire, ce que ça coûte, comment s'y prendre, et quand garder une personne.
+Le plus récent va EN TÊTE de CONSEILS. Puis : python3 build.py
+
+Champs
+  slug         adresse : /conseils/<slug> (minuscules, tirets)
+  titre        le grand titre, une phrase qu'un patron pourrait dire
+  seo          balise title, les mots que les gens tapent d'abord, 60 caractères au plus
+  description  120 à 160 caractères
+  date         AAAA-MM-JJ
+  lecture      minutes de lecture
+  teinte       une clé de TEINTES (conseils_site.py), jamais deux fois de suite la même
+  gagne        facultatif : ("2,75 h", "la phrase d'exemple") ; seulement une réponse de l'IA du site (toolsommelier.com, « On perd du temps à… »), jamais un chiffre écrit à la main
+  bref         la réponse en deux ou trois phrases (HTML)
+  corps        HTML. {{outil:Nom}} ou {{outil:Nom|texte}} fait un lien vers l'outil (affilié quand il existe ; noms = clés de LINKS dans build.py)
+  faq          liste de (question, réponse), deux à quatre
+
+Règles : phrases courtes, « vous », aucun jargon. Prix et limites lus le jour même sur la page officielle, avec la date dans le texte.
+Jamais de test, d'avis, de client ou de chiffre inventé. Pas de décor de vin. Aucun nom de personne.
+"""
+
+CONSEILS = [
+{
+"slug": "repondre-au-telephone-avec-une-ia",
+"titre": "Et si une IA répondait au téléphone à votre place ?",
+"seo": "Répondre au téléphone avec une IA : le guide pour PME",
+"description": "Une IA peut décrocher, renseigner vos clients et prendre un rendez-vous. Ce qu'elle fait, son prix pour dix appels par jour, et quand garder une personne.",
+"date": "2026-12-31",
+"lecture": 4,
+"teinte": "reception",
+"gagne": ("2,75 h", "dix appels par jour pour les mêmes questions, cinq minutes à chaque fois"),
+"bref": "<p>Oui, pour les appels simples : vos horaires, vos prix, un rendez-vous, où en est mon dossier. Pour une réclamation ou un gros devis, gardez une personne.</p>",
+"corps": """
+<h2>Ce que l'IA sait faire au téléphone</h2>
+<p>{{outil:ElevenLabs|Reception}} est le standard par IA d'ElevenLabs. Nous avons lu sa page officielle le 31 décembre 2026. Elle annonce que l'IA peut :</p>
+<ul>
+<li>décrocher à toute heure, le week-end aussi ;</li>
+<li>répondre avec les informations de votre site : services, horaires, prix ;</li>
+<li>prendre un rendez-vous selon vos disponibilités ;</li>
+<li>noter un message et signaler une urgence ;</li>
+<li>passer l'appel à la bonne personne, selon des règles que vous écrivez avec vos mots.</li>
+</ul>
+<p>Vous choisissez quand elle intervient : à chaque appel, ou seulement si personne n'a décroché. Pour commencer, prenez la deuxième option.</p>
+
+<h2>Le prix pour dix appels par jour</h2>
+<p>Ces outils se paient à la minute, alors faites le compte avant de choisir. Dix appels de cinq minutes, 22 jours par mois, font 1 100 minutes.</p>
+<table><thead><tr><th>Offre</th><th>Minutes comprises</th><th>Prix par mois</th></tr></thead><tbody>
+<tr><td>Basic</td><td>75</td><td>29 $</td></tr>
+<tr><td>Plus</td><td>275</td><td>79 $</td></tr>
+<tr><td>Premium</td><td>1 000</td><td>199 $</td></tr></tbody></table>
+<p>Une minute en plus coûte 0,40 $. Si l'IA prend tous vos appels, l'offre Premium revient à 239 $ par mois. Si elle en prend la moitié, l'offre Plus revient à 189 $. La page annonce 14 jours d'essai gratuit : servez-vous-en pour mesurer vos vraies minutes.</p>
+
+<h2>Ce que vous y gagnez</h2>
+<p>Dix appels de cinq minutes prennent un peu plus de quatre heures par semaine. Notre IA estime qu'un tel standard peut en rendre 2,75, soit environ 5 500 € de travail par an. C'est une estimation : elle suppose que vos clients posent souvent les mêmes questions.</p>
+
+<h2>L'installer sans se tromper</h2>
+<ol>
+<li>Pendant une semaine, notez la question de chaque appel. Les dix plus fréquentes suffisent.</li>
+<li>Vérifiez que votre site y répond. L'outil lit vos pages : une erreur chez vous devient une erreur au téléphone.</li>
+<li>Gardez votre numéro et renvoyez les appels depuis les réglages de votre opérateur. Le numéro fourni est américain, et la page prévient qu'il y a une étape de plus hors des États-Unis.</li>
+<li>Commencez par les appels manqués. Élargissez quand vous êtes rassuré.</li>
+<li>Appelez-vous. Posez une question piège, demandez à parler à quelqu'un, raccrochez au milieu.</li>
+</ol>
+
+<h2>Quand garder une personne</h2>
+<p>Un client mécontent, un devis important, une urgence : l'IA doit passer la main tout de suite. Écrivez cette règle avant toutes les autres. Dites aussi dès le début de l'appel que c'est une IA qui répond : le règlement européen sur l'IA demande que les gens en soient informés.</p>
+""",
+"faq": [
+ ("Faut-il changer de numéro ?", "Non. Vous gardez le vôtre et vous renvoyez les appels vers l'outil, depuis les réglages de votre opérateur."),
+ ("Mes clients vont-ils raccrocher ?", "Certains, sans doute. Laissez-leur toujours le choix de parler à quelqu'un, et regardez pendant l'essai combien d'appels finissent sans réponse."),
+],
+},
+{
+"slug": "compte-rendu-de-reunion-automatique",
+"titre": "Et si personne n'écrivait plus les comptes rendus ?",
+"seo": "Compte rendu de réunion automatique : 3 outils comparés",
+"description": "Fathom, tl;dv et Fireflies écrivent le compte rendu pendant la visio. Ce que chaque version gratuite comprend vraiment, et laquelle prendre à quelques-uns.",
+"date": "2026-12-31",
+"lecture": 4,
+"teinte": "fathom",
+"gagne": ("2 h", "six réunions en visio par semaine, une demi-heure à écrire après chacune"),
+"bref": "<p>Un outil rejoint la visio, écoute, puis vous envoie le résumé. Pour commencer sans payer, Fathom est le plus généreux. Il ne vous reste qu'à relire.</p>",
+"corps": """
+<h2>Comment ça marche</h2>
+<p>Vous reliez l'outil à votre agenda. Il entre dans la réunion Zoom, Google Meet ou Teams comme un participant de plus, il enregistre et il écrit tout ce qui se dit. À la fin, vous recevez un résumé et le texte complet, où l'on peut chercher un mot.</p>
+
+<h2>Ce que les versions gratuites comprennent</h2>
+<p>Toutes s'appellent « gratuites », mais elles ne donnent pas la même chose. Voici ce qu'affichent les pages officielles, lues entre le 24 et le 31 décembre 2026.</p>
+<table><thead><tr><th>Outil</th><th>Gratuit</th><th>Payant à partir de</th></tr></thead><tbody>
+<tr><td>{{outil:Fathom}}</td><td>Enregistrements et textes illimités, résumé simple. Le résumé avancé et la liste des actions sont payants.</td><td>20 $ par mois et par personne</td></tr>
+<tr><td>{{outil:tl;dv}}</td><td>Le résumé de 10 réunions, 40 enregistrements par semaine, données gardées trois mois au plus.</td><td>29 € par mois et par personne</td></tr>
+<tr><td>{{outil:Fireflies.ai}}</td><td>3 réunions par défaut pour un compte ouvert depuis le 1er septembre 2026.</td><td>18 $ par mois et par personne</td></tr></tbody></table>
+<p>Les prix sont ceux d'un paiement au mois. Les trois outils comprennent le français.</p>
+
+<h2>Lequel prendre</h2>
+<ul>
+<li><b>Vous voulez essayer cette semaine :</b> Fathom. Rien à payer, pas de compteur.</li>
+<li><b>Vous vous réunissez aussi en salle ou sur un chantier :</b> tl;dv. Sa page annonce les enregistrements illimités depuis le téléphone.</li>
+<li><b>Vos échanges passent d'une langue à l'autre :</b> Fireflies, dont l'offre Business gère plusieurs langues dans la même réunion.</li>
+</ul>
+
+<h2>Trois règles avant d'enregistrer</h2>
+<ol>
+<li>Prévenez tout le monde au début, et arrêtez si quelqu'un refuse.</li>
+<li>Relisez avant d'envoyer. L'IA se trompe sur les noms propres, les chiffres et les sous-entendus.</li>
+<li>Réglez qui reçoit le résumé. Certains outils l'envoient à tous les invités, clients compris.</li>
+</ol>
+
+<h2>Quand écrire vous-même</h2>
+<p>Un entretien avec un salarié, une négociation, un sujet de santé : n'enregistrez pas. Trois lignes de votre main valent mieux qu'un texte complet que vous ne maîtrisez plus.</p>
+""",
+"faq": [
+ ("Faut-il installer quelque chose sur chaque ordinateur ?", "Non. Une seule personne relie l'outil à son agenda, et il rejoint les réunions tout seul."),
+ ("Peut-on enregistrer sans le dire ?", "Non. Prévenez toujours les participants, à l'oral et dans l'invitation. C'est leur voix et ce sont leurs données."),
+],
+},
+{
+"slug": "ne-plus-recopier-les-devis",
+"titre": "Arrêtez de recopier vos devis dans Excel",
+"seo": "Ne plus recopier ses devis dans Excel : la méthode",
+"description": "Un devis signé peut remplir votre tableau et préparer la facture tout seul. Les étapes avec Make, le piège de la version gratuite, et quand ne rien changer.",
+"date": "2026-12-31",
+"lecture": 4,
+"teinte": "make",
+"gagne": ("3,5 h", "les devis signés recopiés dans Excel puis dans le logiciel de factures, une heure par jour"),
+"bref": "<p>Le client signe, une ligne s'ajoute dans votre tableau et la facture se prépare. Un outil comme Make fait le lien entre vos logiciels, sans une ligne de code.</p>",
+"corps": """
+<h2>Ce qui se passe quand c'est automatique</h2>
+<p>Votre logiciel de devis prévient {{outil:Make}} qu'un devis vient d'être signé. Make ajoute la ligne dans Excel ou Google Sheets, crée la facture en brouillon et vous envoie un message. Personne n'a rien retapé, donc personne ne s'est trompé d'un zéro.</p>
+
+<h2>Cinq étapes</h2>
+<ol>
+<li>Cherchez le nom de votre logiciel de devis dans la liste des applications de Make. S'il n'y est pas, regardez chez {{outil:Zapier}}.</li>
+<li>Écrivez sur une feuille ce qui va où : le nom du client dans la colonne A, le montant dans la colonne D.</li>
+<li>Construisez le lien avec un seul devis, un faux.</li>
+<li>Pendant une semaine, laissez tourner et continuez à recopier. Comparez les deux tableaux chaque soir.</li>
+<li>Quand ils disent la même chose cinq jours de suite, arrêtez de recopier.</li>
+</ol>
+
+<h2>Le piège de la version gratuite</h2>
+<p>La page officielle de Make, lue le 31 décembre 2026, annonce 1 000 crédits gratuits par mois, avec deux automatisations actives. Chaque action coûte un crédit. Chaque vérification aussi, même quand il n'y a rien de nouveau.</p>
+<table><thead><tr><th>Réglage</th><th>Crédits par mois, sans un seul devis</th></tr></thead><tbody>
+<tr><td>Vérifier tous les quarts d'heure</td><td>2 880 : le gratuit ne suffit pas</td></tr>
+<tr><td>Vérifier toutes les heures</td><td>720</td></tr>
+<tr><td>Être prévenu à chaque signature</td><td>0</td></tr></tbody></table>
+<p>Choisissez donc le déclenchement instantané si votre logiciel le propose. Avec trois actions derrière, un devis coûte alors quatre crédits : le gratuit couvre environ 250 devis par mois. Au-delà, la première offre payante est affichée à 12 $ par mois.</p>
+
+<h2>Ce que vous y gagnez</h2>
+<p>Pour une heure de recopie par jour, notre IA estime le gain à 3,5 heures par semaine, soit environ 7 000 € de travail par an. Le reste du temps sert à vérifier et à traiter les cas à part.</p>
+
+<h2>Quand ne rien changer</h2>
+<p>Vous faites trois devis par semaine ? Recopiez-les, ce sera plus rapide que d'installer quoi que ce soit. Vous changez de logiciel cette année ? Attendez de l'avoir choisi. Et si chaque devis a une forme différente, commencez par faire un modèle.</p>
+""",
+"faq": [
+ ("Faut-il savoir programmer ?", "Non. On relie des cases à l'écran. Comptez une demi-journée la première fois, et gardez une feuille qui explique ce que fait chaque étape."),
+ ("Et si l'automatisation tombe en panne ?", "Make garde l'historique de chaque passage et signale les erreurs. Vérifiez votre tableau une fois par semaine, comme vous vérifiez votre banque."),
+],
+},
+]

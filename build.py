@@ -3,8 +3,9 @@
 
 Usage:  python3 build.py
 Since 31/12/2026 the home page of toolsommelier.com is the French site (AI diagnostic for small companies).
+  conseils.py   its articles, in French, one task at a time (newest first). This is where new articles go.
   neuf/   its pages and assets, made by the private repo toolsommelier-diagnostic (fabrique.py -> com/). Never edit by hand.
-  The English guides keep their addresses; their home moved from / to /en.
+  The English guides (content.py, blog.py) keep their addresses but get no new article; their home moved from / to /en.
 Edit LINKS below to swap official URLs for affiliate links: every page updates.
 Articles live in content.py.
 """
@@ -12,6 +13,8 @@ import datetime, html, json, pathlib, re, shutil
 
 from content import ARTICLES
 from blog import POSTS
+from conseils import CONSEILS
+import conseils_site
 from design import AREAS, CATEGORY_AREA, SCENE_AREA, Catalog, cta_text, scene, short_title
 
 SITE = "https://toolsommelier.com"
@@ -822,7 +825,14 @@ def main():
         content = content.replace('href="/"', 'href="/en"').replace('href="/#', 'href="/en#').replace(f'"name": "Home", "item": "{SITE}/"', f'"name": "Home", "item": "{SITE}/en"')
         (out / name).write_text(content, encoding="utf-8")
     # The French site: home, booking, example, legal pages
-    shutil.copytree(ROOT / "neuf", out, dirs_exist_ok=True)
+    shutil.copytree(ROOT / "neuf", out, dirs_exist_ok=True, ignore=shutil.ignore_patterns("modele-article.html"))
+    # Conseils: the French articles for small companies (conseils.py), in the new design
+    (out / "conseils").mkdir(exist_ok=True)
+    for name, content in conseils_site.pages(SITE, link).items():
+        (out / name).write_text(content, encoding="utf-8")
+    home = (out / "index.html").read_text(encoding="utf-8")
+    assert home.count("<!--CONSEILS-->") == 1
+    (out / "index.html").write_text(home.replace("<!--CONSEILS-->", conseils_site.accueil()), encoding="utf-8")
 
     def lm(u):
         if u.startswith("blog/") and u.endswith(".html"):
@@ -833,7 +843,7 @@ def main():
     content_urls = [f"{a['slug']}.html" for a in ARTICLES] + [f"blog/{p['slug']}.html" for p in POSTS]
     latest = max(lm(u) for u in content_urls)
     latest_post = max([lm(f"blog/{p['slug']}.html") for p in POSTS] or [latest])
-    urls = [("", None), ("exemple", None), ("commerciaux", None), ("en", latest)] + [(u, lm(u)) for u in content_urls[:len(ARTICLES)]] + [("blog/", latest_post)] + \
+    urls = [("", None), ("exemple", None), ("commerciaux", None), ("conseils/", max(c["date"] for c in CONSEILS))] + [(f"conseils/{c['slug']}", c["date"]) for c in CONSEILS] + [("en", latest)] + [(u, lm(u)) for u in content_urls[:len(ARTICLES)]] + [("blog/", latest_post)] + \
            [(u, lm(u)) for u in content_urls[len(ARTICLES):]] + [("which-ai-tool.html", None), ("about.html", None), ("disclosure.html", None)]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap += [f"<url><loc>{SITE}/{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in urls]
@@ -855,7 +865,7 @@ def main():
 
     # llms.txt: a plain map of the site for AI assistants and answer engines
     llms = [f"# Tool Sommelier", "", "> Diagnostic IA pour les entreprises françaises de 1 à 249 salariés. Une IA interroge les salariés 20 minutes, trouve les tâches à confier à un outil et écrit le plan. Prix fixe : 990 €, 2 900 € ou 5 900 € selon la taille.", "",
-            f"- [Le diagnostic, en français]({SITE}/)", f"- [Un exemple de plan]({SITE}/exemple)", f"- [Réserver]({SITE}/reserver)", f"- [Devenir commercial]({SITE}/commerciaux)", "",
+            f"- [Le diagnostic, en français]({SITE}/)", f"- [Un exemple de plan]({SITE}/exemple)", f"- [Réserver]({SITE}/reserver)", f"- [Devenir commercial]({SITE}/commerciaux)", "", "## Conseils (en français)"] + [f"- [{c['titre']}]({SITE}/conseils/{c['slug']}): {c['description']}" for c in CONSEILS] + ["",
             "## Guides in English (independent comparisons of AI software)"] + [f"- [{a['h1']}]({SITE}/{a['slug']}.html): {html.unescape(a['description'])}" for a in ARTICLES] + \
            ["", "## Journal (quick answers)"] + [f"- [{p['h1']}]({SITE}/blog/{p['slug']}.html): {html.unescape(p['description'])}"
                                                 for p in sorted(POSTS, key=lambda p: p["date"], reverse=True)] + \
