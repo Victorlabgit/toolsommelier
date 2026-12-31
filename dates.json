@@ -134,6 +134,11 @@
   "modified": "2026-12-17",
   "published": "2026-12-17"
  },
+ "blog/can-you-use-synthesia-commercially": {
+  "hash": "689f749d61d4",
+  "modified": "2026-12-31",
+  "published": "2026-12-31"
+ },
  "blog/does-fireflies-work-with-microsoft-teams": {
   "hash": "61dadd306645",
   "modified": "2026-12-04",
@@ -447,6 +452,9 @@
  },
  "og:blog-can-you-use-murf-ai-commercially": {
   "sig": "91f189b2e8"
+ },
+ "og:blog-can-you-use-synthesia-commercially": {
+  "sig": "db1cbd6af2"
  },
  "og:blog-does-fireflies-work-with-microsoft-teams": {
   "sig": "05a9047586"

@@ -55,6 +55,7 @@
 - [tl;dv pricing explained: which plan fits your calls?](https://toolsommelier.com/tldv-pricing.html): tl;dv pricing explained from its official page: Free, Pro, Business and Enterprise, per-seat prices, AI note and Ask AI limits, and which plan to pick.
 
 ## Journal (quick answers)
+- [Can you use Synthesia commercially? What its licence and terms allow](https://toolsommelier.com/blog/can-you-use-synthesia-commercially.html): Can you use Synthesia commercially? Yes, and you own your videos, but stock avatars are barred from paid ads and endorsements. What each avatar type allows.
 - [Is Fireflies.ai safe? What it secures, and the settings to change first](https://toolsommelier.com/blog/is-fireflies-ai-safe.html): Is Fireflies.ai safe? Its pages list SOC 2 Type II, GDPR and no AI training on meetings, but recaps and share links start wide open. What to change first.
 - [Grammarly languages: which ones it checks, and what works in each](https://toolsommelier.com/blog/grammarly-languages.html): Grammarly languages explained from its own pages: 24 beyond English on every plan, full suggestions in six, translation in 19, and what Free users get.
 - [How to make an audiobook with ElevenLabs, step by step](https://toolsommelier.com/blog/how-to-make-an-audiobook-with-elevenlabs.html): How to make an audiobook with ElevenLabs: upload an EPUB or PDF, cast the narrator and characters, fix pronunciations, review, then export or publish.

@@ -21,6 +21,53 @@ Fields:
 
 POSTS = [
 {
+"slug": "can-you-use-synthesia-commercially",
+"title": "Can You Use Synthesia Commercially? Rights and Limits",
+"h1": "Can you use Synthesia commercially? What its licence and terms allow",
+"description": "Can you use Synthesia commercially? Yes, and you own your videos, but stock avatars are barred from paid ads and endorsements. What each avatar type allows.",
+"date": "2026-12-31",
+"category": "Video",
+"read": 6,
+"guide": "best-ai-video-generators",
+"tools": ["Synthesia", "HeyGen"],
+"answer": "<p>Yes. Synthesia's customer terms say you own the videos you create (but not the stock avatars and media inside them), and its help center allows commercial uses such as training, product and FAQ videos on your website and organic posts on YouTube, TikTok or Instagram. The big limit: stock and synthetic avatars cannot appear in any paid promotion, from social ads to TV, and cannot endorse products or speak for a brand. A custom avatar of a consenting person lifts those licence limits.</p>",
+"body": """
+<p>Before you put a Synthesia avatar in a client video, a course or a product page, you want a clear answer: can you use Synthesia commercially? Synthesia answers in three places: its customer terms of service, a help center article on video licensing, and its content moderation guidelines. Here is what they say, read on December 31, 2026. We summarize Synthesia's own documents; this is not legal advice, and we did not run a test of our own for this article.</p>
+
+<h2>Who owns a Synthesia video?</h2>
+<p>You do, with one carve-out. Synthesia's customer terms define your "Output" as the videos, images, audio files and content created from your inputs, and state that the customer "will own all Customer Data, but excluding the components of the Services and Synthesia Content". Synthesia Content is what Synthesia makes generally available: stock avatars, images, audio clips and video templates. So the finished video and your script are yours, while a stock avatar inside it stays Synthesia's and comes with a licence. That licence is where the commercial rules live.</p>
+
+<h2>Stock avatars: where they can appear, and what they can say</h2>
+<p>Synthesia's video licensing article gives one list for stock and synthetic avatars and voices. Allowed: training, FAQ and product videos on your website, and sharing videos on YouTube, Facebook, Instagram, TikTok and other social media; in short, "any use that does not include paid promo". Not allowed: paid ads on Facebook, Instagram, YouTube, TikTok or Snapchat, paid programmatic advertising, paid TV ads, "any form of paid promotion", and TV broadcasting without permission. If a video breaks these rules, Synthesia says it may suspend your account, in most cases after asking you to remove or edit the video, and that a suspension can be appealed.</p>
+<p>A second set of rules covers the script. Synthesia's help center reserves stock avatars for content that is neutral in tone, fact-based and educational, "free from personal opinions, endorsements, or sensitive claims". A stock avatar cannot endorse products or services, deliver opinions or represent a particular organization, and a script may be refused if it covers medical, legal, financial, news or political information, gives advice, or refers to real people, companies or current events. Age-restricted products and services need a personal or studio avatar, and political opinions or campaign content need a custom avatar on an Enterprise plan. So product videos on your website are on the allowed list, but the script rules still apply: a neutral, factual walkthrough fits them; a stock avatar praising your product or speaking as your company does not.</p>
+
+<h2>Custom avatars: the licence follows your agreement</h2>
+<p>With a custom avatar, made specifically for you, Synthesia says the licensing restrictions above do not apply: you can use your videos "according to the agreement you've made with the person whose likeness you're using". That is the route for paid ads and for branded or opinion-based content. Two conditions remain. You must confirm that the person is over the applicable legal age and has given free, informed consent to the use of their voice or likeness, even if you already have an internal agreement with them. And custom avatar videos still go through Synthesia's content moderation. Our guide to <a href="/blog/synthesia-custom-avatar.html">creating a Synthesia custom avatar</a> covers the steps.</p>
+
+<h2>Watermark, AI labels and the EU AI Act</h2>
+<p>On the free Basic plan, Synthesia's pricing page says videos carry a Synthesia watermark; paid plans list no watermark. Separately, Synthesia adds an invisible watermark and C2PA Content Credentials to new Studio videos, dubbed videos and native Syren exports, and offers a visible "AI Generated" label on all plans (switching it on for a whole workspace is an admin action that requires Enterprise). That label matters for commercial work seen in Europe. Synthesia's help center explains that since August 2, 2026, Article 50 of the EU AI Act asks whoever publishes AI-generated video that could appear to show real people or events to disclose it visibly, and that a realistic AI presenter can fall under that rule even if the avatar is not a real, identifiable person. Synthesia calls this general guidance, not legal advice. One detail to check yourself: the same label article gives two opposite answers on whether videos made through the API or by dubbing get the label burned in at render time.</p>
+
+<h2>Limits, and who it is not for</h2>
+<ul>
+<li><strong>Advertisers with a stock avatar.</strong> Any paid promotion, from social ads to TV, is outside the stock avatar licence.</li>
+<li><strong>Brands that want a spokesperson.</strong> Stock avatars cannot endorse a product or represent your organization; plan for a custom avatar of a consenting person.</li>
+<li><strong>Sensitive subjects.</strong> Scripts on medical, legal, financial, news or political information may be refused with a stock avatar, and political campaigning or opinions point to a custom avatar on Enterprise.</li>
+<li><strong>Anyone using a likeness without consent.</strong> For a custom avatar, Synthesia requires you to confirm the person's age and free, informed consent.</li>
+<li><strong>Syren users.</strong> Videos made with Syren, Synthesia's AI video agent, follow a separate moderation policy, so read it before you publish.</li>
+</ul>
+
+<h2>Our pairing note</h2>
+<p>Synthesia is a sound pairing for commercial training, onboarding, product and FAQ videos published on your site or organic social channels, and you keep ownership of what you make. For paid advertising or a brand face, budget for a custom avatar and the consent that goes with it. To see where Synthesia sits among other avatar and AI video tools, read our <a href="/best-ai-video-generators.html">guide to the best AI video generators</a> and <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a>, and check each tool's own licence before you run ads. On the free plan? <a href="/blog/is-synthesia-free.html">Is Synthesia free?</a> explains what it includes, and <a href="/blog/can-you-use-invideo-ai-commercially.html">can you use InVideo AI commercially?</a> sets out a rival's rules. Current plans are on the {{tool:Synthesia|official Synthesia site}}, and that <a href="/best-ai-video-generators.html">AI video generator comparison</a> pairs each tool with the video you need.</p>
+""",
+"faq": [
+ ("Can I use Synthesia videos for commercial purposes?", "Yes. Synthesia's help center allows commercial uses such as training, FAQ and product videos on your website and organic posts on YouTube, TikTok and other social media. With stock or synthetic avatars, paid promotion of any kind, from social ads to TV, is not allowed."),
+ ("Do I own the videos I make with Synthesia?", "Yes, as the customer. Synthesia's customer terms say the customer owns all Customer Data, which includes the videos created from your inputs, excluding Synthesia Content such as stock avatars, images, audio clips and templates."),
+ ("Can I use a Synthesia stock avatar in an ad?", "Not in a paid one. Synthesia's licensing article rules out paid TV, Facebook, Instagram, YouTube, TikTok, Snapchat and programmatic ads, and any form of paid promotion, for stock and synthetic avatars. With a custom avatar, use follows your agreement with the person whose likeness it is."),
+ ("Does Synthesia's free plan allow commercial use?", "Synthesia's licensing article sets no separate rule for the free Basic plan, but its pricing page says Basic videos carry a Synthesia watermark, while paid plans list no watermark."),
+ ("Do I need to label Synthesia videos as AI-generated?", "In the EU, possibly. Synthesia's help center says that since August 2, 2026, Article 50 of the EU AI Act asks publishers to disclose AI video that could appear to show real people or events, and that a realistic AI presenter can be covered. Synthesia offers a visible AI label on all plans; check with your own counsel."),
+],
+},
+{
 "slug": "is-fireflies-ai-safe",
 "title": "Is Fireflies.ai Safe? Security, Privacy and Compliance",
 "h1": "Is Fireflies.ai safe? What it secures, and the settings to change first",
