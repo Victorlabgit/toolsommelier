@@ -1,4 +1,12 @@
-# The Tool Sommelier — fichier de reprise (mis à jour le 08/12/2026)
+# Tool Sommelier : fichier de reprise (mis à jour le 31/12/2026)
+
+> **Depuis le 31/12/2026**, toolsommelier.com vend un diagnostic IA aux petites et moyennes entreprises françaises. Le site est en français.
+> - Accueil, réservation, exemple, commerciaux, pages légales : dossier `neuf/`, copié du dépôt privé qui fabrique le site. Ne jamais le modifier ici.
+> - Articles : `conseils.py`, un par jour, le plus récent en tête, une tâche de petite entreprise à la fois. Mise en page : `conseils_site.py`. Adresse : `/conseils/<slug>`.
+> - Les pages anglaises ci-dessous restent en ligne, sans nouvel article. Leur accueil est passé de `/` à `/en`.
+> - Construire : `python3 build.py`.
+
+# Les pages anglaises (état du 08/12/2026)
 
 > Fichier public (dépôt et GitHub Pages) : aucun nom de personne, aucun mot de passe, jeton ou clé.
 
