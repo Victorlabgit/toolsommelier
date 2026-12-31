@@ -607,6 +607,9 @@
  "og:synthesia-vs-invideo": {
   "sig": "8d5de9ac19"
  },
+ "og:tldv-pricing": {
+  "sig": "d4f0ee2d74"
+ },
  "og:tldv-vs-fathom": {
   "sig": "c8e2c967aa"
  },
@@ -645,6 +648,11 @@
   "hash": "7f63c6384b54",
   "modified": "2026-12-17",
   "published": "2026-12-17"
+ },
+ "tldv-pricing": {
+  "hash": "f2b4e0b07e22",
+  "modified": "2026-12-31",
+  "published": "2026-12-31"
  },
  "tldv-vs-fathom": {
   "hash": "6ba1e4dba6c9",

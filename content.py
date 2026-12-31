@@ -2982,4 +2982,62 @@ ARTICLES = [
  ("What is the difference between a help desk and an AI chatbot?", "A help desk manages every customer conversation as a ticket, across email, chat and other channels, for your whole team. An AI chatbot answers customers automatically; the four help desks here include one, and our guide to AI chatbots for customer support covers standalone bots."),
 ],
 },
+{
+"slug": "tldv-pricing",
+"category": "Pricing",
+"checked": "2026-12-30",
+"title": "tl;dv Pricing Explained (2026): Every Plan Compared",
+"h1": "tl;dv pricing explained: which plan fits your calls?",
+"description": "tl;dv pricing explained from its official page: Free, Pro, Business and Enterprise, per-seat prices, AI note and Ask AI limits, and which plan to pick.",
+"read": 7,
+"intro": """<p>tl;dv pricing is per seat, with a detail that keeps the bill small: free and paid members can share the same workspace, and only the paid members are billed. Every plan lists unlimited members, viewers, transcriptions and storage. What the plan changes is how many meetings get AI notes, how many questions you can ask the AI, how many web recordings you can make each week, how long your data is kept and which integrations you get. This page lists every plan as tl;dv displayed it on its official pricing page on December 30, 2026, flags one contradiction on that page, then tells you which plan fits which kind of work.</p>
+<p>We copy prices and allowances from the official page and re-check them on the 1st of every month. We did not run tests of our own. Prices are in euros, per seat and per month, as the page displayed them from France with its "Monthly" and "Annual" toggles: check the page for the price in your own currency.</p>""",
+"verdict": """<ul>
+<li><strong>Trying an AI note taker:</strong> Free, with no credit card: AI notes on 10 meetings, data kept up to 3 months and 40 web recordings a week.</li>
+<li><strong>A freelancer, consultant or founder on many calls:</strong> Pro, the first plan with unlimited AI notes, recording downloads, 5,000 integrations through Zapier and CRM, API and MCP access for your own account.</li>
+<li><strong>A sales or customer team:</strong> Business, for playbooks and coaching, AI objection handling, call integrations, team-wide CRM and unlimited Ask AI across meetings.</li>
+<li><strong>A company that needs SSO, SCIM or privately hosted AI:</strong> Enterprise, priced on request after a demo.</li>
+</ul>""",
+"plans": {"tool": "tl;dv", "source": "https://tldv.io/app/pricing/",
+ "head": ["Plan", "Billed monthly", "Billed annually", "AI meeting notes", "What it lists"],
+ "rows": [
+  ["Free", "€0", "€0", "10 meetings", "\"No credit card required\"; unlimited members, recordings, viewers, transcriptions (100+ languages) and storage; limited AI credits; data kept up to 3 months; up to 5 uploaded files; 40 web recordings a week, unlimited on mobile; Ask AI limited (see note); recordings up to 3 hours"],
+  ["Pro", "€29 per seat/month", "€18 per seat/month", "Unlimited", "Unlimited AI credits; custom data retention; 2 meetings at the same time; unlimited uploads; 80 web recordings a week; unlimited Ask AI on a single meeting, 5 requests across meetings; recording downloads, high-quality transcription, language detection, multilingual meetings, a bot with your branding; scheduled AI reports, voiceprint, speaker analytics; 5,000 integrations through Zapier and CRM fields; CRM, API, webhooks and MCP server for your own account; email and chat support"],
+  ["Business", "€39 per seat/month", "€29 per seat/month", "Unlimited", "Marked \"Popular\" and \"No AI usage-based fees\"; everything in Pro, plus 3 meetings at the same time, 120 web recordings a week, unlimited Ask AI across meetings, playbooks and coaching, AI objection handling, call integrations, multiple teams, custom vocabulary (personal and team), CRM, API, webhooks and MCP server for the team, priority support"],
+  ["Enterprise", "\"Custom\"", "\"Custom\"", "Unlimited", "Everything in Business, plus a custom number of meetings at the same time, 500 web recordings a week, vocabulary and CRM, API, webhooks and MCP server for the whole organization, SCIM, SSO, privately hosted AI, organization admin, activity log, a dedicated manager and custom billing; demo and quote"],
+ ],
+ "note": "Prices are per seat and per month, in euros as displayed from France; the annual prices appear with the page's \"Annual\" toggle, which carries a badge of up to 40% off, and are billed annually. The page says paid plans can be tried before you commit, without showing how long the trial lasts, and that non-profits and NGOs can ask for a discount. On Free, the plan card lists 10 Ask AI requests while the comparison table lists 5 (details below)."},
+"picks": [],
+"extra": [
+ ("What a seat buys", """<p>On tl;dv, a seat is any member of your workspace, and the pricing page says free and paid members can coexist in the same workspace, with only the paid members billed. For a team, that means the people who record client calls and need unlimited AI notes can sit on Pro or Business, while colleagues who only need the free features can stay free members. Viewers are listed as unlimited on every plan.</p>
+<p>What a paid seat changes, beyond the AI limits below: Pro adds recording downloads, high-quality transcription with language detection and multilingual meetings, a bot with your branding, scheduled AI reports, voiceprint and speaker analytics, plus 5,000 integrations through Zapier and CRM fields. Business extends the CRM, API, webhooks and MCP server connections from your own account to the whole team, and adds the sales tools: playbooks and coaching, AI objection handling, call integrations and multiple teams. If you run a non-profit or an NGO, the page says you can ask for a discount.</p>"""),
+ ("What the Free plan includes, and one contradiction", """<p>The Free plan needs no credit card and keeps the core of tl;dv: unlimited members, recordings, viewers, transcriptions in 100+ languages and storage. The limits are on the AI and on time. AI meeting notes cover 10 meetings, AI credits are limited, data is kept for up to 3 months, you can upload up to 5 files, and web recordings are capped at 40 a week (recordings on mobile are unlimited on every plan). Free has no recording downloads, no language detection and no integrations: those start on Pro.</p>
+<p>One figure does not add up. On December 30, 2026, the Free plan card announced 10 meetings with AI notes and 10 Ask AI requests, while the comparison table further down the same page listed 10 meetings and 5 Ask AI requests, on a single meeting as across meetings. Until tl;dv aligns the two, plan on the lower figure. Our note on <a href="/blog/is-tldv-free.html">whether tl;dv is free</a> covers the free tier in more detail.</p>"""),
+ ("What AI notes, Ask AI and AI credits buy", """<p>tl;dv counts its AI in three ways on the pricing page. AI meeting notes: 10 meetings on Free, unlimited on every paid plan. AI credits: limited on Free, unlimited on Pro, Business and Enterprise. Ask AI, the assistant that answers questions about your calls: on a single meeting, limited on Free (see above) and unlimited on paid plans; across several meetings, 5 requests on Free and on Pro, unlimited on Business and Enterprise.</p>
+<p>So the step from Pro to Business is mostly about the team and about searching your whole meeting history: if you want one answer drawn from dozens of calls, Pro's 5 cross-meeting requests will not go far. The Business card also states "No AI usage-based fees".</p>"""),
+ ("Recording limits", """<ul>
+<li><strong>3 hours per recording, on every plan.</strong> The cap is the same from Free to Enterprise.</li>
+<li><strong>Meetings at the same time:</strong> not included on Free, 2 on Pro, 3 on Business, custom on Enterprise.</li>
+<li><strong>Web recordings a week:</strong> 40 on Free, 80 on Pro, 120 on Business and 500 on Enterprise; recordings on mobile are unlimited on every plan.</li>
+<li><strong>Uploads:</strong> up to 5 files on Free, unlimited on paid plans.</li>
+<li><strong>Data retention:</strong> up to 3 months on Free, custom on paid plans.</li>
+</ul>"""),
+ ("Which plan for which profile", """<ul>
+<li><strong>Curious, or a few calls a month:</strong> Free, with AI notes on 10 meetings. It keeps data for up to 3 months and has no downloads, so treat it as a tasting of the notes, not an archive.</li>
+<li><strong>Freelancer, consultant or founder on many calls:</strong> Pro. Billed annually it is the lowest paid price per seat, and it lifts the AI note cap and adds downloads, high-quality transcription, multilingual meetings and your own CRM, API and MCP connections.</li>
+<li><strong>Sales, success or support team:</strong> Business, for playbooks and coaching, AI objection handling, call integrations, multiple teams, team-wide CRM and unlimited Ask AI across meetings.</li>
+<li><strong>Teams that record several calls at once:</strong> count them first: 2 at the same time on Pro, 3 on Business, more only on Enterprise.</li>
+<li><strong>Regulated or large organizations:</strong> Enterprise, for SCIM, SSO, privately hosted AI, an organization admin and an activity log.</li>
+</ul>"""),
+ ("Is tl;dv worth the price?", """<p>For one person, the deciding line is AI notes: Free covers 10 meetings, Pro covers all of them, and annual billing brings Pro from €29 to €18 per seat a month on the page we read. For a team, the bill depends less on headcount than on who needs paid features, since free members can stay free. Business is worth it when you will use its team tools (coaching, objection handling, call integrations) or need to query many meetings at once; otherwise Pro does the job. Before you pay, compare with <a href="/fireflies-pricing.html">Fireflies.ai pricing explained</a> (Fireflies lists its prices in US dollars), the <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> pairing and our <a href="/best-tldv-alternatives.html">tl;dv alternatives</a>.</p>"""),
+],
+"how_to_choose": """<p>Start with who records: only the people who need paid features take a paid seat, the others can stay free members. Then count the meetings that need AI notes (more than 10 means Pro), check whether you need recordings kept beyond 3 months or downloaded (Pro), whether you record more than one meeting at a time (2 on Pro, 3 on Business) and whether you want to ask the AI across many meetings (Business). For setup, see <a href="/blog/how-to-use-tldv-with-google-meet.html">how to use tl;dv with Google Meet</a> and <a href="/blog/does-tldv-work-with-microsoft-teams.html">does tl;dv work with Microsoft Teams?</a>; to weigh it against a free rival, read <a href="/tldv-vs-fathom.html">tl;dv vs Fathom</a>. The wider field is in our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a>.</p>""",
+"faq": [
+ ("How much does tl;dv cost per month?", "On December 30, 2026, tl;dv's pricing page, viewed from France, showed Pro at €29 per seat a month billed monthly or €18 billed annually, and Business at €39 or €29. Free is €0, and Enterprise is priced on request."),
+ ("Is tl;dv free?", "Yes. The Free plan needs no credit card and lists unlimited members, viewers, transcriptions and storage, with AI notes on 10 meetings, limited AI credits, data kept up to 3 months, up to 5 uploads and 40 web recordings a week (unlimited on mobile)."),
+ ("How many Ask AI requests does tl;dv's free plan include?", "The pricing page contradicts itself: on December 30, 2026, the Free plan card said 10, while the comparison table said 5 on a single meeting and 5 across meetings. Plan on 5 until tl;dv aligns the two."),
+ ("Who counts as a seat on tl;dv?", "Any member of your workspace. The pricing page says free and paid members can be in the same workspace and that only paid members are billed."),
+ ("How long can tl;dv record a meeting?", "Up to 3 hours per recording, on every plan. Pro can record 2 meetings at the same time, Business 3, and Enterprise a custom number."),
+],
+},
 ]
