@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Réserver un diagnostic | Tool Sommelier</title>
+<script>window.SERVEUR="https://tool-sommelier.pages.dev"</script><script defer src="https://cloud.umami.is/script.js" data-website-id="ad65cc86-b768-4880-a7d9-c9a12f0486d1"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Choisissez votre taille, payez en ligne, envoyez le lien à vos équipes.">
+<link rel="canonical" href="https://toolsommelier.com/reserver">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tool Sommelier"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Réserver un diagnostic"><meta property="og:description" content="Choisissez votre taille, payez en ligne, envoyez le lien à vos équipes."><meta property="og:url" content="https://toolsommelier.com/reserver"><meta property="og:image" content="https://toolsommelier.com/site/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=funnel-display:400,500,600|funnel-sans:400,500,600&display=swap"><link rel="icon" href="/site/icone.svg?v=fe5d0251" type="image/svg+xml">
+<link rel="stylesheet" href="/site/commun.css?v=fe5d0251">
+<style>
+.deux{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,6vw,110px);align-items:start}
+form{display:grid;gap:20px}.paire{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+.recu{position:sticky;top:24px;border-radius:var(--rond);background:#000;color:#fff;padding:clamp(24px,3vw,46px)}.recu .pr{font:500 clamp(58px,8vw,118px)/.9 var(--titre);letter-spacing:-.055em;margin:16px 0 20px;white-space:nowrap}.recu ul{display:grid;gap:10px;border-top:1px solid #4a4a4a;padding-top:20px}.recu li{line-height:1.4}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:12px}legend{padding:0;margin-bottom:8px;font-weight:500}.choix{display:flex;gap:14px;align-items:center;padding:14px 18px;border:2px solid #c9c9c9;border-radius:14px}.choix:has(:checked){border-color:#000}.choix input{width:22px;height:22px;margin:0;accent-color:#000}
+.cherche{position:relative}.cherche ul{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 6px);background:#fff;border:2px solid #000;border-radius:14px;overflow:hidden}.cherche li{padding:12px 16px;cursor:pointer;line-height:1.3}.cherche li+li{border-top:1px solid var(--filet)}.cherche li[aria-selected=true],.cherche li:hover{background:#000;color:#fff}.cherche li small{display:block;font-size:15.5px;opacity:.75}
+@media(max-width:900px){.deux{grid-template-columns:minmax(0,1fr)}.recu{position:static;order:-1}}@media(max-width:560px){.paire{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="haut"><a class="marque" href="/"><svg width="30" height="30" viewBox="110 90 292 332" aria-hidden="true"><g stroke="currentColor" stroke-width="16"><line x1="170" y1="170" x2="256" y2="140"/><line x1="256" y1="140" x2="342" y2="170"/><line x1="170" y1="170" x2="256" y2="256"/><line x1="342" y1="170" x2="256" y2="256"/><line x1="256" y1="256" x2="170" y2="342"/><line x1="256" y1="256" x2="342" y2="342"/><line x1="170" y1="342" x2="256" y2="372"/><line x1="342" y1="342" x2="256" y2="372"/></g><g fill="#fff" stroke="currentColor" stroke-width="16"><circle cx="170" cy="170" r="24"/><circle cx="342" cy="170" r="24"/><circle cx="170" cy="342" r="24"/><circle cx="342" cy="342" r="24"/><circle cx="256" cy="140" r="18"/><circle cx="256" cy="372" r="18"/></g><circle cx="256" cy="256" r="38" fill="currentColor" stroke="currentColor" stroke-width="16"/></svg>Tool Sommelier</a></header>
+
+<main class="page"><h1 style="margin-bottom:clamp(28px,4vw,60px)">Réserver un diagnostic</h1><div class="deux">
+  <form id="f" novalidate>
+    <div class="cherche"><label class="champ"><span>Nom de l’entreprise</span><input name="societe" autocomplete="off" maxlength="120" required role="combobox" aria-expanded="false" aria-controls="liste" aria-autocomplete="list" placeholder="Tapez les premières lettres"></label><ul id="liste" role="listbox" aria-label="Entreprises trouvées" hidden></ul></div>
+    <label class="champ"><span>Adresse</span><input name="adresse" autocomplete="street-address" maxlength="200" required></label>
+    <div class="paire"><label class="champ"><span>Nombre de salariés</span><input name="taille" type="number" inputmode="numeric" min="1" max="249" value="24" required></label><label class="champ"><span>Votre activité</span><input name="activite" maxlength="120" placeholder="Menuiserie, transport, négoce…"></label></div>
+    <div class="paire"><label class="champ"><span>Votre nom</span><input name="contact" autocomplete="name" maxlength="100" required></label><label class="champ"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel" maxlength="40" required></label></div>
+    <label class="champ"><span>Mail</span><input name="email" type="email" autocomplete="email" maxlength="160" required></label>
+    <fieldset><legend>Règlement</legend><label class="choix"><input type="radio" name="reglement" value="carte" checked><span>Par carte, et on commence tout de suite</span></label><label class="choix"><input type="radio" name="reglement" value="virement"><span>Par virement, et on commence dès qu’il est reçu</span></label></fieldset>
+    <fieldset id="visite" hidden><legend>Comment avez-vous parlé à votre conseiller ?</legend><label class="choix"><input type="radio" name="visite" value="non" checked><span>À distance, au téléphone ou en visio</span></label><label class="choix"><input type="radio" name="visite" value="oui"><span>Il est venu me voir</span></label></fieldset>
+    <label class="coche"><input type="checkbox" name="accord"><span>J’accepte les <a href="/conditions" target="_blank">conditions de vente</a> et j’ai lu la page <a href="/confidentialite" target="_blank">confidentialité</a>.</span></label>
+    <p class="faute" id="faute" role="alert" hidden></p>
+    <button class="btn" id="go" type="submit">Continuer vers le paiement</button>
+    <p class="gris petit-t" id="agent" hidden></p>
+  </form>
+  <aside class="recu"><p id="qui"></p><p class="pr" id="prix"></p><ul><li id="places"></li><li>Le plan : quel outil, à quel prix, par quoi commencer</li><li id="qui-presente"></li><li>30 jours d’assistant, pour poser vos questions et installer les outils</li><li style="color:#b9b9b9;font-size:16px">TVA non applicable, article 293 B du CGI.</li></ul></aside>
+</div></main><footer class="bas"><a href="/">Accueil</a><a href="/exemple">Un exemple de plan</a><a href="/conditions">Conditions de vente</a><a href="/confidentialite">Confidentialité</a><a href="/mentions">Mentions légales</a><a href="mailto:contact@toolsommelier.com">contact@toolsommelier.com</a></footer>
+<script src="/site/commun.js?v=fe5d0251"></script>
+<script>
+{
+  const f = $("#f"), T = [[9, 990, 5, "1 à 9 salariés"], [49, 2900, 15, "10 à 49 salariés"], [249, 5900, 40, "50 à 249 salariés"]], q = new URLSearchParams(location.search);
+  let agent = q.get("a"); try { agent = agent ?? localStorage.getItem("agent"); } catch {}
+  const n = Math.round(+q.get("n")); if (n >= 1 && n <= 249) f.taille.value = n;
+  $("#qui-presente").textContent = "Une heure avec votre conseiller, pour lire le plan ensemble"; $("#qui-presente").hidden = !agent;
+  if (agent) { $("#agent").hidden = false; $("#agent").textContent = "Conseiller : " + agent.toUpperCase().slice(0, 20); }
+  const prix = () => { const v = Math.min(249, Math.max(1, Math.round(+f.taille.value) || 1)), [, p, e, nom] = T.find(t => v <= t[0]); $("#prix").textContent = euros(p); $("#qui").textContent = nom; $("#places").textContent = fr(`Jusqu'à ${e} entretiens de 20 minutes`); const pas = agent && v <= 5; $("#visite").hidden = !pas; const attend = pas && f.visite.value === "oui"; $("#go").textContent = attend ? "Réserver sans payer maintenant" : f.reglement.value === "carte" ? fr(`Payer ${euros(p)}`) : "Voir les coordonnées bancaires"; };
+  f.addEventListener("input", () => { $("#faute").hidden = true; prix(); }); prix();
+  // L'annuaire public des entreprises complète le nom, l'adresse et le SIREN. S'il ne répond pas, on remplit à la main.
+  let siren = "", trouves = [], choisi = -1, attente = 0, tour = 0; const liste = $("#liste"), champ = f.societe;
+  const fermer = () => { liste.hidden = true; champ.setAttribute("aria-expanded", "false"); champ.removeAttribute("aria-activedescendant"); choisi = -1; };
+  const prendre = i => { const x = trouves[i]; if (!x) return; champ.value = x.nom; f.adresse.value = x.adresse; siren = x.siren; fermer(); f.taille.focus(); f.taille.select(); };
+  const joli = t => String(t ?? "").toLowerCase().replace(/(^|[\s'(-])([a-zà-ÿ])/g, (_, a, b) => a + b.toUpperCase()).replace(/([\s-])(De|Du|Des|La|Le|Les|Et|En|Sur|Sous|Aux?|L'|D')(?=[\s-]|(?<=')[A-ZÀ-Ý])/g, (_, a, b) => a + b.toLowerCase());
+  champ.addEventListener("input", () => {
+    siren = ""; clearTimeout(attente); const q = champ.value.trim(); if (q.length < 3) { fermer(); return; }
+    attente = setTimeout(async () => {
+      const moi = ++tour; try {
+        const r = await fetch("https://recherche-entreprises.api.gouv.fr/search?per_page=5&etat_administratif=A&q=" + encodeURIComponent(q)); if (!r.ok || moi !== tour) return;
+        trouves = ((await r.json()).results ?? []).map(e => ({ nom: joli(e.nom_complet), siren: e.siren, adresse: joli(e.siege?.adresse), ville: joli(e.siege?.libelle_commune) })).filter(e => e.adresse);
+        if (!trouves.length || document.activeElement !== champ) { fermer(); return; }
+        liste.replaceChildren(...trouves.map((e, i) => el("li", { role: "option", id: "o" + i, "aria-selected": "false", onmousedown: x => { x.preventDefault(); prendre(i); } }, e.nom, el("small", {}, e.adresse)))); liste.hidden = false; champ.setAttribute("aria-expanded", "true");
+      } catch { fermer(); }
+    }, 260);
+  });
+  champ.addEventListener("keydown", e => { if (liste.hidden) return; if (e.key === "Escape") { fermer(); return; } if (e.key === "Enter" && choisi >= 0) { e.preventDefault(); prendre(choisi); return; } if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return; e.preventDefault(); choisi = (choisi + (e.key === "ArrowDown" ? 1 : -1) + trouves.length) % trouves.length; $$("li", liste).forEach((l, i) => l.setAttribute("aria-selected", i === choisi)); champ.setAttribute("aria-activedescendant", "o" + choisi); });
+  champ.addEventListener("blur", fermer);
+  f.addEventListener("submit", async e => {
+    e.preventDefault(); const faute = $("#faute"), vide = $$("input[required]", f).find(i => !i.value.trim()); faute.hidden = true;
+    if (vide) { faute.textContent = fr(`Il manque : ${vide.closest("label").querySelector("span").textContent.toLowerCase()}.`); faute.hidden = false; vide.focus(); return; }
+    $("#go").disabled = true;
+    try {
+      const r = await api("reserver", { societe: f.societe.value, taille: +f.taille.value, activite: f.activite.value, contact: f.contact.value, tel: f.tel.value, email: f.email.value, adresse: f.adresse.value, siren, reglement: f.reglement.value, visite: !$("#visite").hidden && f.visite.value === "oui", accord: f.accord.checked, agent });
+      try { localStorage.setItem("espace", r.espace); } catch {} location.href = r.payer ?? SERVEUR + r.espace;
+    } catch (x) { faute.textContent = x.message; faute.hidden = false; $("#go").disabled = false; }
+  });
+}
+</script>
+</body>
+</html>

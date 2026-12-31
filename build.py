@@ -2,10 +2,13 @@
 """Static site generator for The Tool Sommelier.
 
 Usage:  python3 build.py
+Since 31/12/2026 the home page of toolsommelier.com is the French site (AI diagnostic for small companies).
+  neuf/   its pages and assets, made by the private repo toolsommelier-diagnostic (fabrique.py -> com/). Never edit by hand.
+  The English guides keep their addresses; their home moved from / to /en.
 Edit LINKS below to swap official URLs for affiliate links: every page updates.
 Articles live in content.py.
 """
-import datetime, html, json, pathlib, re
+import datetime, html, json, pathlib, re, shutil
 
 from content import ARTICLES
 from blog import POSTS
@@ -812,8 +815,14 @@ def main():
         assert p["guide"] in GUIDES, f"unknown guide {p['guide']} in post {p['slug']}"
         pages[f"blog/{p['slug']}.html"] = render_post(p)
     (out / "blog").mkdir(exist_ok=True)
+    # The English section lives behind /en: its home, menu and breadcrumbs point there, article addresses do not move.
+    pages["en.html"] = pages.pop("index.html").replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{SITE}/en">').replace(f'<meta property="og:url" content="{SITE}/">', f'<meta property="og:url" content="{SITE}/en">')
+    del pages["404.html"]
     for name, content in pages.items():
+        content = content.replace('href="/"', 'href="/en"').replace('href="/#', 'href="/en#').replace(f'"name": "Home", "item": "{SITE}/"', f'"name": "Home", "item": "{SITE}/en"')
         (out / name).write_text(content, encoding="utf-8")
+    # The French site: home, booking, example, legal pages
+    shutil.copytree(ROOT / "neuf", out, dirs_exist_ok=True)
 
     def lm(u):
         if u.startswith("blog/") and u.endswith(".html"):
@@ -824,7 +833,7 @@ def main():
     content_urls = [f"{a['slug']}.html" for a in ARTICLES] + [f"blog/{p['slug']}.html" for p in POSTS]
     latest = max(lm(u) for u in content_urls)
     latest_post = max([lm(f"blog/{p['slug']}.html") for p in POSTS] or [latest])
-    urls = [("", latest)] + [(u, lm(u)) for u in content_urls[:len(ARTICLES)]] + [("blog/", latest_post)] + \
+    urls = [("", None), ("exemple", None), ("commerciaux", None), ("en", latest)] + [(u, lm(u)) for u in content_urls[:len(ARTICLES)]] + [("blog/", latest_post)] + \
            [(u, lm(u)) for u in content_urls[len(ARTICLES):]] + [("which-ai-tool.html", None), ("about.html", None), ("disclosure.html", None)]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap += [f"<url><loc>{SITE}/{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in urls]
@@ -845,8 +854,9 @@ def main():
         f"<language>en</language>{items}</channel></rss>", encoding="utf-8")
 
     # llms.txt: a plain map of the site for AI assistants and answer engines
-    llms = [f"# {NAME}", "", f"> {TAGLINE} Independent comparisons of AI software (voice, video, meetings, writing), organized by the job you need done.", "",
-            "## Guides"] + [f"- [{a['h1']}]({SITE}/{a['slug']}.html): {html.unescape(a['description'])}" for a in ARTICLES] + \
+    llms = [f"# Tool Sommelier", "", "> Diagnostic IA pour les entreprises françaises de 1 à 249 salariés. Une IA interroge les salariés 20 minutes, trouve les tâches à confier à un outil et écrit le plan. Prix fixe : 990 €, 2 900 € ou 5 900 € selon la taille.", "",
+            f"- [Le diagnostic, en français]({SITE}/)", f"- [Un exemple de plan]({SITE}/exemple)", f"- [Réserver]({SITE}/reserver)", f"- [Devenir commercial]({SITE}/commerciaux)", "",
+            "## Guides in English (independent comparisons of AI software)"] + [f"- [{a['h1']}]({SITE}/{a['slug']}.html): {html.unescape(a['description'])}" for a in ARTICLES] + \
            ["", "## Journal (quick answers)"] + [f"- [{p['h1']}]({SITE}/blog/{p['slug']}.html): {html.unescape(p['description'])}"
                                                 for p in sorted(POSTS, key=lambda p: p["date"], reverse=True)] + \
            ["", "## About", f"- [How we pick]({SITE}/about.html): our method", f"- [Affiliate disclosure]({SITE}/disclosure.html)"]

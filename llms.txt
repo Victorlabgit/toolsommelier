@@ -1,8 +1,13 @@
-# The Tool Sommelier
+# Tool Sommelier
 
-> The right AI tool, perfectly paired to your job. Independent comparisons of AI software (voice, video, meetings, writing), organized by the job you need done.
+> Diagnostic IA pour les entreprises françaises de 1 à 249 salariés. Une IA interroge les salariés 20 minutes, trouve les tâches à confier à un outil et écrit le plan. Prix fixe : 990 €, 2 900 € ou 5 900 € selon la taille.
 
-## Guides
+- [Le diagnostic, en français](https://toolsommelier.com/)
+- [Un exemple de plan](https://toolsommelier.com/exemple)
+- [Réserver](https://toolsommelier.com/reserver)
+- [Devenir commercial](https://toolsommelier.com/commerciaux)
+
+## Guides in English (independent comparisons of AI software)
 - [The best AI voice generators, paired to your project](https://toolsommelier.com/best-ai-voice-generators.html): ElevenLabs, Murf AI, Descript and Speechify compared: which AI voice generator fits voiceovers, podcasts, e-learning or listening to documents.
 - [The best AI video generators, paired to the video you need](https://toolsommelier.com/best-ai-video-generators.html): Synthesia, HeyGen, Runway and Descript compared: the right AI video tool for avatar videos, translation, creative clips or editing your own footage.
 - [Synthesia vs HeyGen: which AI avatar tool should you pick?](https://toolsommelier.com/synthesia-vs-heygen.html): Synthesia vs HeyGen compared on avatars, languages, translation, ease of use and target users, to help you pick the right AI avatar video tool.
