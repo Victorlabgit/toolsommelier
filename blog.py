@@ -832,7 +832,7 @@ POSTS = [
 <ul>
 <li><strong>Anyone hoping to publish for free.</strong> No commercial rights and no downloads on the free plan.</li>
 <li><strong>Radio and TV producers on a small budget.</strong> Broadcast rights sit with Enterprise.</li>
-<li><strong>Creators who want to clone their own voice self-serve.</strong> Murf reserves cloning for Enterprise API customers; {{tool:ElevenLabs}} offers it on paid self-serve plans, and its licensing rules are covered in <a href="/blog/can-you-use-elevenlabs-commercially.html">can you use ElevenLabs commercially?</a></li>
+<li><strong>Creators who want to clone their own voice self-serve.</strong> Murf Studio has no self-serve cloning (custom clones are an Enterprise add-on), and instant clones sit in the Murf API, its developer product; {{tool:ElevenLabs}} offers it on paid self-serve plans, and its licensing rules are covered in <a href="/blog/can-you-use-elevenlabs-commercially.html">can you use ElevenLabs commercially?</a></li>
 </ul>
 <p>For a side-by-side tasting, read <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf AI</a> or, for corporate training voices, <a href="/murf-vs-wellsaid.html">Murf vs WellSaid</a>. For the wider field, our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a> explains where Murf pairs best, and the <a href="/best-ai-voice-generators.html">AI voice generator comparison</a> helps you pick by project.</p>
 """,
@@ -915,19 +915,19 @@ POSTS = [
 "slug": "is-invideo-ai-free",
 "title": "Is InVideo AI Free? Free Plan, Limits and Watermark",
 "h1": "Is InVideo AI free? The free plan, its limits and the watermark",
-"description": "Is InVideo AI free? It has a free tier with a weekly limit and watermarked exports, but its pricing page shows paid plans only. What InVideo's help center says.",
+"description": "Is InVideo AI free? Its pricing page shows paid plans only, and its help center no longer describes the weekly free tier. What InVideo's pages say today.",
 "date": "2026-12-15",
 "category": "Video",
 "read": 5,
 "guide": "best-ai-video-generators",
 "tools": ["InVideo AI", "Pictory", "Synthesia"],
-"answer": "<p>Partly. InVideo AI still has a free tier with a weekly limit, according to its help center, and an InVideo help article says free videos carry an InVideo watermark. But its pricing page now lists only paid plans (Starter, Plus and Max), and InVideo says plans differ by region, so check what your account is offered before you plan a project around it.</p>",
+"answer": "<p>Not visibly any more. InVideo's pricing page lists only paid plans (Starter, Plus and Max, plus Team, Scale and Enterprise on its Business plans tab), and its help center, rewritten in late December 2026, no longer describes a free allowance. The pricing FAQ still says a cancelled account moves to the Free plan, and InVideo says plans differ by region, so check what your account is offered before you plan a project around it.</p>",
 "body": """
-<p>InVideo AI turns a prompt or a script into a finished video, so "is InVideo AI free?" is usually the first thing people ask before trying it. The honest answer in December 2026 is "yes, with limits, and less visibly than before". InVideo's help center still describes a free tier, while its pricing page only shows paid plans. Here is what InVideo's own pages say, and what that means for your first videos. We describe InVideo's published documentation; we did not run a test of our own for this article.</p>
+<p>InVideo AI turns a prompt or a script into a finished video, so "is InVideo AI free?" is usually the first thing people ask before trying it. The honest answer on January 1, 2027 is "not visibly any more". InVideo's help center, last updated on December 28, 2026, no longer describes a free tier, and its pricing page only shows paid plans. Here is what InVideo's own pages say, and what that means for your first videos. We describe InVideo's published documentation; we did not run a test of our own for this article.</p>
 
 <h2>Does InVideo AI have a free plan?</h2>
-<p>InVideo's billing documentation on plan limits still includes a Free tier: when a free account reaches its limit, the page says the "weekly limit" is reached and that you can wait for the next weekly reset or upgrade. So a free way in exists, measured week by week rather than in monthly credits.</p>
-<p>The pricing page tells a different story at first glance. It lists three paid plans, Starter, Plus and Max, each with a monthly credit allowance per seat, and no Free column. InVideo's help article "Can I use invideo AI for free?" now sends readers to the pricing page and says plans and prices differ by region. In practice: sign up on {{tool:InVideo AI}} and look at your account's usage page to see which allowance you actually have.</p>
+<p>Not on paper. Until late December 2026, InVideo's billing documentation on plan limits included a Free tier: when a free account reached its limit, the page said the "weekly limit" was reached and that you could wait for the next weekly reset or upgrade. The rewritten help center no longer lists plans and sends readers to the pricing page. The pricing page's FAQ still says that when a subscription ends, "your account will be downgraded to the Free plan", without describing that plan.</p>
+<p>The pricing page tells a different story at first glance. It lists three paid plans, Starter, Plus and Max, each with a monthly credit allowance per seat, and no Free column; a Business plans tab adds Team, Scale and Enterprise. InVideo's old help article "Can I use invideo AI for free?" now leads to a Plans page that sends readers to the pricing page and says plans differ by region. In practice: sign up on {{tool:InVideo AI}} and look at your account's usage page to see which allowance you actually have.</p>
 
 <h2>What the free tier included, per InVideo</h2>
 <p>An earlier version of that same InVideo help article set out the free plan in detail:</p>
@@ -944,32 +944,32 @@ POSTS = [
 <p>On every plan, InVideo separates actions that cost credits from those that do not:</p>
 <ul>
 <li><strong>Uses credits:</strong> generation, transcripts and paid stock media. Generative video models are priced per second of video.</li>
-<li><strong>Free of credits:</strong> edits on the timeline and exports. InVideo's plan-limits page says you can download all your generated content without paying any credit.</li>
+<li><strong>Free of credits:</strong> edits on the timeline and exports. InVideo's help center says exporting or downloading uses no credits.</li>
 <li><strong>No rollover:</strong> paid plan credits reset each billing cycle and unused credits do not carry over.</li>
 </ul>
 <p>That matters for planning: you can rework a draft as much as you like in the editor, but every new generation or remix draws from your allowance. Our step-by-step on <a href="/blog/how-to-make-a-video-with-invideo-ai.html">how to make a video with InVideo AI</a> shows where those credit costs appear before you spend them.</p>
 
 <h2>What the paid plans add</h2>
-<p>According to InVideo's pricing page, Starter, Plus and Max add a monthly pool of credits per seat, premium stock footage, storage and access to generative video models, with more models, more credits and guest seats as you move up to Plus and Max. InVideo's billing help also lists team plans and Enterprise. We do not quote prices because they change and differ by region; see the {{tool:InVideo AI|official InVideo pricing page}}.</p>
+<p>According to InVideo's pricing page, Starter, Plus and Max add a monthly pool of credits per seat, premium stock footage, storage and access to generative video models, with more models, more credits and guest seats as you move up to Plus and Max. Its Business plans tab adds Team, Scale and Enterprise for companies. We do not quote prices because they change and differ by region; see the {{tool:InVideo AI|official InVideo pricing page}}.</p>
 <p>On rights, InVideo's licensing page says you can use the videos you make, including commercially, under its terms of service. If the video is for a client or a monetized channel, check the terms for your plan and make sure the watermark is gone before publishing.</p>
 
 <h2>Limits, and who the free tier is not for</h2>
 <ul>
 <li><strong>Not for client or brand work.</strong> Watermarked exports, per InVideo, rule the free tier out for anything you deliver or sell.</li>
-<li><strong>Not for regular publishing.</strong> A weekly cap suits a few tests, not a daily Shorts schedule.</li>
+<li><strong>Not for regular publishing.</strong> Even when it was described, the free tier's weekly cap suited a few tests, not a daily Shorts schedule.</li>
 <li><strong>Not for heavy generative video.</strong> Generative clips are priced per second and use credits fast even on paid plans.</li>
 <li><strong>Not predictable across countries.</strong> InVideo says plans differ by region, so a colleague abroad may see a different offer.</li>
 </ul>
 <p>If you mostly repurpose existing scripts or blog posts, Pictory works from that starting point instead; our <a href="/invideo-vs-pictory.html">InVideo AI vs Pictory</a> comparison explains the difference. For presenter-led training videos, see <a href="/blog/is-synthesia-free.html">is Synthesia free?</a>, which covers {{tool:Synthesia}}'s free plan.</p>
 
 <h2>The sommelier's pairing</h2>
-<p>Treat InVideo's free tier as a tasting glass: enough to see how it turns your prompt into a draft and how the Magic Box edits feel, not enough to publish under your brand. Write a short script, generate one video, and only move to a paid plan once the drafts fit your style. To compare InVideo AI with Synthesia, HeyGen, Runway and Descript, read our guide to the <a href="/best-ai-video-generators.html">best AI video generators</a>; the <a href="/best-ai-video-generators.html">AI video generators guide</a> also links each tool's official pricing page.</p>
+<p>If your account is offered a free tier, treat it as a tasting glass: enough to see how it turns your prompt into a draft and how the Magic Box edits feel, not enough to publish under your brand. Write a short script, generate one video, and only move to a paid plan once the drafts fit your style. To compare InVideo AI with Synthesia, HeyGen, Runway and Descript, read our guide to the <a href="/best-ai-video-generators.html">best AI video generators</a>; the <a href="/best-ai-video-generators.html">AI video generators guide</a> also links each tool's official pricing page.</p>
 """,
 "faq": [
-("Is InVideo AI free to use?", "InVideo's help center still describes a free tier with a weekly limit, but its pricing page lists only paid plans and InVideo says plans differ by region. Sign up and check your account's usage page to see what you get."),
-("Does InVideo AI's free plan have a watermark?", "Yes. InVideo's help article says videos created and exported on the free plan carry an InVideo watermark and stock media watermarks, and that upgrading to a paid plan removes them."),
+("Is InVideo AI free to use?", "Not visibly. Its pricing page lists only paid plans, its help center no longer describes a free tier, and InVideo says plans differ by region. Sign up and check your account's usage page to see what you get."),
+("Does InVideo AI's free plan have a watermark?", "It did: an earlier InVideo help article said videos created and exported on the free plan carry an InVideo watermark and stock media watermarks, and that upgrading to a paid plan removes them. The pricing page's plan data lists \"no watermark\" among the paid plans' features."),
 ("Does exporting a video use InVideo credits?", "No. Per InVideo, exports, downloads and timeline edits use no credits. Generation, transcripts and paid stock media do."),
-("Do unused InVideo credits roll over?", "No. InVideo's plan-limits page says plan credits reset each billing cycle and unused credits do not roll over."),
+("Do unused InVideo credits roll over?", "No. InVideo's help center says plan credits reset every month and unused plan credits do not roll over."),
 ],
 },
 {
@@ -1335,7 +1335,7 @@ POSTS = [
 <p>An AI note taker hears everything said in a meeting: client names, prices, HR topics, sometimes health or personal details. So before a European team installs one, the question comes up fast: is tl;dv GDPR compliant? Here is what tl;dv's own security page, privacy policy and help center say, what they leave open, and what remains your job as the person pressing record. This is a reading of official documents, not legal advice.</p>
 
 <h2>What tl;dv says about GDPR</h2>
-<p>tl;dv's security page states plainly that it is "GDPR-compliant for all users", not only on paid plans. Its privacy policy names the data controller as Tldx Solutions GmbH, a company registered in Aachen, Germany, and lists the GDPR rights you can exercise: access, rectification, erasure, restriction, portability, objection and withdrawal of consent. The policy (version published on 9 September 2026) also states that the company does not carry out profiling, and that complaints can go to Germany's federal data protection authority.</p>
+<p>tl;dv's security page states plainly that it is "GDPR-compliant for all users", not only on paid plans. Its privacy policy names the data controller as Tldx Solutions GmbH, a company registered in Aachen, Germany, and lists the GDPR rights you can exercise: access, rectification, erasure, restriction, portability, objection and withdrawal of consent. The current policy (version published on December 22, 2026) says tl;dv uses "limited profiling for advertising", showing its ads to visitors of its website and to people who already know tl;dv, with no legal or similarly significant effect, and that you can object to it at any time. It also says tl;dv may add business details from sales tools (Common Room and Apollo) to your profile, without the content of your meetings. Complaints can go to Germany's federal data protection authority, the BfDI.</p>
 <p>A European company is not automatically a compliant one, but it does mean the vendor itself operates under the GDPR, which simplifies the conversation with your data protection officer compared with a vendor outside the EU.</p>
 
 <h2>Where your recordings are stored</h2>
@@ -1414,7 +1414,7 @@ POSTS = [
 <p>Keep your slides when the content is approved and must stay as it is (compliance, product specs, anything legal has signed off). Try Syren when the deck is a starting point and you care more about a watchable video than a faithful copy. Synthesia's pricing page lists Syren on the free Basic plan as a limited promotion of one video of up to 3 minutes, which is enough to compare the two results on a short deck.</p>
 
 <h2>Which plan do you need?</h2>
-<p>Synthesia's pricing page lists PowerPoint Import as a plan feature, and its comparison table marks it as included on Team and Enterprise. The page does not make it obvious for every smaller plan, so check the current table on the {{tool:Synthesia|official Synthesia pricing page}} before you count on it; we do not quote prices here. The free Basic plan gives 10 minutes of video per month, and its videos carry a Synthesia watermark. Our note on <a href="/blog/is-synthesia-free.html">whether Synthesia is free</a> covers the rest of the free plan.</p>
+<p>Synthesia's pricing page lists PowerPoint Import as a plan feature, and on January 1, 2027 its comparison table marked it as included on every plan, from the free Basic plan to Starter, Pro, Team and Enterprise. Plans change, so check the current table on the {{tool:Synthesia|official Synthesia pricing page}} before you count on it; we do not quote prices here. The free Basic plan gives 10 minutes of video per month, its videos carry a Synthesia watermark, and MP4 downloads start on Starter. Our note on <a href="/blog/is-synthesia-free.html">whether Synthesia is free</a> covers the rest of the free plan.</p>
 
 <h2>Who this is not for</h2>
 <ul>
@@ -1471,7 +1471,7 @@ POSTS = [
 <ul>
 <li><strong>Downloads and exports</strong> of your voiceovers, as above.</li>
 <li><strong>Commercial rights</strong> over the audio you generate.</li>
-<li><strong>Voice cloning.</strong> Murf's help center says voice cloning is currently available exclusively through the Murf API for Enterprise customers, via a request to its sales team. It is not a self-serve Studio feature.</li>
+<li><strong>Voice cloning.</strong> It is not part of the free Studio plan. Murf's pricing page lists custom voice clones as an Enterprise add-on in Studio, and instant voice clones on every plan of the Murf API, a separate developer product (1 on its free trial, 3 on pay as you go, 5 on Enterprise).</li>
 <li><strong>More generation time</strong> than the trial's 10 minutes.</li>
 </ul>
 <p>Murf's AI dubbing product has its own plans: its help center lists a Free Trial with 200 free credits, watermarked downloads and one project at a time, then a Pay-as-you-go plan with watermark-free downloads. Plans and prices change, so check the {{tool:Murf AI|official Murf pricing page}} before deciding; we do not quote prices here.</p>
@@ -1480,7 +1480,7 @@ POSTS = [
 <ul>
 <li><strong>Anyone who needs a finished file today.</strong> No downloads means no voiceover in your final video.</li>
 <li><strong>Hobbyists hoping for a forever-free tool.</strong> Murf's trial is a test drive; if you only need a few seconds of audio from time to time, a tool with a usable free plan may suit you better.</li>
-<li><strong>People who want to clone their own voice cheaply.</strong> On Murf, cloning sits with Enterprise API customers. ElevenLabs offers cloning on its paid self-serve plans, as explained in <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a>.</li>
+<li><strong>People who want to clone their own voice cheaply.</strong> On Murf, Studio clones are an Enterprise add-on, and instant clones come only through the developer API. ElevenLabs offers cloning on its paid self-serve plans, as explained in <a href="/blog/how-to-clone-your-voice-with-elevenlabs.html">how to clone your voice with ElevenLabs</a>.</li>
 </ul>
 
 <h2>How to get the most out of the trial</h2>
@@ -1491,7 +1491,7 @@ POSTS = [
 ("Is Murf AI free to use?", "Murf offers a free trial to every new account, with no credit card required. It includes all voices, 10 minutes of voice generation and 10 minutes of transcription, but no downloads."),
 ("Can I download audio on Murf's free trial?", "No. Murf's help center says the free trial does not support downloads and that downloading and exporting projects requires a paid plan. You can share a preview or an embed link instead."),
 ("Can I use Murf voices commercially without paying?", "Murf says all paid plans include commercial rights over Studio voiceovers. The free trial is not listed, and it cannot export audio, so commercial use starts with a paid plan."),
-("Does Murf's free trial include voice cloning?", "No. According to Murf's help center, voice cloning is currently available only through the Murf API for Enterprise customers, on request to its sales team."),
+("Does Murf's free trial include voice cloning?", "Not in Studio. Murf's pricing page lists custom voice clones as an Enterprise add-on in Studio; the separate Murf API lists 1 instant voice clone on its own free trial, for developers."),
 ],
 },
 {
@@ -1738,13 +1738,13 @@ POSTS = [
 "slug": "is-tldv-free",
 "title": "Is tl;dv Free? What the Free Plan Includes",
 "h1": "Is tl;dv free? What the free plan includes and where it stops",
-"description": "Is tl;dv free? Yes: unlimited recordings on Zoom, Meet and Teams, but AI notes, storage and integrations are capped. What you get and when to pay.",
+"description": "Is tl;dv free? Yes, on Zoom, Meet and Teams, but AI notes, web recordings, data retention and integrations are capped. What you get and when to pay.",
 "date": "2026-11-30",
 "category": "Meetings",
 "read": 5,
 "guide": "best-ai-meeting-note-takers",
 "tools": ["tl;dv", "Fireflies.ai", "Fathom"],
-"answer": "<p>Yes. tl;dv has a Free plan, priced at zero per seat, that records and transcribes an unlimited number of Zoom, Google Meet and Microsoft Teams calls, with video. The catches are elsewhere: according to tl;dv, full AI notes are limited to 10 meetings in total (not per month), recordings are kept for about 3 months, and integrations such as CRM sync need a paid plan.</p>",
+"answer": "<p>Yes. tl;dv has a Free plan, priced at zero per seat, that records and transcribes Zoom, Google Meet and Microsoft Teams calls, with video, up to 40 web recordings a week (unlimited on mobile). The catches: according to its pricing page, full AI notes are limited to 10 meetings, data is kept for up to 3 months, recordings cannot be downloaded, and integrations such as CRM sync need a paid plan.</p>",
 "body": """
 <p>tl;dv is an AI meeting recorder: it joins your calls, records video, writes a transcript and turns the conversation into notes you can search, clip and share. So is tl;dv free? Yes, and more generously than many rivals on recording, but the free plan is closer to a long tasting of the AI features than a full note-taking setup. Here is what it includes according to tl;dv's own pricing page and published plan details, where it stops, and who should upgrade.</p>
 
@@ -1752,12 +1752,12 @@ POSTS = [
 <p>tl;dv lists three self-serve plans on its pricing page: Free, Pro and Business, all priced per seat, with Enterprise on request for larger organizations. The Free plan costs nothing and is promoted as "forever free", so it is a lasting plan rather than a trial that expires after a week. Paid plans can be billed monthly or annually, with a lower monthly rate on annual billing. Prices change, so check the current figures on the {{tool:tl;dv|official tl;dv website}}.</p>
 
 <h2>What the free plan includes</h2>
-<p>Based on tl;dv's published plan details (checked against its pricing page in November 2026), the Free plan gives you:</p>
+<p>Based on tl;dv's pricing page (read in a browser on December 30, 2026, as it loads in JavaScript), the Free plan gives you:</p>
 <ul>
-<li><strong>Unlimited recordings and transcripts</strong> on Zoom, Google Meet and Microsoft Teams, including video, which several competing free plans do not offer.</li>
-<li><strong>Many languages.</strong> tl;dv's pages cite figures from 30+ to 100+ languages with automatic detection; the exact number depends on the page, so check if you need a rarer language.</li>
-<li><strong>AI notes on 10 meetings</strong>, a lifetime allowance rather than a monthly one.</li>
-<li><strong>10 "Ask tl;dv" questions</strong>, also lifetime, to query your meetings instead of rewatching them.</li>
+<li><strong>Recordings and transcripts</strong> on Zoom, Google Meet and Microsoft Teams, including video, which several competing free plans do not offer. The page lists unlimited recordings, but caps web recordings at 40 a week on Free (unlimited on mobile).</li>
+<li><strong>Many languages.</strong> The pricing page lists transcriptions in 100+ languages; automatic language detection and multilingual meetings start on Pro.</li>
+<li><strong>AI notes on 10 meetings.</strong> The page gives no period, so plan on 10 in total.</li>
+<li><strong>A few "Ask AI" questions</strong> to query your meetings instead of rewatching them. The page contradicts itself: the Free card says 10, the comparison table 5, and neither gives a period.</li>
 <li><strong>5 uploads</strong> of existing recordings.</li>
 <li><strong>A desktop app</strong> that records without a bot joining the call, handy when a visible bot would feel awkward.</li>
 </ul>
@@ -1766,7 +1766,7 @@ POSTS = [
 <p>The free plan records everything, but three limits shape how useful it is day to day:</p>
 <ul>
 <li><strong>AI notes run out.</strong> Ten meetings with full AI notes is enough to judge quality, not to cover a busy calendar. After that you still have recordings and transcripts, but not the summaries most people install a note taker for.</li>
-<li><strong>Short memory.</strong> Free recordings are kept for about three months, so the free plan is not an archive. Download or move anything you must keep.</li>
+<li><strong>Short memory.</strong> Data on the Free plan is kept for up to three months, and downloading recordings starts on Pro, so the free plan is not an archive.</li>
 <li><strong>No integrations.</strong> tl;dv's 5,000+ integrations, including CRM sync with tools like HubSpot and Salesforce, sit on paid plans. If you want notes flowing into your CRM automatically, budget for Pro or Business.</li>
 </ul>
 <p>As with every AI note taker, read the summary before you act on it. Action items and owners can be wrong when speakers are not clearly identified, a point tl;dv's own review content acknowledges.</p>
@@ -1776,12 +1776,12 @@ POSTS = [
 
 <h2>Who the free plan suits (and who it doesn't)</h2>
 <p>The free plan is a good pour for freelancers, students and small teams who mainly want a searchable video record of their calls, and for anyone testing whether tl;dv's notes are accurate on their own meetings and languages. It is less suited to sales teams that live in a CRM, heavy meeting schedules that need AI notes on every call, or anyone who needs recordings kept for longer than a few months.</p>
-<p>If tl;dv's free limits don't fit, compare it with {{tool:Fireflies.ai}}, which caps free storage instead and is strong on transcripts and integrations (see <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>), or with {{tool:Fathom}}, whose free AI summaries reset monthly. Our head-to-head <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> covers the trade-offs in detail, and the <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> places all of them side by side.</p>
-<p>A sensible approach: install the free plan, record a week of real meetings, use your 10 AI notes on the calls that matter most, and upgrade only if the notes earn their place. If they don't, our <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> will point you to a different vintage.</p>
+<p>If tl;dv's free limits don't fit, compare it with {{tool:Fireflies.ai}}, which caps free storage at 400 minutes, includes 3 transcriptions by default for accounts created since September 1, 2026, and is strong on transcripts and integrations (see <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>), or with {{tool:Fathom}}, whose free AI summaries reset monthly. Our head-to-head <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> covers the trade-offs in detail, and the <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> places all of them side by side.</p>
+<p>A sensible approach: install the free plan, record a week of real meetings, use your AI notes on the calls that matter most, and upgrade only if the notes earn their place. If they don't, our <a href="/best-ai-meeting-note-takers.html">AI note taker comparison</a> will point you to a different vintage.</p>
 """,
 "faq": [
-("Is tl;dv free forever?", "tl;dv describes its Free plan as forever free, with no time limit. The limits are on AI notes, Ask tl;dv questions, uploads and how long recordings are kept, not on how long you can use the plan."),
-("How many meetings can I record on tl;dv for free?", "Recording and transcription are unlimited on the Free plan, according to tl;dv. What is limited is AI notes: 10 meetings in total, not 10 per month."),
+("Is tl;dv free forever?", "tl;dv describes its Free plan as forever free, with no time limit. The limits are on AI notes, Ask AI questions, uploads, web recordings per week and how long data is kept, not on how long you can use the plan."),
+("How many meetings can I record on tl;dv for free?", "The pricing page lists unlimited recordings and transcriptions, but caps web recordings at 40 a week on the Free plan (unlimited on mobile). AI notes are limited to 10 meetings."),
 ("Does tl;dv's free plan work with Zoom, Google Meet and Teams?", "Yes. The Free plan records and transcribes calls on all three platforms, and the desktop app can record without a bot joining the meeting."),
 ("Does tl;dv's free plan include CRM integrations?", "No. Integrations, including CRM sync with tools such as HubSpot and Salesforce, require a paid plan. Pro covers personal integrations; Business adds team-wide field mapping."),
 ("How long does tl;dv keep free recordings?", "tl;dv states that recordings on the Free plan are kept for up to 3 months, so save anything you need for longer or upgrade to a paid plan."),
@@ -1877,7 +1877,7 @@ POSTS = [
 <p>The free plan is enough to learn the editor and see how the avatars look with your own script. It is not built for publishing, for three reasons:</p>
 <ul>
 <li><strong>Watermark.</strong> Synthesia states that videos on the Basic plan carry a Synthesia watermark. Removing the logo is listed as a paid-plan feature.</li>
-<li><strong>Downloads.</strong> On the pricing page, "Download your content" appears among the features the first paid tier adds, which means on the free plan you should expect to share by link rather than export an MP4 to upload elsewhere. If you need the file for YouTube, an LMS or a client, plan for a paid plan.</li>
+<li><strong>Downloads.</strong> On the pricing page, "Download your content" appears among the features the first paid tier adds, and on January 1, 2027 the comparison table showed MP4 downloads from Starter, not on Basic, so for Studio videos you should expect to share by link rather than export an MP4 to upload elsewhere. One exception: Synthesia's help center says Syren videos made on Basic can be downloaded and shared for their first 2 weeks, with the watermark. If you need the file for YouTube, an LMS or a client, plan for a paid plan.</li>
 <li><strong>Volume and length.</strong> A few minutes of video a month and a three-minute cap on Syren videos rule out longer courses or regular content.</li>
 </ul>
 <p>There are also no personal avatars on the free tier: creating an avatar of yourself starts on paid plans. On commercial use, Synthesia's FAQ says you own the videos you create and can use them for commercial projects, but the watermark and the lack of downloads make the free plan impractical for client or marketing work anyway.</p>
@@ -1948,19 +1948,19 @@ POSTS = [
 "slug": "is-fireflies-ai-free",
 "title": "Is Fireflies.ai Free? What the Free Plan Really Includes",
 "h1": "Is Fireflies.ai free? What the free plan really includes",
-"description": "Yes, Fireflies.ai has a free-forever plan with unlimited transcription. Here is what it includes, where the limits are, and when it is worth upgrading.",
+"description": "Yes, Fireflies.ai has a free-forever plan, but new accounts get 3 transcriptions by default. What it includes, where the limits are, and when to upgrade.",
 "date": "2026-11-26",
 "category": "Meetings",
 "read": 4,
 "guide": "best-ai-meeting-note-takers",
 "tools": ["Fireflies.ai", "Fathom", "tl;dv"],
-"answer": "<p>Yes. Fireflies.ai offers a free-forever plan, not a time-limited trial. It transcribes your Zoom, Google Meet and Teams calls without a cap on transcription, but storage, AI features and downloads are limited, so it suits occasional meetings better than daily use.</p>",
+"answer": "<p>Yes. Fireflies.ai offers a free-forever plan, not a time-limited trial. It transcribes your Zoom, Google Meet and Teams calls, but with a condition: since September 1, 2026, its help center says new accounts get 3 meeting transcriptions by default, and unlimited transcription only when the notetaker joins all meetings with a web-conference link and sends recaps to everyone on the invite. Storage, AI features and downloads are limited too, so it suits occasional meetings better than daily use.</p>",
 "body": """
 <p>Fireflies.ai is one of the best-known AI note takers: it joins your calls, records them, writes a transcript and summarizes what was said. The question most people ask before installing it is simple: do you have to pay? Here is what the free plan gives you, based on Fireflies' official pricing page at the time of writing.</p>
 
 <h2>What you get on the free plan</h2>
 <ul>
-<li><strong>Unlimited transcription</strong> of your meetings (the pricing page marks this with a footnote, so check the fine print for fair-use rules).</li>
+<li><strong>Transcription, with a condition.</strong> The pricing page says "Unlimited transcription*", and the asterisk matters: for accounts created since September 1, 2026, Fireflies' help center says the Free plan includes 3 meeting transcriptions by default. Unlimited transcription for shared bot meetings, the Chrome extension and the mobile app needs two settings: the notetaker auto-joins "All meetings with web-conf link", and recaps go to "Everyone on the invite".</li>
 <li><strong>Works where you meet:</strong> Zoom, Google Meet and Microsoft Teams, plus file uploads.</li>
 <li><strong>100+ languages</strong> for transcription.</li>
 <li><strong>Search and AskFred:</strong> you can search your meetings and ask Fireflies' AI assistant questions about them.</li>
@@ -1970,25 +1970,25 @@ POSTS = [
 <h2>Where the free plan stops</h2>
 <p>The limits are less about transcription and more about what you can keep and do afterwards:</p>
 <ul>
-<li><strong>Storage is capped.</strong> The free plan stores a limited number of meeting minutes in total (not per month), so older meetings eventually have to go. Paid plans raise or remove this cap.</li>
-<li><strong>AI summaries and AI credits are limited.</strong> You get a small allowance of AI credits for the advanced AI features.</li>
+<li><strong>Storage is capped.</strong> The free plan stores 400 minutes of meetings for the whole team, in total (not per month), so older meetings eventually have to go. Paid plans raise or remove this cap.</li>
+<li><strong>AI summaries and AI credits are limited.</strong> You get 20 one-time AI credits for the advanced AI features.</li>
 <li><strong>No video recording and no downloads</strong> of transcripts or recordings on the free tier.</li>
-<li><strong>Shorter recordings</strong> than on the higher plans.</li>
+<li><strong>Shorter recordings</strong> than on the higher plans: the notetaker stays up to 2 hours, against 3 on Business and 4 on Enterprise.</li>
 </ul>
 <p>Numbers change regularly, so check the pricing page on the official {{tool:Fireflies.ai|Fireflies website}} for the current storage and credit figures before you decide.</p>
 
 <h2>When the free plan is enough</h2>
-<p>If you have a handful of calls a week, mostly need a searchable transcript and don't need to download files, the free plan does the job. It is also a good way to see whether your team actually reads AI meeting notes before you pay for seats.</p>
+<p>If you have a handful of calls a week, mostly need a searchable transcript, don't need to download files and are happy for every attendee to receive the recap (the setting that unlocks unlimited transcription), the free plan does the job. It is also a good way to see whether your team actually reads AI meeting notes before you pay for seats.</p>
 
 <h2>When it is worth upgrading</h2>
 <p>Upgrade when you hit the storage cap, when you need the full AI summaries on every call, or when notes must flow into your CRM and project tools automatically. That last point is where Fireflies shines for sales and customer teams, which is why we pair it with them in our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a>.</p>
 
 <h2>Free alternatives worth a look</h2>
-<p>If the storage limit bothers you, two other note takers are known for generous free plans: {{tool:Fathom}}, often cited as the most generous free option for individuals, and {{tool:tl;dv}}, popular for recording and clipping Zoom and Google Meet calls. We compare all of them side by side in the <a href="/best-ai-meeting-note-takers.html">full guide</a>.</p>
+<p>If these limits bother you, two other note takers are known for generous free plans: {{tool:Fathom}}, often cited as the most generous free option for individuals, and {{tool:tl;dv}}, popular for recording and clipping Zoom and Google Meet calls. We compare all of them side by side in the <a href="/best-ai-meeting-note-takers.html">full guide</a>.</p>
 """,
 "faq": [
 ("Is Fireflies.ai free forever?", "Yes. Fireflies presents its free tier as a free-forever plan rather than a timed trial. You can keep using it without paying, within its limits."),
-("Does the Fireflies free plan limit transcription minutes?", "Fireflies advertises unlimited transcription on the free plan. The main limit is how many meeting minutes you can store in total."),
+("Does the Fireflies free plan limit transcription?", "It can. The pricing page says \"Unlimited transcription*\", but for accounts created since September 1, 2026, Fireflies' help center says the Free plan includes 3 meeting transcriptions by default, with unlimited ones only when the notetaker auto-joins all meetings with a web-conference link and sends recaps to everyone on the invite. Storage is also capped at 400 minutes for the team."),
 ("Can I download transcripts on the Fireflies free plan?", "No. According to Fireflies' pricing page, downloading transcripts and recordings requires a paid plan."),
 ("Which is better for free: Fireflies or Fathom?", "Fathom is often considered more generous for individuals on a free plan, while Fireflies is stronger when notes need to sync into CRMs and team tools on a paid plan."),
 ],

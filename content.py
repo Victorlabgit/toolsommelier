@@ -158,33 +158,33 @@ ARTICLES = [
 "intro": """<p>Fireflies.ai and Otter.ai are two of the most searched AI meeting assistants. Both join your Zoom, Google Meet and Microsoft Teams calls, transcribe them and send you a summary. On paper they look alike. In practice, they are built around different habits.</p>
 <p>Otter grew up as a live transcription app: you watch the transcript appear as people talk, on your laptop or your phone. Fireflies grew up as a meeting memory for teams: every call becomes searchable, and the notes flow into the tools your team already uses. That difference should drive your choice more than any feature list.</p>""",
 "verdict": """<p><strong>Choose Fireflies.ai</strong> if your meetings happen in several languages, or if notes need to land in a CRM, Slack or a project tool, with a searchable library of every call.</p>
-<p><strong>Choose Otter.ai</strong> if you want to follow a transcript live, record in-person conversations from your phone, and you mostly meet in English or one of the few languages Otter supports.</p>""",
+<p><strong>Choose Otter.ai</strong> if you want to follow a transcript live, record in-person conversations from your phone, and you mostly meet in English or one of the 25 languages Otter lists.</p>""",
 "picks": [
- {"tool": "Fireflies.ai", "label": "Pick for teams and languages", "best_for": "Teams that meet in several languages and live in their CRM", "free": "Yes, with limited storage",
+ {"tool": "Fireflies.ai", "label": "Pick for teams and languages", "best_for": "Teams that meet in several languages and live in their CRM", "free": "Yes, with limited storage and 3 transcriptions by default for new accounts",
   "note": "A well-connected blend that keeps every conversation in the cellar.",
   "body": "Fireflies records and transcribes your calls, then turns them into a searchable archive with AI summaries. Its official pricing page cites transcription in 100+ languages, and higher plans add a multi-language mode and conversation intelligence for sales and customer teams. Integrations are the other strength: notes can be pushed to CRMs, Slack and project tools automatically.",
   "pros": ["Transcription in 100+ languages, according to Fireflies", "Searchable library of all your calls", "Integrations with CRMs and team tools"],
   "cons": ["Free plan storage is capped, so older calls pile up fast", "Conversation intelligence is reserved for higher plans"]},
  {"tool": "Otter.ai", "label": "Pick for live transcription", "best_for": "Live transcripts, interviews, classes and in-person meetings", "free": "Yes, limited monthly minutes",
   "note": "A dependable classic, best served in the moment.",
-  "body": "Otter's signature is the live transcript: you can read, highlight and comment while the conversation happens. Its mobile apps for iOS and Android make it easy to record a lecture or an in-person interview. Otter's pricing page lists a short set of transcription languages (English, Spanish, French, German, Japanese and Chinese) and CRM connections to Salesforce and HubSpot on paid plans.",
+  "body": "Otter's signature is the live transcript: you can read, highlight and comment while the conversation happens. Its mobile apps for iOS and Android make it easy to record a lecture or an in-person interview. Otter's pricing page lists AI transcription in 25 languages, including English, Spanish, French, German, Portuguese, Italian, Japanese, Korean and Hindi, and CRM connections to Salesforce and HubSpot on paid plans.",
   "pros": ["Real-time transcript you can follow and annotate", "Mobile apps for in-person recording", "Simple to set up for individuals"],
-  "cons": ["Free plan caps minutes per month and per conversation", "Far fewer languages than Fireflies"]},
+  "cons": ["Free plan caps minutes per month and per conversation", "Fewer languages than Fireflies: 25 against 100+"]},
 ],
 "extra": [
  ("Side by side", """<div class="table-scroll"><table class="compare">
 <tr><th></th><th>Fireflies.ai</th><th>Otter.ai</th></tr>
 <tr><td>Zoom, Google Meet, Teams</td><td>Yes</td><td>Yes</td></tr>
-<tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>English, Spanish, French, German, Japanese, Chinese (per Otter)</td></tr>
-<tr><td>Live transcript during the call</td><td>Notes arrive after the call</td><td>Yes, a core feature</td></tr>
+<tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>25, including English, Spanish, French, German, Portuguese and Japanese (per Otter)</td></tr>
+<tr><td>Live transcript during the call</td><td>Real-time notes and live transcriptions, listed from the Free plan</td><td>Yes, a core feature</td></tr>
 <tr><td>Mobile recording in person</td><td>Available</td><td>Yes, iOS and Android apps</td></tr>
 <tr><td>CRM integrations</td><td>Yes, many integrations on paid plans</td><td>Salesforce and HubSpot on paid plans</td></tr>
-<tr><td>Free plan</td><td>Yes, storage capped</td><td>Yes, minutes capped</td></tr>
+<tr><td>Free plan</td><td>Yes: 400 minutes of storage per team, 3 transcriptions by default for accounts created since September 1, 2026</td><td>Yes: 300 minutes a month, 30 minutes per conversation</td></tr>
 </table></div>
 <p class="small-note">Sources: the official Fireflies.ai and Otter.ai pricing pages. Limits change often, so check them before you buy.</p>"""),
  ("Which one for your job?", """<ul>
 <li><strong>Sales calls that must end up in HubSpot or Salesforce:</strong> both can do it on paid plans; Fireflies goes further with conversation analytics.</li>
-<li><strong>International team, calls in Portuguese, Italian or Hindi:</strong> Fireflies, because Otter's language list is short.</li>
+<li><strong>International team, calls in a language Otter does not list:</strong> Fireflies, which cites 100+ languages against Otter's 25.</li>
 <li><strong>Students, journalists, researchers:</strong> Otter, for the live transcript and the phone app.</li>
 <li><strong>A solo user who just wants free notes:</strong> try both, and also look at Fathom in our <a href="/best-ai-meeting-note-takers.html">full note taker guide</a>.</li>
 </ul>"""),
@@ -193,8 +193,8 @@ ARTICLES = [
 <p>Comparing more than two tools? Our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> also covers Fathom and tl;dv.</p>""",
 "faq": [
  ("Is Fireflies better than Otter?", "Neither is better overall. Fireflies suits teams that need many languages, integrations and a searchable call library; Otter suits people who want a live transcript and mobile recording."),
- ("Does Otter support French or Spanish?", "Yes. Otter's pricing page lists English, Spanish, French, German, Japanese and Chinese for AI transcription. Fireflies covers many more languages."),
- ("Are Fireflies and Otter free?", "Both have free plans with limits: Fireflies caps storage, Otter caps monthly minutes and the length of each conversation."),
+ ("Does Otter support French or Spanish?", "Yes. Otter's pricing page lists 25 languages for AI transcription, including Spanish and French. Fireflies cites 100+."),
+ ("Are Fireflies and Otter free?", "Both have free plans with limits. Fireflies stores 400 minutes for the team and, for accounts created since September 1, 2026, includes 3 transcriptions by default; Otter's Basic plan gives 300 minutes a month, up to 30 minutes per conversation."),
  ("Can both join Zoom, Google Meet and Teams?", "Yes. Both can join meetings on the three main platforms automatically and send notes afterwards."),
 ],
 },
@@ -207,16 +207,16 @@ ARTICLES = [
 "description": "tl;dv vs Fireflies.ai compared on free plans, video recording, languages, CRM sync and clips, to help you choose the right AI meeting recorder for your team.",
 "read": 6,
 "intro": """<p>tl;dv and Fireflies.ai both record your Zoom, Google Meet and Microsoft Teams calls, transcribe them and write AI notes. Both have a free plan, both sync to CRMs. So which one should you install?</p>
-<p>The short version: tl;dv is built around <em>video</em> and sharing key moments, with a free plan that its makers describe as unlimited for recordings. Fireflies is built around <em>searchable transcripts</em> and integrations, with the widest language coverage of the two.</p>""",
+<p>The short version: tl;dv is built around <em>video</em> and sharing key moments, with a free plan that its makers describe as unlimited for recordings. Fireflies is built around <em>searchable transcripts</em> and integrations, with the longer list of connected tools.</p>""",
 "verdict": """<p><strong>Choose tl;dv</strong> if you want video recordings of your calls, clips of key moments to share with your team, and a generous free plan to start.</p>
 <p><strong>Choose Fireflies.ai</strong> if transcripts matter more than video, you meet in many languages, and you want notes pushed into lots of tools automatically.</p>""",
 "picks": [
  {"tool": "tl;dv", "label": "Pick for video and clips", "best_for": "Teams who share recordings and key moments", "free": "Yes, generous",
   "note": "Lively and sociable, made to be passed around the table.",
-  "body": "tl;dv joins your calls, records video and transcript, and lets you clip and share the moments that matter, such as a customer quote or a decision. Its site describes free unlimited recordings and transcriptions in 30+ languages, with paid plans adding deeper AI reports and CRM autofill for HubSpot, Salesforce and Pipedrive. It also offers a desktop app that records without a bot in the call.",
+  "body": "tl;dv joins your calls, records video and transcript, and lets you clip and share the moments that matter, such as a customer quote or a decision. Its pricing page, read on December 30, 2026, lists unlimited recordings and transcriptions in 100+ languages on the free plan, with AI notes on 10 meetings and 40 web recordings a week (unlimited on mobile); paid plans add deeper AI reports and CRM autofill for HubSpot, Salesforce and Pipedrive. It also offers a desktop app that records without a bot in the call.",
   "pros": ["Video recording and easy clips", "Free plan built for real use, not just a trial", "CRM autofill on paid plans"],
-  "cons": ["Fewer languages than Fireflies", "Advanced AI reports require a paid plan"]},
- {"tool": "Fireflies.ai", "label": "Pick for transcripts and integrations", "best_for": "Teams that search past calls and connect many tools", "free": "Yes, with limited storage",
+  "cons": ["Free plan: AI notes on 10 meetings, 40 web recordings a week", "Advanced AI reports require a paid plan"]},
+ {"tool": "Fireflies.ai", "label": "Pick for transcripts and integrations", "best_for": "Teams that search past calls and connect many tools", "free": "Yes, with limited storage and 3 transcriptions by default for new accounts",
   "note": "Rich and well-connected, with a long memory.",
   "body": "Fireflies makes every meeting searchable and sends notes to CRMs, Slack and project tools. Its pricing page cites transcription in 100+ languages, with a multi-language mode and conversation intelligence on higher plans. It is the stronger pick when your meetings span many languages or when a sales team wants analytics across calls.",
   "pros": ["100+ transcription languages, according to Fireflies", "Many integrations", "Conversation intelligence on higher plans"],
@@ -226,23 +226,23 @@ ARTICLES = [
  ("Side by side", """<div class="table-scroll"><table class="compare">
 <tr><th></th><th>tl;dv</th><th>Fireflies.ai</th></tr>
 <tr><td>Zoom, Google Meet, Teams</td><td>Yes</td><td>Yes</td></tr>
-<tr><td>Transcription languages</td><td>30+ (per tl;dv)</td><td>100+ (per Fireflies)</td></tr>
+<tr><td>Transcription languages</td><td>100+ (per tl;dv)</td><td>100+ (per Fireflies)</td></tr>
 <tr><td>Video recording and clips</td><td>Yes, a core feature</td><td>Video recording on plans that include it</td></tr>
 <tr><td>CRM sync</td><td>HubSpot, Salesforce, Pipedrive on paid plans</td><td>Yes, on paid plans</td></tr>
-<tr><td>Free plan</td><td>Yes, described as unlimited recordings</td><td>Yes, storage capped</td></tr>
+<tr><td>Free plan</td><td>Yes: unlimited recordings, 40 web recordings a week (unlimited on mobile), AI notes on 10 meetings</td><td>Yes: 400 minutes of storage per team, 3 transcriptions by default for accounts created since September 1, 2026</td></tr>
 </table></div>
-<p class="small-note">Sources: tl;dv's and Fireflies' official websites. Plans change often: check them before you buy.</p>"""),
+<p class="small-note">Sources: tl;dv's pricing page (read on December 30, 2026) and Fireflies' pricing page and help center (January 1, 2027). Plans change often: check them before you buy.</p>"""),
 ],
 "how_to_choose": """<ul>
 <li><strong>You share call snippets with product, marketing or leadership?</strong> tl;dv.</li>
-<li><strong>Your meetings run in many languages?</strong> Fireflies.</li>
+<li><strong>Several languages in the same call?</strong> Fireflies' Multi-language Mode starts on Business; tl;dv lists multilingual meetings from Pro. Both cite 100+ languages.</li>
 <li><strong>You want the most you can get for free?</strong> Start with tl;dv, then compare with Fathom in our <a href="/best-ai-meeting-note-takers.html">note taker guide</a>.</li>
 <li><strong>Sales team that wants analytics?</strong> Fireflies' higher plans, or tl;dv's sales plan: test both on real calls.</li>
 </ul>
 <p>Also deciding between Fireflies and Otter? Read <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a>.</p>""",
 "faq": [
- ("Is tl;dv really free?", "Yes. tl;dv has a free plan that it describes as including unlimited recordings and transcriptions; paid plans add advanced AI reports and integrations."),
- ("Which supports more languages, tl;dv or Fireflies?", "Fireflies cites 100+ transcription languages, while tl;dv cites 30+."),
+ ("Is tl;dv really free?", "Yes. tl;dv's free plan lists unlimited recordings and transcriptions, with AI notes on 10 meetings and 40 web recordings a week (unlimited on mobile); paid plans add advanced AI reports and integrations."),
+ ("Which supports more languages, tl;dv or Fireflies?", "Both pricing pages cite 100+ transcription languages. Fireflies' pricing FAQ adds that English is its primary language and that most others are in beta, so test yours before you commit."),
  ("Can tl;dv record without a bot joining the call?", "Yes. tl;dv offers a desktop app that records meetings without a bot appearing as a participant."),
 ],
 },
@@ -261,12 +261,12 @@ ARTICLES = [
 "picks": [
  {"tool": "ElevenLabs", "label": "Pick for realism", "best_for": "Creators who want the most natural voices, cloning and dubbing", "free": "Yes, monthly credits, no commercial licence",
   "note": "Full-bodied and expressive, with a long natural finish.",
-  "body": "ElevenLabs is widely seen as the benchmark for natural AI speech. Its pricing page lists a commercial licence, instant voice cloning and the Dubbing Studio from the first paid plan, with professional voice cloning on the plans above. Its comparison table shows more than 70 languages. The free plan is fine for testing but does not include a commercial licence.",
+  "body": "ElevenLabs is widely seen as the benchmark for natural AI speech. Its pricing page lists a commercial licence, instant voice cloning and the Dubbing Studio from the first paid plan, with professional voice cloning on the plans above. Its comparison table lists 90 languages on every plan. The free plan is fine for testing but does not include a commercial licence.",
   "pros": ["Very natural, emotional delivery", "Instant voice cloning from the first paid plan", "Dubbing into other languages"],
   "cons": ["Credits can run out fast on long projects", "No commercial licence on the free plan"]},
  {"tool": "Murf AI", "label": "Pick for teams and e-learning", "best_for": "Teams producing training, presentations and explainer voiceovers", "free": "Yes, limited",
   "note": "Clean and precise, made for the conference room.",
-  "body": "Murf is built as a voiceover studio: paste a script, pick one of its 200+ voices in 35+ languages (according to Murf), then adjust pitch, speed, pauses and pronunciation, and sync it with visuals. Murf's terms allow commercial use of the voices, and its paid plans include commercial rights. Voice cloning exists but sits on higher-tier plans.",
+  "body": "Murf is built as a voiceover studio: paste a script, pick one of its 200+ voices in 35+ languages (according to Murf), then adjust pitch, speed, pauses and pronunciation, and sync it with visuals. Murf's terms allow commercial use of the voices, and its paid plans include commercial rights, without broadcast rights, which are an Enterprise add-on. On cloning, Murf's pricing page lists custom voice clones as an Enterprise add-on in its Studio, and instant voice clones on every plan of the Murf API, its developer product (1 on the free trial, 3 on pay as you go, 5 on Enterprise).",
   "pros": ["Studio timeline to sync voice with slides and video", "Fine control over pronunciation and pauses", "Collaboration for teams"],
   "cons": ["Less expressive than ElevenLabs on emotional reads", "Voice cloning reserved for higher plans"]},
 ],
@@ -274,7 +274,7 @@ ARTICLES = [
  ("Side by side", """<div class="table-scroll"><table class="compare">
 <tr><th></th><th>ElevenLabs</th><th>Murf AI</th></tr>
 <tr><td>Main strength</td><td>Voice realism, cloning, dubbing</td><td>Voiceover workflow for teams</td></tr>
-<tr><td>Languages</td><td>70+ (per ElevenLabs' pricing page)</td><td>35+ (per Murf)</td></tr>
+<tr><td>Languages</td><td>90 (per ElevenLabs' pricing page, January 1, 2027)</td><td>35+ (per Murf)</td></tr>
 <tr><td>Voice cloning</td><td>Instant cloning from the first paid plan; professional cloning higher up</td><td>On higher-tier plans</td></tr>
 <tr><td>Commercial use</td><td>Paid plans only</td><td>Paid plans</td></tr>
 <tr><td>Sync with slides or video</td><td>Basic</td><td>Yes, a core feature</td></tr>
@@ -292,9 +292,9 @@ ARTICLES = [
 <p>Comparing more voice tools? Our <a href="/best-ai-voice-generators.html">guide to the best AI voice generators</a> also covers Descript and Speechify.</p>""",
 "faq": [
  ("Is ElevenLabs better than Murf?", "For pure voice realism and cloning, ElevenLabs is usually ahead. For producing synced voiceovers as a team, Murf's studio is more convenient."),
- ("Can I use ElevenLabs or Murf voices commercially?", "Yes, on paid plans. ElevenLabs' free plan does not include a commercial licence, and Murf includes commercial rights on its paid plans."),
- ("Which has more languages?", "ElevenLabs lists more than 70 languages on its pricing page; Murf lists 35+ on its website."),
- ("Can I clone my voice on Murf?", "Yes, but Murf's voice cloning is reserved for higher-tier plans. ElevenLabs offers instant voice cloning from its first paid plan."),
+ ("Can I use ElevenLabs or Murf voices commercially?", "Yes, on paid plans. ElevenLabs' free plan does not include a commercial licence, and Murf includes commercial rights on its paid plans, without broadcast rights."),
+ ("Which has more languages?", "ElevenLabs lists 90 languages on its pricing page; Murf lists 35+ on its website."),
+ ("Can I clone my voice on Murf?", "Not on Murf Studio's self-serve plans. Murf's pricing page lists custom voice clones as an Enterprise add-on in its Studio, and instant voice clones on every plan of the Murf API, its developer product (1 on the free trial, 3 on pay as you go, 5 on Enterprise). ElevenLabs offers Instant Voice Cloning from its first paid plan."),
 ],
 },
 # ---------------------------------------------------------------------------
@@ -310,23 +310,23 @@ ARTICLES = [
 "verdict": """<p><strong>Choose Fireflies.ai</strong> if your meetings run in many languages, if you also want to transcribe uploaded audio or video files, or if your team needs notes pushed into lots of tools and conversation analytics across calls.</p>
 <p><strong>Choose Fathom</strong> if you mostly meet in English or another major European language and want the most generous free plan for yourself, with unlimited recordings and the option to record without a bot in the call.</p>""",
 "picks": [
- {"tool": "Fireflies.ai", "label": "Pick for languages and integrations", "best_for": "Teams that meet in many languages and connect many tools", "free": "Yes, with limited storage",
+ {"tool": "Fireflies.ai", "label": "Pick for languages and integrations", "best_for": "Teams that meet in many languages and connect many tools", "free": "Yes, with limited storage and 3 transcriptions by default for new accounts",
   "note": "A well-travelled blend that pairs with almost anything.",
   "body": "Fireflies records and transcribes your calls and turns them into a searchable library with AI summaries and AskFred, its assistant for questions about past meetings. Its help center cites automatic detection of 100+ languages, a multi-language mode on the Business plan, and file uploads for existing audio and video. Paid plans add video capture and 100+ integrations; conversation intelligence and CRM autofill for HubSpot and Salesforce sit on the Business plan and above.",
   "pros": ["100+ transcription languages, according to Fireflies", "Upload existing recordings, not just live calls", "Wide integration library and team analytics on higher plans"],
   "cons": ["Free plan caps storage and AI credits", "Video recording and CRM autofill need a paid plan"]},
  {"tool": "Fathom", "label": "Pick for a generous free plan", "best_for": "Individuals and small teams who want great notes for free", "free": "Yes, unlimited recordings (per Fathom)",
   "note": "Clean and easy-drinking, generous with the pour.",
-  "body": "Fathom's help center says its free version includes unlimited storage and recordings, and its pricing page adds unlimited transcription, instant AI summaries, clips and search across calls. It captures full video, offers bot-free recording on Mac, and has an iOS app for in-person conversations. Per Fathom, it transcribes and summarizes natively in seven languages (English, Spanish, Dutch, French, Italian, German and Portuguese). Team plans add shared workspaces; the Business plan adds CRM field sync, deal view and coaching scorecards.",
+  "body": "Fathom's help center says its free version includes unlimited storage and recordings, and its pricing page adds unlimited transcription, instant AI summaries, clips and search across calls. It captures full video, offers bot-free recording on Mac, and has an iOS app for in-person conversations. Per Fathom's help center, it transcribes in 38 languages and translates the summary automatically when a call is in Spanish, Portuguese, German, French, Italian or Dutch. Team plans add shared workspaces; the Business plan adds CRM field sync, deal view and coaching scorecards.",
   "pros": ["Very generous free plan for individuals", "Bot-free recording option on Mac", "Video recording and clips included"],
-  "cons": ["Seven native transcription languages, far fewer than Fireflies", "CRM field sync reserved for the Business plan"]},
+  "cons": ["Transcripts in 38 languages, summaries translated automatically in seven", "CRM field sync reserved for the Business plan"]},
 ],
 "extra": [
  ("Side by side", """<div class="table-scroll"><table class="compare">
 <tr><th></th><th>Fireflies.ai</th><th>Fathom</th></tr>
 <tr><td>Zoom, Google Meet, Teams</td><td>Yes, plus Webex and others</td><td>Yes, plus Slack huddles</td></tr>
-<tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>7 native languages (per Fathom)</td></tr>
-<tr><td>Free plan</td><td>Yes, storage and AI credits capped</td><td>Yes, unlimited recordings and transcription (per Fathom)</td></tr>
+<tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>38 for transcripts; summaries translated automatically in 7 (per Fathom)</td></tr>
+<tr><td>Free plan</td><td>Yes: storage and AI credits capped; 3 transcriptions by default for accounts created since September 1, 2026</td><td>Yes, unlimited recordings and transcription (per Fathom)</td></tr>
 <tr><td>Video recording</td><td>On paid plans</td><td>Yes, including the free plan</td></tr>
 <tr><td>Record without a bot</td><td>Chrome extension</td><td>Desktop app on Mac</td></tr>
 <tr><td>Upload existing audio or video files</td><td>Yes</td><td>Not offered</td></tr>
@@ -335,7 +335,7 @@ ARTICLES = [
 <p class="small-note">Sources: Fireflies' help center and pricing guides, Fathom's pricing page and help center. Plans change often: check them before you buy.</p>"""),
  ("Which one for your job?", """<ul>
 <li><strong>Freelancer or consultant who wants free notes on every call:</strong> Fathom.</li>
-<li><strong>International team with calls in Hindi, Japanese or Arabic:</strong> Fireflies, because Fathom's native language list is short.</li>
+<li><strong>International team that wants summaries in Hindi, Japanese or Arabic:</strong> Fireflies. Fathom transcribes those languages, but translates summaries automatically only for Spanish, Portuguese, German, French, Italian and Dutch.</li>
 <li><strong>Podcasts, interviews or recordings you already have:</strong> Fireflies, which accepts file uploads.</li>
 <li><strong>Sales team that wants CRM updates and coaching:</strong> both put this on their Business plan, so trial both on real deals.</li>
 </ul>"""),
@@ -344,7 +344,7 @@ ARTICLES = [
 <p>Comparing more than two tools? Our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> also covers Otter and tl;dv. Weighing Fireflies against another rival? Read <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a>.</p>""",
 "faq": [
  ("Is Fathom really free?", "Yes. Fathom's help center says its free version includes unlimited storage and recordings, and its pricing page lists unlimited transcription and AI summaries. Team features and CRM sync require a paid plan."),
- ("Which supports more languages, Fireflies or Fathom?", "Fireflies, by a wide margin: it cites automatic detection of 100+ languages, while Fathom lists seven native transcription languages."),
+ ("Which supports more languages, Fireflies or Fathom?", "Fireflies, by a wide margin: it cites automatic detection of 100+ languages, while Fathom's help center lists transcripts in 38 languages, with summaries translated automatically in seven."),
  ("Can Fathom or Fireflies record without a bot joining the call?", "Both offer an option. Fathom records without a bot through its Mac desktop app, and Fireflies through its Chrome extension."),
  ("Do Fireflies and Fathom sync with HubSpot and Salesforce?", "Yes. Both reserve automatic CRM updates for HubSpot and Salesforce to their Business plans and above."),
 ],
@@ -430,7 +430,7 @@ ARTICLES = [
 <tr><th></th><th>ElevenLabs</th><th>Speechify</th></tr>
 <tr><td>Main use</td><td>Creating voiceovers, cloning, dubbing</td><td>Listening to text you want to read</td></tr>
 <tr><td>Free plan</td><td>Yes, monthly credits, no commercial licence</td><td>Yes, 10 basic voices, up to 1.5x speed</td></tr>
-<tr><td>Languages</td><td>70+ (per ElevenLabs)</td><td>60+ on Premium (per Speechify)</td></tr>
+<tr><td>Languages</td><td>90 (per ElevenLabs' pricing page, January 1, 2027)</td><td>60+ on Premium (per Speechify)</td></tr>
 <tr><td>Voice cloning</td><td>Instant from Starter, professional from Creator</td><td>Not a focus of the reading app</td></tr>
 <tr><td>Dubbing</td><td>Dubbing Studio from Starter</td><td>Via Speechify Studio</td></tr>
 <tr><td>Apps</td><td>Web app and API; separate reader app</td><td>Web, iOS, Android, Mac, Windows, Chrome and Edge</td></tr>
@@ -517,7 +517,7 @@ ARTICLES = [
 "intro": """<p>tl;dv and Otter.ai both join your Zoom, Google Meet and Microsoft Teams calls, write AI notes and let you ask questions about what was said. Both have a free plan and both connect to HubSpot and Salesforce. The difference is in what each one puts at the centre of the glass.</p>
 <p>Otter is transcript-first: its signature is the live transcript you can read, highlight and comment on while people are still talking, on your laptop or your phone. tl;dv is recording-first: it keeps the video of your calls, lets you clip and share key moments, and leans on AI reports across many meetings, with a free plan it describes as free forever.</p>""",
 "verdict": """<p><strong>Choose tl;dv</strong> if you want video recordings, shareable clips of key moments, notes in many languages and a free plan you can keep using long term.</p>
-<p><strong>Choose Otter.ai</strong> if you want to follow a live transcript during the conversation, record lectures or interviews from your phone, and you mostly meet in English or one of the few other languages Otter transcribes.</p>""",
+<p><strong>Choose Otter.ai</strong> if you want to follow a live transcript during the conversation, record lectures or interviews from your phone, and you mostly meet in English or one of the 25 languages Otter transcribes.</p>""",
 "picks": [
  {"tool": "tl;dv", "label": "Pick for video and clips", "best_for": "Teams who share recordings and work across languages", "free": "Yes, described as free forever",
   "note": "Lively and sociable, made to be poured for the whole team.",
@@ -526,7 +526,7 @@ ARTICLES = [
   "cons": ["No live transcript to follow during the call, as Otter offers", "Deeper AI reports and CRM sync sit on paid plans"]},
  {"tool": "Otter.ai", "label": "Pick for live transcription", "best_for": "Live transcripts, lectures, interviews and in-person meetings", "free": "Yes, monthly minutes capped",
   "note": "A dependable classic, best served in the moment.",
-  "body": "Otter shows the transcript as the conversation happens, and its AI Chat answers questions within and across meetings. Its iOS and Android apps make it easy to record a class or an interview in person. Per Otter's pricing page, the free Basic plan includes 300 transcription minutes a month, up to 30 minutes per conversation and your 25 most recent conversations; AI transcription covers English, Spanish, French, German, Japanese and Chinese. Paid plans raise those limits and add Salesforce, HubSpot and Zapier integrations.",
+  "body": "Otter shows the transcript as the conversation happens, and its AI Chat answers questions within and across meetings. Its iOS and Android apps make it easy to record a class or an interview in person. Per Otter's pricing page, the free Basic plan includes 300 transcription minutes a month, up to 30 minutes per conversation and your 25 most recent conversations; AI transcription covers 25 languages, from English, Spanish and French to Japanese, Korean and Hindi. Paid plans raise those limits and add Salesforce, HubSpot and Zapier integrations.",
   "pros": ["Live transcript you can follow and annotate", "Mobile apps for in-person recording", "AI Chat across your meetings"],
   "cons": ["Free plan caps minutes, conversation length and history", "Only six transcription languages listed"]},
 ],
@@ -535,7 +535,7 @@ ARTICLES = [
 <tr><th></th><th>tl;dv</th><th>Otter.ai</th></tr>
 <tr><td>Zoom, Google Meet, Teams</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Core strength</td><td>Video recordings, clips, multi-meeting reports</td><td>Live transcript during the conversation</td></tr>
-<tr><td>Languages</td><td>AI summaries in 100+ languages (per tl;dv)</td><td>English, Spanish, French, German, Japanese, Chinese (per Otter)</td></tr>
+<tr><td>Languages</td><td>AI summaries in 100+ languages (per tl;dv)</td><td>AI transcription in 25 languages (per Otter)</td></tr>
 <tr><td>Recording without a bot</td><td>Yes, desktop app</td><td>Yes, in-app recording on desktop and mobile</td></tr>
 <tr><td>Mobile app</td><td>Yes</td><td>Yes, iOS and Android</td></tr>
 <tr><td>CRM sync</td><td>HubSpot, Salesforce, Pipedrive</td><td>Salesforce and HubSpot on paid plans</td></tr>
@@ -555,7 +555,7 @@ ARTICLES = [
  ("Is tl;dv better than Otter?", "Neither is better overall. tl;dv suits teams who want video, clips and many languages; Otter suits people who want a live transcript and mobile recording in one of its supported languages."),
  ("Is Otter.ai free?", "Yes, with limits. Per Otter's pricing page, the free Basic plan includes 300 transcription minutes a month, up to 30 minutes per conversation and access to your 25 most recent conversations."),
  ("Can tl;dv or Otter record without a bot joining the call?", "Yes. tl;dv offers a desktop app that records calls without a bot, and Otter can record from its desktop and mobile apps; both can also send a bot to Zoom, Google Meet and Teams."),
- ("Which supports more languages?", "tl;dv: its homepage cites AI summaries in 100+ languages. Otter lists AI transcription in English, Spanish, French, German, Japanese and Chinese."),
+ ("Which supports more languages?", "tl;dv: its homepage cites AI summaries in 100+ languages. Otter lists AI transcription in 25 languages, per its pricing page."),
 ],
 },
 # ---------------------------------------------------------------------------
@@ -573,9 +573,9 @@ ARTICLES = [
 "picks": [
  {"tool": "Synthesia", "label": "Pick for scale and languages", "best_for": "Large teams producing multilingual training and communication videos", "free": "Yes, Basic plan with a watermark",
   "note": "A polished grand cru, made for the company cellar.",
-  "body": "Synthesia's pricing page lists 140+ languages and voices on every plan, 180+ stock avatars on Pro and personal avatars of yourself. Pro adds interactive videos with quizzes and branching, 1-click translation, AI dubbing and brand kits. According to Synthesia's help center, the Team plan adds a shared workspace, the multilingual video player and SCORM export, while Enterprise adds unlimited Studio video, SSO and multiple workspaces. Synthesia says it is SOC 2 Type II, GDPR and ISO 42001 compliant.",
+  "body": "Synthesia's pricing page lists 140+ languages and voices on every plan, 180+ stock avatars on Pro and personal avatars of yourself. Pro adds interactive videos with calls to action and branching, custom fonts and branded share pages. Per the same page, checked on January 1, 2027, the Team plan adds interactive quizzes, 1-click translation, brand kits, a shared workspace and the multilingual video player, while Enterprise adds SCORM export, unlimited Studio video, SSO and multiple workspaces. AI dubbing is listed from the free Basic plan. Synthesia says it is SOC 2 Type II, GDPR and ISO 42001 compliant.",
   "pros": ["Largest language and voice library of the two", "Multilingual player: one link for every language", "Enterprise governance, workspaces and SSO"],
-  "cons": ["SCORM export and team workspace sit on the Team plan and above", "Free plan adds a Synthesia watermark and caps usage"]},
+  "cons": ["SCORM export sits on Enterprise, quizzes and the team workspace on Team", "Free plan adds a Synthesia watermark and caps usage"]},
  {"tool": "Colossyan", "label": "Pick for interactive e-learning", "best_for": "L&D teams turning documents and slides into LMS courses", "free": "Yes, monthly minutes capped",
   "note": "Bright and educational, poured straight into the LMS.",
   "body": "Colossyan's AI agent drafts videos from PDFs, Word documents, PowerPoint decks with speaker notes, URLs or a pasted script, and you approve each step. Its site cites 300+ avatars, including instant avatars recorded from your webcam, and 120+ languages with translated voiceover and on-screen text. You add quizzes, branching and click-to-continue prompts in the editor, and Colossyan says SCORM export with completion and score tracking is included from its Professional plan. It states that it does not train AI models on customer content.",
@@ -588,9 +588,9 @@ ARTICLES = [
 <tr><td>Core strength</td><td>Polished avatar videos at scale, multilingual player</td><td>Training courses from documents, quizzes and branching</td></tr>
 <tr><td>Languages</td><td>140+ languages and voices (per Synthesia)</td><td>120+ languages (per Colossyan)</td></tr>
 <tr><td>Stock avatars</td><td>180+ on Pro (per Synthesia)</td><td>300+ (per Colossyan)</td></tr>
-<tr><td>Interactive quizzes and branching</td><td>Yes, from Pro</td><td>Yes, limited number per month on self-serve plans</td></tr>
-<tr><td>SCORM export</td><td>Team and Enterprise (per Synthesia's help center)</td><td>From Professional (per Colossyan)</td></tr>
-<tr><td>Video translation</td><td>1-click translation from Pro, multilingual player on Team</td><td>Auto-translations with a monthly allowance</td></tr>
+<tr><td>Interactive quizzes and branching</td><td>Branching from Pro, quizzes from Team</td><td>Yes, limited number per month on self-serve plans</td></tr>
+<tr><td>SCORM export</td><td>Enterprise only (per Synthesia's pricing page and help center)</td><td>From Professional (per Colossyan)</td></tr>
+<tr><td>Video translation</td><td>1-click translation and multilingual player from Team</td><td>Auto-translations with a monthly allowance</td></tr>
 <tr><td>Free plan</td><td>Yes, Basic with watermark and capped credits</td><td>Yes, capped minutes, no credit card required</td></tr>
 </table></div>
 <p class="small-note">Sources: Synthesia's official pricing page and help center, Colossyan's official pricing and feature pages. Plans and limits change often: check them before you buy.</p>"""),
@@ -606,7 +606,7 @@ ARTICLES = [
 "faq": [
  ("Is Colossyan better than Synthesia?", "Neither is better overall. Synthesia suits large teams that want polished, multilingual videos at scale; Colossyan suits L&D teams that build interactive, LMS-tracked courses from documents and slides."),
  ("Do Synthesia and Colossyan have free plans?", "Yes. Synthesia's Basic plan is free with a watermark and limited credits. Colossyan's free Starter plan needs no credit card and caps monthly minutes. Check both official pricing pages for current limits."),
- ("Which one exports SCORM for an LMS?", "Both. Synthesia's help center lists SCORM export on the Team plan and above; Colossyan says SCORM export with completion and score tracking is included from its Professional plan."),
+ ("Which one exports SCORM for an LMS?", "Both. Synthesia's pricing page and help center list SCORM export on its Enterprise plan only; Colossyan says SCORM export with completion and score tracking is included from its Professional plan."),
  ("Which supports more languages?", "Synthesia lists 140+ languages and voices on every plan. Colossyan lists 120+ supported languages."),
 ],
 },
@@ -625,9 +625,9 @@ ARTICLES = [
 "picks": [
  {"tool": "Murf AI", "label": "Pick for self-serve production", "best_for": "Creators and small teams narrating slides, courses and explainers", "free": "Yes, free trial without downloads",
   "note": "Clean and precise, ready to pour by the glass.",
-  "body": "Murf's text-to-speech page lists 200+ voices in 35+ languages, with pitch, speed and pause length adjustable per sentence or per word, word-level emphasis and a pronunciation editor. It integrates with Canva, Google Slides, PowerPoint and Adobe Captivate. Murf's help center says the free trial needs no credit card and includes all voices and 10 minutes of voice generation, but no downloads, and that all paid plans include commercial rights. Voice cloning is currently offered only through the Murf API to Enterprise customers.",
+  "body": "Murf's text-to-speech page lists 200+ voices in 35+ languages, with pitch, speed and pause length adjustable per sentence or per word, word-level emphasis and a pronunciation editor. It integrates with Canva, Google Slides, PowerPoint and Adobe Captivate. Murf's help center says the free trial needs no credit card and includes all voices and 10 minutes of voice generation, but no downloads, and that all paid plans include commercial rights; its pricing page adds that these do not include broadcast rights. Custom voice clones are an Enterprise add-on in Murf Studio, while the Murf API, its developer product, lists instant voice clones on every plan.",
   "pros": ["Self-serve: sign up and start without a sales call", "Word-level control over pitch, speed, pauses and emphasis", "Plug-ins for Canva, Google Slides and PowerPoint"],
-  "cons": ["Free trial cannot download audio", "Voice cloning limited to Enterprise API customers"]},
+  "cons": ["Free trial cannot download audio", "No voice cloning on the Studio's self-serve plans"]},
  {"tool": "WellSaid", "label": "Pick for enterprise teams", "best_for": "L&D, marketing and product teams that need governed, consistent voiceovers", "free": "Varies by page: check WellSaid's site",
   "note": "A structured, cellar-aged pour, built for the whole house.",
   "body": "WellSaid's pricing page lists 300 licensed voices across 55 languages and accents and says every voice is cleared for commercial use, with a license record on each file. Its Studio lets you direct pacing, pitch and emotion line by line, saves custom pronunciations to a workspace library, and adds review comments and approval sign-off. WellSaid says it is SOC 2 Type II and GDPR compliant and does not train on customer data. Plans are custom-scoped to each team, and its pages describe the free option differently, so confirm what is on offer before you sign up.",
@@ -641,8 +641,8 @@ ARTICLES = [
 <tr><td>Voices and languages</td><td>200+ voices, 35+ languages (per Murf's text-to-speech page)</td><td>300 voices across 55 languages and accents (per WellSaid's pricing page)</td></tr>
 <tr><td>Pronunciation control</td><td>Pronunciation editor, set once per word</td><td>Custom pronunciations shared across the workspace</td></tr>
 <tr><td>Team review</td><td>Share a preview or an embed link</td><td>Review comments and approval sign-off</td></tr>
-<tr><td>Commercial rights</td><td>All paid plans (per Murf's help center)</td><td>Every voice cleared for commercial use (per WellSaid)</td></tr>
-<tr><td>Voice cloning</td><td>Enterprise API customers only</td><td>Not offered as self-serve cloning; WellSaid says its voices are never cloned from public data</td></tr>
+<tr><td>Commercial rights</td><td>All paid plans, without broadcast rights (per Murf)</td><td>Every voice cleared for commercial use (per WellSaid)</td></tr>
+<tr><td>Voice cloning</td><td>Enterprise add-on in Studio; instant clones on every Murf API plan (per Murf's pricing page)</td><td>Not offered as self-serve cloning; WellSaid says its voices are never cloned from public data</td></tr>
 <tr><td>Free option</td><td>Free trial: all voices, 10 minutes of generation, no downloads</td><td>Described differently across WellSaid's pages; its pricing page offers a demo</td></tr>
 </table></div>
 <p class="small-note">Sources: Murf's official text-to-speech page and help center, WellSaid's official pricing, Studio and comparison pages. Plans and limits change often: check them before you buy.</p>"""),
@@ -659,7 +659,7 @@ ARTICLES = [
  ("Is WellSaid better than Murf?", "Neither is better overall. Murf suits creators and small teams who want a self-serve studio with fine control; WellSaid suits larger teams that need shared pronunciation rules, review workflows and governed, licensed voices."),
  ("Do Murf and WellSaid have free plans?", "Murf gives every new account a free trial with all voices and 10 minutes of generation, but no downloads. WellSaid's official pages describe its free option differently, from a limited free plan to demos only, so check its site."),
  ("Can I use Murf and WellSaid voices commercially?", "Yes. Murf says all paid plans include commercial rights over Studio voiceovers, and WellSaid says every voice is cleared for commercial use, with a license record on each file."),
- ("Can I clone my own voice on Murf or WellSaid?", "Not as a self-serve feature. Murf's help center says voice cloning is available only through its API for Enterprise customers. WellSaid's pages focus on licensed actor voices and do not describe self-serve cloning."),
+ ("Can I clone my own voice on Murf or WellSaid?", "Not in either studio as a self-serve feature. Murf's pricing page lists custom voice clones as an Enterprise add-on in its Studio, and instant voice clones on every plan of the Murf API, its developer product (1 on the free trial, 3 on pay as you go, 5 on Enterprise). WellSaid's pages focus on licensed actor voices and do not describe self-serve cloning."),
 ],
 },
 # ---------------------------------------------------------------------------
@@ -675,11 +675,11 @@ ARTICLES = [
 "verdict": """<p><strong>Choose Fireflies.ai</strong> if your team meets in several languages, needs a growing library of recorded calls it can search, or wants notes and tasks to flow into a CRM, Slack or a project tool.</p>
 <p><strong>Choose Read AI</strong> if you meet mostly in English or another widely spoken language, want feedback on how you run meetings, and would like one assistant that searches your meetings together with your email and messages.</p>""",
 "picks": [
- {"tool": "Fireflies.ai", "label": "Pick for teams and languages", "best_for": "Teams that meet in many languages and want a searchable call library", "free": "Yes, storage capped (per Fireflies)",
+ {"tool": "Fireflies.ai", "label": "Pick for teams and languages", "best_for": "Teams that meet in many languages and want a searchable call library", "free": "Yes: 400 minutes of storage per team, 3 transcriptions by default for new accounts (per Fireflies)",
   "note": "A well-connected blend that keeps every conversation in the cellar.",
-  "body": "Fireflies records and transcribes your calls and turns them into a searchable library with AI summaries, action items and AskFred, its assistant for questioning past meetings. Its official pages cite transcription in 100+ languages with automatic detection; Multi-language Mode, for meetings that switch language mid-call, is on Business and above. The Free plan includes AI summaries but caps storage at 400 minutes per seat, according to the Fireflies help center, and video recording and downloads start on Pro. Fireflies says it is SOC 2 Type II compliant on every plan and that it does not use meeting data to train AI models.",
+  "body": "Fireflies records and transcribes your calls and turns them into a searchable library with AI summaries, action items and AskFred, its assistant for questioning past meetings. Its official pages cite transcription in 100+ languages with automatic detection; Multi-language Mode, for meetings that switch language mid-call, is on Business and above. The Free plan includes limited AI summaries and 400 minutes of storage for the whole team, per the pricing page, and its help center says it includes 3 meeting transcriptions by default for accounts created since September 1, 2026, and unlimited ones only when the notetaker joins all meetings with a web-conference link and sends recaps to everyone on the invite. Video recording and downloads start on Pro. Fireflies says it is SOC 2 Type II compliant on every plan and that it does not use meeting data to train AI models.",
   "pros": ["Transcription in 100+ languages, according to Fireflies", "Searchable library of every call, with AskFred", "Integrations with CRMs, Slack and project tools"],
-  "cons": ["Free plan storage fills up, so older calls must be deleted", "Video recording and unlimited storage need paid plans"]},
+  "cons": ["Free plan: 3 transcriptions by default for new accounts, and storage that fills up", "Video recording and unlimited storage need paid plans"]},
  {"tool": "Read AI", "label": "Pick for coaching and search", "best_for": "Professionals who want meeting coaching and one search across meetings, email and messages", "free": "Yes, 5 meetings a month (per Read AI)",
   "note": "A bright, analytical pour that also reads your inbox.",
   "body": "Read AI produces a summary, transcript and meeting report for each call, with a Speaker Coach that gives feedback on how you run meetings. Its Ask Read assistant answers from meetings, emails and messages, with connections to tools such as Gmail, Outlook, Google Drive and Slack listed on its site. Read AI's help center lists a Free plan with 5 meetings a month, up to one hour each and no uploads or playback; Pro removes the transcript cap and adds premium integrations such as Salesforce, HubSpot, Notion and Jira, while audio and video playback start on Enterprise. Its home page cites 20+ languages and lists SOC 2 Type 2, GDPR and HIPAA compliance, with no training on your data by default.",
@@ -691,7 +691,7 @@ ARTICLES = [
 <tr><th></th><th>Fireflies.ai</th><th>Read AI</th></tr>
 <tr><td>Zoom, Google Meet, Teams</td><td>Yes</td><td>Yes</td></tr>
 <tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>20+ (per Read AI)</td></tr>
-<tr><td>Free plan</td><td>Yes, 400 minutes of storage per seat</td><td>Yes, 5 meetings a month, up to 1 hour each</td></tr>
+<tr><td>Free plan</td><td>Yes, 400 minutes of storage per team; 3 transcriptions by default for accounts created since September 1, 2026</td><td>Yes, 5 meetings a month, up to 1 hour each</td></tr>
 <tr><td>Video recording and playback</td><td>Video recording from Pro</td><td>Audio and video playback from Enterprise</td></tr>
 <tr><td>CRM integrations</td><td>Yes, Salesforce, HubSpot and more</td><td>Salesforce and HubSpot as premium integrations, from Pro</td></tr>
 <tr><td>Ask questions about your work</td><td>AskFred, across your meetings</td><td>Ask Read, across meetings, emails and messages</td></tr>
@@ -702,7 +702,7 @@ ARTICLES = [
 <li><strong>Sales team that must log calls in HubSpot or Salesforce:</strong> both can do it; Fireflies adds deal and conversation intelligence on its higher plans.</li>
 <li><strong>International team with calls in Portuguese, Polish or Hindi:</strong> Fireflies, for its much longer language list. Check Read AI's list for your language before choosing it.</li>
 <li><strong>Manager who wants to run better meetings:</strong> Read AI, for its Speaker Coach.</li>
-<li><strong>Solo user who wants free notes on many calls:</strong> Fireflies' free plan is not capped by meeting count, only by storage; Read AI's stops at 5 meetings a month. Also see <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>.</li>
+<li><strong>Solo user who wants free notes on many calls:</strong> read the fine print of both. Fireflies' help center says the Free plan includes 3 meeting transcriptions by default for accounts created since September 1, 2026, and unlimited ones only when the notetaker joins all meetings with a web-conference link and sends recaps to everyone on the invite; Read AI's stops at 5 meetings a month. Also see <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>.</li>
 </ul>"""),
 ],
 "how_to_choose": """<p>Ask one question: <strong>do you want a library of your meetings, or an assistant across all your work?</strong> A searchable, multilingual meeting library wired into your team's tools → Fireflies. Meeting coaching and one search box over meetings, email and messages → Read AI. Both have free plans, so record the same call with each, compare the summaries, and always tell participants they are being recorded.</p>
@@ -729,7 +729,7 @@ ARTICLES = [
 "picks": [
  {"tool": "Synthesia", "label": "Pick for business video", "best_for": "Teams producing training, onboarding and communication videos at scale", "free": "Yes, Basic plan with a watermark",
   "note": "A structured grand cru, poured for the whole company.",
-  "body": "Synthesia's pricing page lists 140+ languages and voices on every plan, 180+ stock avatars on Pro and personal avatars of yourself. Pro adds interactive videos with quizzes and branching, 1-click translation, AI dubbing and brand kits. According to Synthesia's help center, the Team plan adds a shared workspace, the multilingual video player and SCORM export, while Enterprise adds unlimited Studio video, SSO and multiple workspaces. Synthesia says it is SOC 2 Type II, GDPR and ISO 42001 compliant.",
+  "body": "Synthesia's pricing page lists 140+ languages and voices on every plan, 180+ stock avatars on Pro and personal avatars of yourself. Pro adds interactive videos with calls to action and branching, custom fonts and branded share pages. Per the same page, checked on January 1, 2027, the Team plan adds interactive quizzes, 1-click translation, brand kits, a shared workspace and the multilingual video player, while Enterprise adds SCORM export, unlimited Studio video, SSO and multiple workspaces. AI dubbing is listed from the free Basic plan. Synthesia says it is SOC 2 Type II, GDPR and ISO 42001 compliant.",
   "pros": ["Full studio editor built for business videos", "Large language and voice library", "Team workspaces, SCORM export and enterprise governance"],
   "cons": ["More than you need for a single talking photo", "Free plan adds a Synthesia watermark and caps usage"]},
  {"tool": "D-ID", "label": "Pick for talking photos and agents", "best_for": "Marketers and developers animating a photo or building an interactive avatar", "free": "Trial, with a full-screen watermark",
@@ -744,14 +744,14 @@ ARTICLES = [
 <tr><td>Core strength</td><td>Business video studio for training and communication</td><td>Talking photos, short avatar videos and interactive agents</td></tr>
 <tr><td>Start from a photo</td><td>Personal avatars of yourself (per Synthesia)</td><td>Yes, upload a face image or generate a portrait (per D-ID)</td></tr>
 <tr><td>Languages</td><td>140+ languages and voices (per Synthesia)</td><td>119 languages (per D-ID's FAQ)</td></tr>
-<tr><td>Video translation</td><td>1-click translation and AI dubbing from Pro</td><td>Video Translate with voice cloning and lip sync</td></tr>
+<tr><td>Video translation</td><td>1-click translation from Team; AI dubbing from the free Basic plan</td><td>Video Translate with voice cloning and lip sync</td></tr>
 <tr><td>API</td><td>Yes, higher rate limits on Enterprise (per Synthesia)</td><td>Yes, including a real-time streaming API; videos up to 5 minutes (per D-ID)</td></tr>
 <tr><td>Watermark</td><td>On the free Basic plan</td><td>D-ID logo on Trial and Lite; generic AI watermark on Pro and Advanced</td></tr>
 <tr><td>Free option</td><td>Yes, Basic plan with capped usage</td><td>Trial with a full-screen watermark</td></tr>
 </table></div>
 <p class="small-note">Sources: Synthesia's official pricing page and help center, D-ID's official Creative Reality Studio, pricing and FAQ pages. Plans and limits change often: check them before you buy.</p>"""),
  ("Which one for your job?", """<ul>
-<li><strong>A compliance or onboarding course in several languages:</strong> Synthesia, for the editor, interactive videos and SCORM export on Team.</li>
+<li><strong>A compliance or onboarding course in several languages:</strong> Synthesia, for the editor, interactive videos and SCORM export on Enterprise.</li>
 <li><strong>A historical portrait or mascot photo that talks for a social post:</strong> D-ID, built around animating a still image.</li>
 <li><strong>A 24/7 avatar that answers visitors' questions from your docs:</strong> D-ID, with its visual agents.</li>
 <li><strong>Company-wide videos made by several people with one brand look:</strong> Synthesia, for brand kits and shared workspaces.</li>
@@ -837,15 +837,15 @@ ARTICLES = [
   "cons": ["Free AI notes are limited and recordings are kept about three months", "No recording editing, per tl;dv's own comparison"]},
  {"tool": "Fathom", "label": "Pick for the most generous free plan", "best_for": "Individuals who want AI notes on every call for free", "free": "Yes, unlimited recordings and summaries (per Fathom)",
   "note": "Clean and easy-drinking, generous with the pour.",
-  "body": "Fathom's pricing page lists unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls on its Free plan, with a choice of bot-free capture (in beta) or a bot. AI action items and Ask Fathom are marked as limited on Free. Per Fathom, it transcribes and summarizes natively in seven languages. Premium adds advanced summaries and AI action items; Team adds a shared workspace; CRM field sync, deal view and coaching scorecards sit on the Business plan.",
+  "body": "Fathom's pricing page lists unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls on its Free plan, with a choice of bot-free capture (in beta) or a bot. AI action items and Ask Fathom are marked as limited on Free. Per Fathom's help center, it transcribes in 38 languages and translates the summary automatically when a call is in Spanish, Portuguese, German, French, Italian or Dutch. Premium adds advanced summaries and AI action items; Team adds a shared workspace; CRM field sync, deal view and coaching scorecards sit on the Business plan.",
   "pros": ["Unlimited recordings, transcripts and AI summaries on Free, per Fathom", "Bot-free capture option", "Clips, playlists and search included free"],
-  "cons": ["Seven native languages, far fewer than tl;dv", "CRM field sync only from the Business plan; no upload of external recordings"]},
+  "cons": ["Summaries translated automatically in seven languages only", "CRM field sync only from the Business plan; no upload of external recordings"]},
 ],
 "extra": [
  ("Side by side", """<div class="table-scroll"><table class="compare">
 <tr><th></th><th>tl;dv</th><th>Fathom</th></tr>
 <tr><td>Zoom, Google Meet, Teams</td><td>Yes, plus Slack huddles</td><td>Yes, plus Slack huddles</td></tr>
-<tr><td>Languages</td><td>100+ (per tl;dv)</td><td>7 native languages (per Fathom)</td></tr>
+<tr><td>Languages</td><td>100+ (per tl;dv)</td><td>38 for transcripts; summaries translated automatically in 7 (per Fathom)</td></tr>
 <tr><td>Free plan</td><td>Unlimited recordings and transcripts, limited AI notes</td><td>Unlimited recordings, transcripts and AI summaries</td></tr>
 <tr><td>Free recording retention</td><td>Up to three months</td><td>Not limited on the pricing page</td></tr>
 <tr><td>Record without a bot</td><td>Desktop app</td><td>Yes, in beta</td></tr>
@@ -855,7 +855,7 @@ ARTICLES = [
 <p class="small-note">Sources: tl;dv's homepage and its tl;dv vs Fathom page (October 2026), Fathom's pricing page, checked December 2026. Plans change often: check them before you buy.</p>"""),
  ("Which one for your job?", """<ul>
 <li><strong>Freelancer or consultant who wants AI notes on every call for free:</strong> Fathom.</li>
-<li><strong>Team with calls in Japanese, Polish or Arabic:</strong> tl;dv, because Fathom's native language list is short.</li>
+<li><strong>Team that wants notes in Japanese, Polish or Arabic:</strong> tl;dv. Fathom transcribes those languages, but translates summaries automatically only for Spanish, Portuguese, German, French, Italian and Dutch.</li>
 <li><strong>EU company that cares where meeting data lives:</strong> tl;dv, which says it hosts data in Europe.</li>
 <li><strong>Sales team that wants CRM updates on a mid-tier budget:</strong> tl;dv Pro; with Fathom, plan for the Business tier.</li>
 </ul>"""),
@@ -864,7 +864,7 @@ ARTICLES = [
 <p>Comparing more than two tools? Our <a href="/best-ai-meeting-note-takers.html">guide to the best AI meeting note takers</a> also covers Otter and Fireflies. Weighing tl;dv against another rival? Read <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>, or see <a href="/fireflies-vs-fathom.html">Fireflies vs Fathom</a>.</p>""",
 "faq": [
  ("Is tl;dv or Fathom better for free?", "For one person, Fathom's free plan is more generous on AI: its pricing page lists unlimited recordings, transcripts and AI summaries. tl;dv's free plan also records and transcribes without limit, but caps AI notes and keeps recordings for about three months."),
- ("Which supports more languages, tl;dv or Fathom?", "tl;dv, by a wide margin: its homepage cites 100+ languages, while Fathom lists seven native transcription and summary languages."),
+ ("Which supports more languages, tl;dv or Fathom?", "tl;dv, by a wide margin: its homepage cites 100+ languages, while Fathom's help center lists transcripts in 38 languages, with summaries translated automatically in seven."),
  ("Can tl;dv and Fathom record without a bot?", "Yes. tl;dv records bot-free through its desktop app, and Fathom's pricing page offers bot-free capture, currently in beta."),
  ("Do tl;dv and Fathom sync with HubSpot and Salesforce?", "Yes. tl;dv unlocks CRM integrations, including Pipedrive, on its Pro plan; Fathom reserves CRM field sync for its Business plan."),
 ],
@@ -900,7 +900,7 @@ ARTICLES = [
 <tr><td>Main strength</td><td>Voice generation, cloning, dubbing</td><td>Transcript-based audio and video editing</td></tr>
 <tr><td>Free plan</td><td>Monthly credits, non-commercial with attribution</td><td>60 media minutes a month, 100 one-time AI credits, watermark</td></tr>
 <tr><td>Voice cloning</td><td>Instant from Starter, Professional from Creator</td><td>Custom voice after a recorded consent statement</td></tr>
-<tr><td>Languages</td><td>70+ (per ElevenLabs' pricing page)</td><td>Captions in 61, dubbing in 30 (per Descript)</td></tr>
+<tr><td>Languages</td><td>90 (per ElevenLabs' pricing page, January 1, 2027)</td><td>Captions in 61, dubbing in 30 (per Descript)</td></tr>
 <tr><td>Editing real recordings</td><td>Background audio removal, voice changer</td><td>Core feature, with filler-word removal and Studio Sound</td></tr>
 <tr><td>Video export</td><td>From Studio projects with video or captions; watermark on Free</td><td>720p with watermark on Free, up to 4K on paid plans</td></tr>
 </table></div>
@@ -932,14 +932,14 @@ ARTICLES = [
 "read": 7,
 "intro": """<p>Fireflies.ai and Notta are often shortlisted together, and Notta even publishes its own page comparing itself with Fireflies. Both send a bot to your Zoom, Google Meet and Microsoft Teams calls, transcribe them, write AI summaries and push notes into CRMs and other tools. Both offer a free plan, mobile apps and a Chrome extension.</p>
 <p>The difference is in what each one is built around. Fireflies is a meeting memory for teams: an archive of every call, searchable with its AskFred assistant, in more than 100 languages. Notta is a transcription and translation tool first: live translation during meetings, bilingual transcripts, and a desktop app that records without a bot joining the call. Which of those two jobs matters more should decide the pairing.</p>""",
-"verdict": """<p><strong>Choose Fireflies.ai</strong> if your team wants a searchable library of every call, a free plan that is not capped per conversation, and notes flowing into a CRM, Slack or a project tool.</p>
+"verdict": """<p><strong>Choose Fireflies.ai</strong> if your team wants a searchable library of every call, a free plan that records calls of up to 2 hours, and notes flowing into a CRM, Slack or a project tool.</p>
 <p><strong>Choose Notta</strong> if you meet across languages and need live translation or bilingual transcripts, want to record without a bot in the call, or transcribe a lot of uploaded files and in-person conversations.</p>""",
 "picks": [
- {"tool": "Fireflies.ai", "label": "Pick for team memory", "best_for": "Teams that want every call searchable and wired into their tools", "free": "Yes, storage capped at 400 minutes (per Fireflies)",
+ {"tool": "Fireflies.ai", "label": "Pick for team memory", "best_for": "Teams that want every call searchable and wired into their tools", "free": "Yes: 400 minutes of storage, 3 transcriptions by default for new accounts (per Fireflies)",
   "note": "A well-connected blend that keeps every conversation in the cellar.",
-  "body": "Fireflies records and transcribes your calls and turns them into a searchable library with AI summaries, action items and AskFred, its assistant for questioning past meetings. Its official pricing guide cites transcription in 100+ languages; Multi-language Mode, for meetings that switch language mid-call, is listed on Business. On the Free plan, its pricing guide lists unlimited transcription for shared bot meetings, the Chrome extension and the mobile app, but caps storage at 400 minutes and does not export transcripts or summaries; video recording, downloads and unlimited integrations start on Pro, with CRM updates to Salesforce and HubSpot. Fireflies says it is SOC 2 Type II compliant and ISO/IEC 42001 certified on every plan, including Free, and Enterprise adds HIPAA readiness with a BAA.",
-  "pros": ["Transcription in 100+ languages, according to Fireflies", "Free plan not capped per conversation, only by storage", "Searchable call library with AskFred and deep integrations"],
-  "cons": ["No exports and limited integrations on the free plan", "Multi-language Mode only from Business"]},
+  "body": "Fireflies records and transcribes your calls and turns them into a searchable library with AI summaries, action items and AskFred, its assistant for questioning past meetings. Its official pricing guide cites transcription in 100+ languages; Multi-language Mode, for meetings that switch language mid-call, is listed on Business. On the Free plan, its help center says accounts created since September 1, 2026 get 3 meeting transcriptions by default, and unlimited transcription for shared bot meetings, the Chrome extension and the mobile app only when the notetaker joins all meetings with a web-conference link and sends recaps to everyone on the invite; storage is capped at 400 minutes for the team, the notetaker stays up to 2 hours, and transcripts and summaries cannot be downloaded; video recording, downloads and unlimited integrations start on Pro, with CRM updates to Salesforce and HubSpot. Fireflies says it is SOC 2 Type II compliant and ISO/IEC 42001 certified on every plan, including Free, and Enterprise adds HIPAA readiness with a BAA.",
+  "pros": ["Transcription in 100+ languages, according to Fireflies", "Free plan calls of up to 2 hours, not 3 minutes", "Searchable call library with AskFred and deep integrations"],
+  "cons": ["Free plan: 3 transcriptions by default for new accounts, no exports", "Multi-language Mode only from Business"]},
  {"tool": "Notta", "label": "Pick for languages and translation", "best_for": "Multilingual teams, interviews and in-person recordings", "free": "Yes, 120 minutes a month, up to 3 minutes per conversation (per Notta)",
   "note": "A cosmopolitan pour that speaks your guests' language.",
   "body": "Notta transcribes meetings through a bot that joins Zoom, Google Meet, Microsoft Teams or Webex, or without a bot through Notta Desktop, which it says works with 40+ apps. Its site cites 58+ transcription languages, bilingual transcription in 23 languages and real-time translation in 80 languages. iOS and Android apps, a Chrome extension and file uploads cover interviews and in-person meetings. Notta's pricing page shows how the plans scale: the Free plan allows 120 minutes a month, up to 3 minutes per conversation; Pro raises the limit and adds transcript export and translation; Business adds unlimited transcription, web meeting video recording and CRM and Zapier integration. Notta lists SOC 2 Type II, ISO 27001, GDPR and HIPAA compliance.",
@@ -952,7 +952,7 @@ ARTICLES = [
 <tr><td>Zoom, Google Meet, Teams</td><td>Yes, via its bot</td><td>Yes, via its bot or bot-free with Notta Desktop</td></tr>
 <tr><td>Transcription languages</td><td>100+ (per Fireflies)</td><td>58+ (per Notta)</td></tr>
 <tr><td>Translation</td><td>Multi-language Mode for mixed-language calls, from Business</td><td>Real-time translation and bilingual transcripts</td></tr>
-<tr><td>Free plan</td><td>Yes, 400 minutes of storage, no exports</td><td>Yes, 120 minutes a month, up to 3 minutes per conversation</td></tr>
+<tr><td>Free plan</td><td>Yes, 400 minutes of storage, no exports; 3 transcriptions by default for accounts created since September 1, 2026</td><td>Yes, 120 minutes a month, up to 3 minutes per conversation</td></tr>
 <tr><td>Video recording</td><td>From Pro</td><td>From Business</td></tr>
 <tr><td>CRM integrations</td><td>Salesforce and HubSpot updates from Pro</td><td>CRM and Zapier integration from Business</td></tr>
 <tr><td>Security claims</td><td>SOC 2 Type II, ISO/IEC 42001; HIPAA-ready on Enterprise</td><td>SOC 2 Type II, ISO 27001, GDPR, HIPAA</td></tr>
@@ -962,7 +962,7 @@ ARTICLES = [
 <li><strong>Sales team that must log calls in HubSpot or Salesforce:</strong> Fireflies, where CRM updates start on Pro; Notta adds CRM integration on Business.</li>
 <li><strong>Calls with clients who speak another language:</strong> Notta, for live translation and bilingual transcripts.</li>
 <li><strong>Interviews, lectures or meetings where a bot would feel intrusive:</strong> Notta Desktop records without a bot; both tools also have mobile apps.</li>
-<li><strong>Solo user who wants free notes on full-length calls:</strong> Fireflies, since Notta's free plan stops at 3 minutes per conversation. See <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>.</li>
+<li><strong>Solo user who wants free notes on full-length calls:</strong> Fireflies, since Notta's free plan stops at 3 minutes per conversation; Fireflies' free notetaker stays up to 2 hours, but new accounts get 3 transcriptions by default unless the notetaker joins all your calls and sends the recap to everyone invited. See <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a>.</li>
 </ul>"""),
 ],
 "how_to_choose": """<p>Ask one question: <strong>do you need a memory of your meetings, or a translator in them?</strong> A searchable library of every call, wired into your team's tools → Fireflies. Live translation, bilingual transcripts and bot-free recording → Notta. Both have free plans, so record the same call with each, compare the summaries, and always tell participants they are being recorded.</p>
@@ -977,7 +977,7 @@ ARTICLES = [
 # ---------------------------------------------------------------------------
 {'slug': 'synthesia-vs-invideo',
  'category': 'Head-to-head',
- 'checked': '2026-12-17',
+ 'checked': '2027-01-01',
  'title': 'Synthesia vs InVideo AI (2026): Avatars or Prompt-to-Video?',
  'h1': 'Synthesia vs InVideo AI: a presenter on screen, or a video built from a prompt?',
  'description': 'Synthesia vs InVideo AI compared from their official pages: AI avatar presenters for training versus prompt-to-video from stock footage, plans and prices.',
@@ -985,7 +985,7 @@ ARTICLES = [
  'intro': '<p>Synthesia vs InVideo AI is a comparison people make because both promise "a video without a camera", but they pour very different wines. Synthesia puts an AI avatar on screen to '
           'present your script, which is why companies use it for training, onboarding and internal updates. InVideo AI does not need a presenter at all: you describe the video and it assembles a '
           'script, stock footage, voiceover, subtitles and music, which suits faceless explainers and social clips.</p>\n'
-          "<p>Everything below comes from each vendor's official pricing page and help center, checked on December 17, 2026. We did not run tests of our own. Prices are shown as the vendors display "
+          "<p>Everything below comes from each vendor's official pricing page and help center, checked on January 1, 2027. We did not run tests of our own. Prices are shown as the vendors display "
           'them; promotions change often, so confirm them before you pay.</p>',
  'verdict': '<p><strong>Choose Synthesia if</strong> you need a presenter on screen: training, onboarding, HR and product explainers for a company, in many languages, with a free plan to test.</p>\n'
             '<p><strong>Choose InVideo AI if</strong> you want a finished faceless video from a single prompt, for YouTube, Shorts, ads or social posts, and you are happy to edit by typing commands '
@@ -1006,26 +1006,26 @@ ARTICLES = [
             'free': 'No free plan on the pricing page; plans differ by region (per InVideo)',
             'note': 'Quick and generous, a crowd-pleasing table wine.',
             'body': 'InVideo AI starts from a prompt: it drafts a script and assembles stock footage, voiceover, subtitles and music into a full video, then lets you edit by typing commands. Per its '
-                    'pricing page, plans are priced per seat and measured in credits: Starter includes 400 credits per seat a month, Plus 2,000 and Max 5,000, with access to generative video models '
-                    "on Plus and Max. InVideo's help center says plans differ by region, and that edits and exports are free while generation uses credits. See <a "
+                    'pricing page, plans are priced per seat and measured in credits: Starter includes 400 credits per seat a month, Plus 2,000 and Max 5,000 to 10,000. Starter lists Seedance 2.0 Fast '
+                    "and 2.0 Mini, while Seedance 2.5 and 2.6 come with Plus and Max. InVideo's help center says plans differ by region, and that edits and exports are free while generation uses credits. See <a "
                     'href="/blog/is-invideo-ai-free.html">Is InVideo AI free?</a> for the free tier.',
-            'pros': ['A complete video from one prompt', 'Edit with plain-language commands', 'Generative video models on the Plus and Max plans'],
+            'pros': ['A complete video from one prompt', 'Edit with plain-language commands', 'Generative video models, with Seedance 2.5 and 2.6 from Plus'],
             'cons': ['Priced per seat in credits: long projects use more', 'No avatar presenter in the Synthesia sense']}],
  'extra': [('Side by side',
             '<div class="table-scroll"><table class="compare">\n'
             '<tr><th></th><th>Synthesia</th><th>InVideo AI</th></tr>\n'
             '<tr><td>What it makes</td><td>Videos presented by an AI avatar</td><td>Faceless videos assembled from a prompt</td></tr>\n'
-            '<tr><td>Free option</td><td>Basic: $0, 10 min of Studio video a month, watermark</td><td>None listed on the pricing page (a weekly free tier is described in the help center)</td></tr>\n'
+            '<tr><td>Free option</td><td>Basic: $0, 10 min of Studio video a month, watermark</td><td>None listed on the pricing page or in the help center</td></tr>\n'
             '<tr><td>Entry paid plan</td><td>Starter: $19/month billed monthly, or $14/month billed yearly ($168/year)</td><td>Starter: $10 per seat/month billed yearly ($120/year), shown as reduced '
             'from $20</td></tr>\n'
             '<tr><td>Mid plan</td><td>Pro: $89/month billed monthly, or $59/month billed yearly ($708/year)</td><td>Plus: $30 per seat/month billed yearly ($360/year), shown as reduced from '
             '$60</td></tr>\n'
-            '<tr><td>How usage is counted</td><td>Credits (Starter yearly: 15,000 credits a year)</td><td>Credits per seat (Starter 400, Plus 2,000, Max 5,000 a month)</td></tr>\n'
+            '<tr><td>How usage is counted</td><td>Credits (Starter yearly: 15,000 credits a year)</td><td>Credits per seat (Starter 400, Plus 2,000, Max 5,000, 8,000 or 10,000 a month)</td></tr>\n'
             '<tr><td>Enterprise</td><td>Custom plan via sales</td><td>Custom plan via sales</td></tr>\n'
             '</table></div>\n'
             '<p class="small-note">Prices in US dollars as displayed on <a href="https://www.synthesia.io/pricing" rel="nofollow noopener" target="_blank">Synthesia\'s pricing page</a> and <a '
-            'href="https://invideo.io/pricing" rel="nofollow noopener" target="_blank">InVideo\'s pricing page</a> on December 17, 2026, excluding first-month offers. Both pages showed seasonal '
-            'promotions; InVideo says its plans differ by region.</p>'),
+            'href="https://invideo.io/pricing" rel="nofollow noopener" target="_blank">InVideo\'s pricing page</a> on January 1, 2027, excluding first-month offers. Both pages showed seasonal '
+            'promotions (a New Year offer at Synthesia, a Christmas sale at InVideo); InVideo says its plans differ by region.</p>'),
            ('Which one for your job?',
             '<ul>\n'
             '<li><strong>Onboarding or compliance training for a company:</strong> Synthesia.</li>\n'
@@ -1039,13 +1039,13 @@ ARTICLES = [
  'faq': [('Is Synthesia better than InVideo AI?',
           'They do different jobs. Synthesia is better when you need an AI presenter for training or company videos; InVideo AI is better when you want a faceless video generated from a prompt.'),
          ('Which is cheaper, Synthesia or InVideo AI?',
-          "On the pricing pages checked on December 17, 2026, InVideo's Starter was shown at $10 per seat a month billed yearly and Synthesia's Starter at $14 a month billed yearly. They count usage "
+          "On the pricing pages checked on January 1, 2027, InVideo's Starter was shown at $10 per seat a month billed yearly and Synthesia's Starter at $14 a month billed yearly. They count usage "
           'differently (credits per seat versus credits per account), so compare what one of your videos costs in each.'),
          ('Does InVideo AI have avatars?',
           'InVideo AI is built around stock footage, voiceover and generated visuals rather than a presenter avatar. If an on-screen presenter is the point, Synthesia or HeyGen fit better.'),
          ('Can I try both for free?',
-          "Synthesia has a free Basic plan with a watermark. InVideo's pricing page lists only paid plans, while its help center describes a weekly free tier; check your account's usage page after "
-          'sign-up.')]},
+          "Synthesia has a free Basic plan with a watermark. InVideo's pricing page lists only paid plans, and its help center no longer describes a free tier; check what your account offers "
+          'after sign-up.')]},
 # ---------------------------------------------------------------------------
 {
 "slug": "murf-vs-lovo",
@@ -1103,19 +1103,19 @@ ARTICLES = [
 {
 "slug": "invideo-vs-fliki",
 "category": "Head-to-head",
-"checked": "2026-12-29",
+"checked": "2027-01-01",
 "title": "InVideo AI vs Fliki: Which AI Video Maker to Pick?",
 "h1": "InVideo AI vs Fliki: a video built from a prompt, or a video carried by its voice?",
 "description": "InVideo AI vs Fliki compared from their official pages: prompt-to-video with generative models versus voice-led text-to-video, free options, credits and plans.",
 "read": 7,
 "intro": """<p>InVideo AI vs Fliki is a comparison people make because both turn a few lines of text into a finished video with an AI voiceover, stock footage and subtitles. Both price their plans in credits, and both now plug in generative video models such as Seedance, Kling and Google Veo.</p>
-<p>The difference is where they start. InVideo AI starts from a prompt: it writes the script, builds the scenes and lets you change the video by describing what you want, with ElevenLabs among its voice models. Fliki starts from the words to be spoken: it splits your text into scenes and voices them, with 2,000+ voices in 80+ languages and voice clones by plan. Everything below comes from each vendor's official pages, checked on December 29, 2026, while both showed Christmas sales; we did not run tests of our own.</p>""",
+<p>The difference is where they start. InVideo AI starts from a prompt: it writes the script, builds the scenes and lets you change the video by describing what you want, with ElevenLabs among its voice models. Fliki starts from the words to be spoken: it splits your text into scenes and voices them, with 2,000+ voices in 80+ languages and voice clones by plan. Everything below comes from each vendor's official pages, checked on January 1, 2027, while both still showed Christmas sales; we did not run tests of our own.</p>""",
 "verdict": """<p><strong>Choose InVideo AI if</strong> you want a finished video from one prompt, with generated scenes from models such as Seedance, Kling and Veo, editing by plain-language commands or on a timeline, and seats for a small team.</p>
 <p><strong>Choose Fliki if</strong> the narration carries your video: you start from a script or any text you already have, want a wide choice of voices in 80+ languages or your own cloned voice, and want a free plan to test it first.</p>""",
 "picks": [
  {"tool": "InVideo AI", "label": "Pick for prompt-to-video", "best_for": "Faceless explainers, social clips and ads built from a prompt, with generated scenes", "free": "No free plan listed on the pricing page (per InVideo)",
   "note": "A bold, modern blend with a long list of grapes.",
-  "body": "InVideo AI starts from a prompt. Describe the video, and its AI video generator builds a script with an opening, a sequence of scenes and a closing message, then adds AI-generated scenes, stock footage or your own uploads, an AI voiceover, music and subtitles. You change it by describing what you want, from replacing a scene to adjusting the voiceover or music, or in the editor's timeline. Its pricing page lists generative models such as Seedance 2.6 (in 4K on Plus and Max), Kling 4.5, Google Veo 3.1 and Nano Banana Pro, with ElevenLabs and ElevenLabs Music for audio; its ElevenLabs voice cloning page says a clone needs under two minutes of clean audio and works in 29 languages. Plans are priced per seat in credits: 400 a month on Starter, 2,000 on Plus and 5,000 on Max, with up to 5, 10 or 20 seats. InVideo's help center says timeline edits and exports use no credits, while generation, transcripts and paid stock do, and that unused plan credits do not roll over. Full details in <a href=\"/invideo-ai-pricing.html\">InVideo AI pricing explained</a>.",
+  "body": "InVideo AI starts from a prompt. Describe the video, and its AI video generator builds a script with an opening, a sequence of scenes and a closing message, then adds AI-generated scenes, stock footage or your own uploads, an AI voiceover, music and subtitles. You change it by describing what you want, from replacing a scene to adjusting the voiceover or music, or in the editor's timeline. Its pricing page lists generative models such as Seedance 2.6 (in 4K on Plus and Max), Kling 4.5, Google Veo 3.1 and Nano Banana Pro, with ElevenLabs and ElevenLabs Music for audio; its ElevenLabs voice cloning page says a clone needs under two minutes of clean audio and works in 29 languages. Plans are priced per seat in credits: 400 a month on Starter, 2,000 on Plus and 5,000 on Max (8,000 or 10,000 as options), with up to 5, 10 or 20 seats. InVideo's help center says timeline edits and exports use no credits, while generation, transcripts and paid stock do, and that unused plan credits do not roll over. Full details in <a href=\"/invideo-ai-pricing.html\">InVideo AI pricing explained</a>.",
   "pros": ["A full video from one prompt, edited by describing changes", "Many generative models (Seedance, Kling, Veo) under one credit balance", "Timeline edits and exports use no credits (per InVideo)"],
   "cons": ["No free plan listed on the pricing page", "Priced per seat, and unused credits do not roll over"]},
  {"tool": "Fliki", "label": "Pick for voice-led videos", "best_for": "Creators whose videos are carried by narration, in many languages", "free": "Yes: 3 credits a month, 720p, with a watermark (per Fliki)",
@@ -1131,11 +1131,11 @@ ARTICLES = [
 <tr><td>Free option</td><td>None listed on the pricing page</td><td>Free: 3 credits a month, 720p, watermark, no commercial rights</td></tr>
 <tr><td>Entry paid plan</td><td>Starter: $10 per seat/month billed yearly ($120 a year), shown as 50% off $20</td><td>Standard: $28 per user/month billed monthly; yearly billing shown at 40% off</td></tr>
 <tr><td>Higher plans</td><td>Plus: $30 per seat/month billed yearly ($360 a year), shown as 50% off $60; Max: $37 per seat/month billed yearly, shown as 75% off $150 ("$450 today for 1 year. Then $1,800/year")</td><td>Premium: $88 per user/month billed monthly; Enterprise: custom pricing</td></tr>
-<tr><td>Credits a month</td><td>400, 2,000 or 5,000 per seat; timeline edits and exports use none</td><td>3, 180 or 600; voiceover by the minute, AI video by the second, every export charged</td></tr>
+<tr><td>Credits a month</td><td>400, 2,000 or 5,000 per seat (Max also 8,000 or 10,000); timeline edits and exports use none</td><td>3, 180 or 600; voiceover by the minute, AI video by the second, every export charged</td></tr>
 <tr><td>Voices and cloning</td><td>ElevenLabs among its audio models; ElevenLabs voice cloning in 29 languages</td><td>300 standard voices on Free, 2,000+ on Premium, in 80+ languages; 1 clone on Standard, 3 on Premium</td></tr>
 <tr><td>Generative video</td><td>Seedance 2.6 (4K on Plus and Max), Kling 4.5, Google Veo 3.1 and more</td><td>Seedance 2.5, Veo 3.1, Kling 3 and more</td></tr>
 </table></div>
-<p class="small-note">Prices in US dollars as displayed on <a href="https://invideo.io/pricing/" rel="nofollow noopener" target="_blank">InVideo's pricing page</a> and <a href="https://fliki.ai/pricing" rel="nofollow noopener" target="_blank">Fliki's pricing page</a> on December 29, 2026, during their Christmas sales (InVideo: "Up to 75% off" on yearly plans; Fliki: 40% off yearly Standard and Premium). InVideo says its plans differ by region. Other details: each vendor's official product pages, Fliki's credits guide and InVideo's help center. Plans and limits change often: check them before you buy.</p>"""),
+<p class="small-note">Prices in US dollars as displayed on <a href="https://invideo.io/pricing/" rel="nofollow noopener" target="_blank">InVideo's pricing page</a> and <a href="https://fliki.ai/pricing" rel="nofollow noopener" target="_blank">Fliki's pricing page</a> on January 1, 2027, during their Christmas sales (InVideo: "Up to 75% off" on yearly plans; Fliki: 40% off yearly Standard and Premium). InVideo says its plans differ by region. Other details: each vendor's official product pages, Fliki's credits guide and InVideo's help center. Plans and limits change often: check them before you buy.</p>"""),
  ("Which one for your job?", """<ul>
 <li><strong>A faceless YouTube video or Short from one idea:</strong> InVideo AI, which writes the script and builds the scenes from your prompt.</li>
 <li><strong>A narrated explainer from a script you already wrote:</strong> Fliki, which voices your text scene by scene, with a wide choice of voices.</li>
@@ -1149,7 +1149,7 @@ ARTICLES = [
 "faq": [
  ("Is Fliki better than InVideo AI?", "Neither is better overall. InVideo AI suits videos built from a prompt, with generated scenes and editing by plain-language commands; Fliki suits narration-led videos made from your own text, with many voices and languages."),
  ("Do InVideo AI and Fliki have free plans?", "Fliki's pricing page lists a Free plan with 3 credits a month, 720p exports, a watermark and no commercial rights. InVideo's pricing page lists only paid plans, although its FAQ says a cancelled account moves to a Free plan."),
- ("Which is cheaper, InVideo AI or Fliki?", "On December 29, 2026, during both Christmas sales, InVideo's Starter was shown at $10 per seat a month billed yearly, and Fliki's Standard at $28 per user a month billed monthly, with 40% off yearly billing. They count credits differently, so compare what one of your videos costs in each."),
+ ("Which is cheaper, InVideo AI or Fliki?", "On January 1, 2027, during both Christmas sales, InVideo's Starter was shown at $10 per seat a month billed yearly, and Fliki's Standard at $28 per user a month billed monthly, with 40% off yearly billing. They count credits differently, so compare what one of your videos costs in each."),
  ("Can I clone my voice in InVideo AI or Fliki?", "Yes in both. Fliki lists 1 voice clone on Standard and 3 on Premium, from a 30-second sample. InVideo's ElevenLabs voice cloning page says a clone needs under two minutes of clean audio and works in 29 languages, without naming the plans."),
 ],
 },
@@ -1357,11 +1357,11 @@ ARTICLES = [
   "body": "Descript turns your interview into a document you edit: delete a sentence in the transcript and it disappears from the audio or video. It also removes filler words, adds captions and translates transcripts, which makes it the natural pick when the interview is content you'll publish rather than notes you'll read. Per Descript, the free plan includes one media hour a month with watermarked 720p exports.",
   "pros": ["Edit audio and video by editing text", "Filler-word removal and captions", "Free plan to try it on a real episode"],
   "cons": ["Fewer transcription languages than Sonix or Happy Scribe", "More tool than you need if you only want a transcript"]},
- {"tool": "Fireflies.ai", "label": "Best free plan", "best_for": "Interviews held on Zoom, Google Meet or Teams, plus occasional uploads", "free": "Yes, free forever plan (per Fireflies)",
+ {"tool": "Fireflies.ai", "label": "Best free plan", "best_for": "Interviews held on Zoom, Google Meet or Teams, plus occasional uploads", "free": "Yes, a free forever plan, with conditions (per Fireflies)",
   "note": "Rich and well-connected, generous by the glass.",
-  "body": "Fireflies is first a meeting note taker: it joins your video calls, transcribes them and writes a summary. For interviews it also accepts uploaded audio and video files on the free plan, and per Fireflies it transcribes in 100+ languages. The free plan has limited storage and AI summaries, but it is the easiest way to transcribe remote interviews at no cost. Read our <a href=\"/blog/is-fireflies-ai-free.html\">Is Fireflies.ai free?</a> note for the details.",
+  "body": "Fireflies is first a meeting note taker: it joins your video calls, transcribes them and writes a summary. For interviews it also accepts uploaded audio and video files on the free plan, and per Fireflies it transcribes in 100+ languages. The free plan has limited storage and AI summaries, and for accounts created since September 1, 2026, Fireflies' help center says it includes 3 meeting transcriptions by default: unlimited transcription of shared bot meetings requires the notetaker to join all your calls with a web-conference link and to send the recap to everyone on the invite, interviewees included. Read our <a href=\"/blog/is-fireflies-ai-free.html\">Is Fireflies.ai free?</a> note for the details.",
   "pros": ["Free forever plan with file uploads", "Joins video calls automatically", "Searchable library of every interview"],
-  "cons": ["Built for meetings more than for quote-checking", "Free plan storage is limited"]},
+  "cons": ["Built for meetings more than for quote-checking", "Free plan: 3 transcriptions by default for new accounts, limited storage"]},
 ],
 "how_to_choose": """<ul>
 <li><strong>You upload recordings and need speaker labels and quotes you can check fast?</strong> Sonix.</li>
@@ -1648,7 +1648,7 @@ ARTICLES = [
   "cons": ["Credit-based plans can run out on long or frequent videos", "Free videos are watermarked and capped at 1 minute"]},
  {"tool": "Colossyan", "label": "Best for interactive training", "best_for": "L&D teams that need quizzes, branching and LMS tracking", "free": "Yes, a free Starter plan, no credit card required (per Colossyan)",
   "note": "Bright and educational, poured straight into the LMS.",
-  "body": "Colossyan is the closest like-for-like replacement for Synthesia in corporate learning, with a stronger focus on the lesson itself. Per Colossyan, its AI agent drafts videos from PDFs, Word documents, PowerPoint decks or a script, and you add quizzes, branching and click-to-continue prompts in the editor. It lists 300+ stock avatars and 120+ languages, with narration, on-screen text and interactive elements localized together. SCORM export, which Synthesia keeps for its Team plan and above, is included from Colossyan's Professional plan. See the details in our <a href=\"/synthesia-vs-colossyan.html\">Synthesia vs Colossyan</a> pairing.",
+  "body": "Colossyan is the closest like-for-like replacement for Synthesia in corporate learning, with a stronger focus on the lesson itself. Per Colossyan, its AI agent drafts videos from PDFs, Word documents, PowerPoint decks or a script, and you add quizzes, branching and click-to-continue prompts in the editor. It lists 300+ stock avatars and 120+ languages, with narration, on-screen text and interactive elements localized together. SCORM export, which Synthesia keeps for its Enterprise plan, is included from Colossyan's Professional plan. See the details in our <a href=\"/synthesia-vs-colossyan.html\">Synthesia vs Colossyan</a> pairing.",
   "pros": ["Document and slide-to-video workflow", "Quizzes and branching, trackable in an LMS", "SCORM export from the mid-tier plan"],
   "cons": ["Fewer languages listed than Synthesia's 140+", "Monthly limits on minutes and exports on self-serve plans"]},
  {"tool": "Elai.io", "label": "Best for slides-to-video", "best_for": "Small training and customer-education teams turning PowerPoint decks into narrated videos", "free": "Yes, a Free plan with 1 minute of video (per Elai's pricing page)",
@@ -1694,7 +1694,7 @@ ARTICLES = [
 "h1": "The best Otter.ai alternatives, paired to the way you meet",
 "description": "The best Otter.ai alternatives compared: Fireflies.ai, tl;dv, Fathom and Notta for CRM notes, clips, free unlimited recording and multilingual transcription.",
 "read": 8,
-"intro": """<p>Looking for the best Otter.ai alternatives? Otter remains a reference for live transcription: you read the transcript as people speak, and its phone apps make it easy to record a class or an interview. But its free plan caps the length of each conversation, and its AI transcription covers a short list of languages. If your calls run long, happen in Italian or Portuguese, or need to land in a CRM, another note taker may be a better pairing.</p>
+"intro": """<p>Looking for the best Otter.ai alternatives? Otter remains a reference for live transcription: you read the transcript as people speak, and its phone apps make it easy to record a class or an interview. But its free plan caps the length of each conversation, and its AI transcription covers 25 languages, far fewer than some rivals. If your calls run long, happen in a language Otter does not list, or need to land in a CRM, another note taker may be a better pairing.</p>
 <p>We built this guide from each vendor's official website, pricing page and help center, as of December 2026. We did not run tests of our own and we do not quote prices, because plans change often: check the official pages before you pay. For the wider field, including Otter itself, see our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a>; if you mostly transcribe recorded interviews rather than live calls, our <a href="/best-ai-transcription-software-for-interviews.html">transcription software guide</a> is a better fit.</p>""",
 "verdict": """<ul>
 <li><strong>Best overall alternative, for teams and sales calls:</strong> Fireflies.ai.</li>
@@ -1707,17 +1707,17 @@ ARTICLES = [
 "tool": "Fireflies.ai",
 "label": "Best overall alternative",
 "best_for": "Teams that want every call searchable and notes pushed into their CRM and project tools",
-"free": "Yes, with limited storage (per Fireflies)",
+"free": "Yes, with limited storage and 3 transcriptions by default for new accounts (per Fireflies)",
 "note": "Full-bodied and structured, built to age in your CRM.",
-"body": """Fireflies covers what most people use Otter for, then goes further after the call. It joins Zoom, Google Meet and Teams, records and transcribes, writes AI summaries, and keeps every meeting in a searchable archive. Its pricing page cites transcription in 100+ languages, against Otter's short list, and its paid plans add conversation intelligence for sales and customer teams. Integrations are its main strength: notes can flow automatically to CRMs, Slack and project tools. What you give up is Otter's live transcript; Fireflies notes arrive after the call. Our <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a> pairing compares them point by point, and <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> explains the free plan.""",
+"body": """Fireflies covers what most people use Otter for, then goes further after the call. It joins Zoom, Google Meet and Teams, records and transcribes, writes AI summaries, and keeps every meeting in a searchable archive. Its pricing page cites transcription in 100+ languages, against Otter's 25, and its paid plans add conversation intelligence for sales and customer teams. Integrations are its main strength: notes can flow automatically to CRMs, Slack and project tools. Fireflies also lists real-time notes and live transcriptions, from its Free plan; Otter's live transcript remains the one built to be read and annotated during the call. Our <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a> pairing compares them point by point, and <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> explains the free plan.""",
 "pros": [
 "Transcription in 100+ languages, per Fireflies",
 "Deep integrations with CRMs, Slack and project tools",
 "Conversation analytics for sales and customer teams"
 ],
 "cons": [
-"No live transcript to follow during the call",
-"Free plan storage is capped"
+"Live transcript less central than on Otter",
+"Free plan: capped storage, 3 transcriptions by default for new accounts"
 ]
 },
 {
@@ -1774,14 +1774,14 @@ ARTICLES = [
 ],
 "extra": [
 ["When to stay with Otter",
-"""<p>Switching is not always the right move. Otter is still the better pairing if you want to read and highlight the transcript while the conversation is happening, or if you mostly record lectures and interviews on your phone. Per Otter's pricing page, its free Basic plan includes a monthly allowance of transcription minutes with a cap per conversation, and AI transcription covers English, Spanish, French, German, Japanese and Chinese. If those limits fit you, there is little reason to move. If you use Google Meet, our walkthrough on <a href="/blog/how-to-use-tldv-with-google-meet.html">how to use tl;dv with Google Meet</a> shows what a switch looks like in practice.</p>
+"""<p>Switching is not always the right move. Otter is still the better pairing if you want to read and highlight the transcript while the conversation is happening, or if you mostly record lectures and interviews on your phone. Per Otter's pricing page, its free Basic plan includes a monthly allowance of transcription minutes with a cap per conversation, and AI transcription covers 25 languages. If those limits fit you, there is little reason to move. If you use Google Meet, our walkthrough on <a href="/blog/how-to-use-tldv-with-google-meet.html">how to use tl;dv with Google Meet</a> shows what a switch looks like in practice.</p>
 <div class="table-scroll"><table class="compare">
 <tr><th></th><th>Core strength</th><th>Free option</th><th>Languages</th></tr>
-<tr><td>Fireflies.ai</td><td>Searchable archive, CRM integrations</td><td>Yes, storage capped</td><td>100+ (per Fireflies)</td></tr>
+<tr><td>Fireflies.ai</td><td>Searchable archive, CRM integrations</td><td>Yes: storage capped, 3 transcriptions by default for new accounts</td><td>100+ (per Fireflies)</td></tr>
 <tr><td>tl;dv</td><td>Video clips, multi-meeting reports</td><td>Yes, free forever</td><td>AI summaries in 100+ (per tl;dv)</td></tr>
 <tr><td>Fathom</td><td>Unlimited free recordings and summaries</td><td>Yes, free forever</td><td>See Fathom's site</td></tr>
 <tr><td>Notta</td><td>Transcription and translation</td><td>Yes, 120 minutes a month, 3 minutes per conversation</td><td>58 (per Notta)</td></tr>
-<tr><td>Otter.ai</td><td>Live transcript, phone apps</td><td>Yes, minutes and conversation length capped</td><td>6 (per Otter)</td></tr>
+<tr><td>Otter.ai</td><td>Live transcript, phone apps</td><td>Yes, minutes and conversation length capped</td><td>25 (per Otter)</td></tr>
 </table></div>
 <p class="small-note">Sources: each vendor's official website and pricing page, December 2026. Plans and limits change often: check them before you buy.</p>"""]
 ],
@@ -1794,8 +1794,8 @@ ARTICLES = [
 </ul>""",
 "faq": [
 ("What is the best free alternative to Otter.ai?", "Fathom, for most people: its pricing page describes a free-forever plan with unlimited recordings and transcriptions and instant AI summaries. tl;dv also has a free-forever plan."),
-("Which Otter alternative supports the most languages?", "Fireflies.ai cites transcription in 100+ languages and tl;dv cites AI summaries in 100+ languages; Notta cites 58 languages with real-time translation. Otter's AI transcription covers six languages, per its pricing page."),
-("Is there an Otter alternative with a live transcript?", "Notta offers real-time transcription and translation during meetings. Fireflies.ai, tl;dv and Fathom focus on notes and summaries after the call."),
+("Which Otter alternative supports the most languages?", "Fireflies.ai cites transcription in 100+ languages and tl;dv cites AI summaries in 100+ languages; Notta cites 58 languages with real-time translation. Otter's AI transcription covers 25 languages, per its pricing page."),
+("Is there an Otter alternative with a live transcript?", "Notta offers real-time transcription and translation during meetings, and Fireflies.ai lists real-time notes and live transcriptions from its Free plan. tl;dv and Fathom focus on notes and summaries after the call."),
 ("Which Otter.ai alternative works best with a CRM?", "Fireflies.ai is the strongest on integrations; tl;dv syncs with HubSpot, Salesforce and Pipedrive on paid plans; Fathom offers CRM field sync on its Business plan; Notta lists CRM and Zapier integration on its Business plan."),
 ],
 },
@@ -1936,9 +1936,9 @@ ARTICLES = [
             'note': 'Clean and well structured, made for the classroom.',
             'body': 'Murf is built as a voiceover studio: paste a script, pick one of its 200+ voices in 35+ languages, then adjust pitch, speed, pauses and pronunciation per sentence or per word, '
                     "per Murf. It plugs into Canva, Google Slides and PowerPoint. Murf's help center says the free trial includes all voices and 10 minutes of generation but no downloads, and that "
-                    'all paid plans include commercial rights. Voice cloning is offered through the Murf API to Enterprise customers.',
+                    'all paid plans include commercial rights. Its pricing page lists custom voice clones as an Enterprise add-on in Studio, and instant voice clones on every Murf API plan.',
             'pros': ['Studio timeline to sync voice with slides and video', 'Word-level control of pronunciation and pauses', 'Commercial rights on every paid plan (per Murf)'],
-            'cons': ['Free trial cannot download audio', 'Voice cloning limited to Enterprise API customers']},
+            'cons': ['Free trial cannot download audio', 'No voice cloning on the Studio\'s self-serve plans']},
            {'tool': 'WellSaid',
             'label': 'Best for governed team voices',
             'best_for': 'L&D, marketing and product teams that need consistent, licensed voiceovers',
@@ -1989,13 +1989,13 @@ ARTICLES = [
           'Murf is better for structured voiceovers synced with slides; ElevenLabs is better for expressive voices, cloning and dubbing. See our ElevenLabs vs Murf comparison.')]},
 {'slug': 'elevenlabs-pricing',
  'category': 'Pricing',
- 'checked': '2026-12-17',
+ 'checked': '2027-01-01',
  'title': 'ElevenLabs Pricing Explained (2026): Every Plan Compared',
  'h1': 'ElevenLabs pricing explained: which plan fits your voice work?',
  'description': 'ElevenLabs pricing explained from its official page: Free, Starter, Creator, Pro, Scale, Business and Enterprise, credits, licence and which plan to pick.',
  'read': 6,
  'intro': '<p>ElevenLabs pricing looks simple until you meet the word "credits". Every plan gives you a monthly credit allowance, and features such as the commercial licence and voice cloning unlock '
-          'plan by plan. This page lists every plan as ElevenLabs displayed it on its official pricing page on December 17, 2026, then tells you which one fits which kind of work.</p>\n'
+          'plan by plan. This page lists every plan as ElevenLabs displayed it on its official pricing page on January 1, 2027, then tells you which one fits which kind of work.</p>\n'
           '<p>We copy prices and allowances from the official page and re-check them on the 1st of every month. We did not run tests of our own. Prices are in US dollars and, per ElevenLabs, exclude '
           'taxes.</p>',
  'verdict': '<ul>\n'
@@ -2007,19 +2007,22 @@ ARTICLES = [
  'plans': {'tool': 'ElevenLabs',
            'source': 'https://elevenlabs.io/pricing',
            'head': ['Plan', 'Billed monthly', 'Billed yearly', 'Credits a month', 'What it adds'],
-           'rows': [['Free', '$0', '—', '10k', 'Text to speech, speech to text and a few Studio projects; no commercial licence listed'],
+           'rows': [['Free', '$0', '—', '10k', 'Text to speech, speech to text and 3 Studio projects; no commercial licence listed'],
                     ['Starter', '$6/month', '$60/year', '30k', 'Commercial licence, Instant Voice Cloning, Dubbing Studio, music for commercial use'],
                     ['Creator', '$22/month', '$220/year', '121k', 'Professional Voice Cloning, option to buy additional credits'],
                     ['Pro', '$99/month', '$990/year', '600k', '44.1 kHz PCM audio via the API, 192 kbps audio'],
                     ['Scale', '$299/month', '$2,990/year', '1.8M', '3 Professional Voice Clones, 660 custom voice slots, service-account API keys'],
                     ['Business', '$990/month', '$9,900/year', '6M', '10 Professional Voice Clones, low-latency text to speech'],
                     ['Enterprise', 'Price not public', 'Price not public', 'Custom', 'Custom terms, DPA/SLA, HIPAA BAAs, custom SSO, volume discounts']],
-           'note': 'First-month offers shown on Starter and Creator are not included. Prices exclude taxes (per ElevenLabs).'},
+           'note': 'The first-month offers shown that day ($1 for Starter and $11 for Creator, usable once, until January 12) are not included. Prices exclude taxes (per ElevenLabs).'},
  'picks': [],
  'extra': [('What a credit buys',
-            '<p>ElevenLabs counts usage in credits rather than minutes, and each feature (text to speech, dubbing, sound effects and others) uses credits at its own rate, which also depends on the '
-            "model you pick. The pricing page does not convert credits into a fixed number of audio minutes, so we don't either: run your usual script on the free plan and look at how many credits "
-            'it used, then multiply by your monthly volume.</p>'),
+            '<p>ElevenLabs counts usage in credits, one pool shared by all its products. Per the pricing page FAQ, text to speech on the website uses 1 credit per character on every model; through the '
+            'API, Eleven v4, v3 and Multilingual v2 also use 1 credit per character, and Turbo, Flash and v3 Conversational use 0.5. Other features have their own rates: 330 credits per minute of speech '
+            'to text, 200 per sound effect, 1,000 per minute for the voice changer and the voice isolator, and 2,000 to 13,500 per minute of dubbing depending on the product.</p>'
+            '<p>The comparison table now also converts each plan into approximate minutes of text to speech: about 10 on Free, 30 on Starter, 121 on Creator, 600 on Pro, 1,800 on Scale and 6,000 on '
+            'Business, with an extra minute at about $0.20 on Starter, $0.18 on Creator and $0.17 on the plans above (about $0.36 on Free). Treat these as estimates: run your usual script on the free '
+            'plan, look at how many credits it used, then multiply by your monthly volume. On paid plans, unused credits roll over for up to two months, up to twice the monthly quota; not on Free.</p>'),
            ('Which plan for which profile',
             '<ul>\n'
             '<li><strong>Hobbyist or student:</strong> Free to learn the tool; move to Starter the day you publish anything commercial.</li>\n'
@@ -2036,7 +2039,7 @@ ARTICLES = [
                   '(from Starter) or a professional voice clone (from Creator). Compare with <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf</a> and read <a '
                   'href="/blog/is-elevenlabs-free.html">Is ElevenLabs free?</a> before paying.</p>',
  'faq': [('How much does ElevenLabs cost per month?',
-          "On December 17, 2026, ElevenLabs' pricing page showed Starter at $6 a month, Creator at $22, Pro at $99, Scale at $299 and Business at $990 when billed monthly, with lower yearly prices "
+          "On January 1, 2027, ElevenLabs' pricing page showed Starter at $6 a month, Creator at $22, Pro at $99, Scale at $299 and Business at $990 when billed monthly, with lower yearly prices "
           'and a free plan. Enterprise is priced on request.'),
          ('Does the ElevenLabs free plan allow commercial use?',
           'The free plan does not list a commercial licence on the pricing page; Starter is the first plan that lists it. See our article on commercial use for details.'),
@@ -2176,12 +2179,12 @@ ARTICLES = [
 {
 "slug": "synthesia-pricing",
 "category": "Pricing",
-"checked": "2026-12-20",
+"checked": "2027-01-01",
 "title": "Synthesia Pricing Explained (2026): Every Plan Compared",
 "h1": "Synthesia pricing explained: which plan fits your videos?",
 "description": "Synthesia pricing explained from its official page: Basic, Starter, Pro, Team and Enterprise, what a credit buys in video minutes and which plan to pick.",
 "read": 6,
-"intro": """<p>Synthesia pricing now runs on credits. Every plan comes with a credit allowance, and the same pool pays for avatar videos, dubbing, surveys and Syren, its AI video agent. This page lists every plan as Synthesia displayed it on its official pricing page on December 20, 2026, then tells you which one fits which kind of work.</p>
+"intro": """<p>Synthesia pricing now runs on credits. Every plan comes with a credit allowance, and the same pool pays for avatar videos, dubbing, surveys and Syren, its AI video agent. This page lists every plan as Synthesia displayed it on its official pricing page on January 1, 2027, then tells you which one fits which kind of work.</p>
 <p>We copy prices and allowances from the official page and re-check them on the 1st of every month. We did not run tests of our own. Prices are in US dollars, as displayed with the page's "Monthly" and "Yearly" toggles.</p>""",
 "verdict": """<ul>
 <li><strong>Just testing avatars:</strong> Basic, free, but videos carry a Synthesia watermark.</li>
@@ -2193,12 +2196,12 @@ ARTICLES = [
 "plans": {"tool": "Synthesia",
           "source": "https://www.synthesia.io/pricing",
           "head": ["Plan", "Billed monthly", "Billed yearly", "Credits", "What it lists"],
-          "rows": [["Basic", "$0/month", "—", "500 a month", "Free allowance of 10 minutes of Studio video creation or dubbing and 3 survey responses; 9 AI avatars, 1 editor; videos carry a Synthesia watermark"],
+          "rows": [["Basic", "$0/month", "—", "500 a month", "Free allowance of 10 minutes of Studio video creation or dubbing and 3 survey responses; 9 AI avatars, 1 editor; Syren videos capped at 3 minutes; videos carry a Synthesia watermark"],
                    ["Starter", "$19/month", "$14/month ($168 billed yearly)", "1,250 a month, or 15,000 a year", "Download your content, remove the Synthesia logo, 125+ AI avatars, 3 personal avatars, 1 editor and 3 guests, chat/email support"],
                    ["Pro", "$89/month", "$59/month ($708 billed yearly)", "6,000 a month, or 72,000 a year (higher credit levels available)", "5 Personal Avatars, branded video pages, interactive videos, custom fonts, 180+ AI avatars, 5 guests, priority chat/email support"],
                    ["Team", "$99/month for 1 member", "$79/month for 1 member ($948 billed yearly)", "6,000 a month, or 72,000 a year, shared (higher credit levels available)", "Up to 5 team members (each added member $20/mo), unlimited guests, shared credit pool, 1-Click Translations into 140+ languages, unlimited Personal Avatars, live collaboration, Brand Kits"],
                    ["Enterprise", "Price not public", "Price not public", "Custom credit volumes", "Unlimited Studio video minutes (fair usage policy applies), custom number of members, multiple workspaces, SAML/SSO and SCIM, SCORM export, 240+ AI avatars, Customer Success Manager"]],
-          "note": "The first-month and Holiday Sale discounts shown on the page that day are not included: these are the standard prices displayed next to them. The page does not say whether prices include taxes."},
+          "note": "The New Year offer shown on the page that day (for new customers and free-plan users, until January 11, 2027: a lower first billing period, and on Team 2 extra members at no charge) is not included: these are the standard prices displayed next to it. The page does not say whether prices include taxes."},
 "picks": [],
 "extra": [
  ("What a credit buys", """<p>Synthesia's pricing page describes credits as "the shared currency across all AI usage-based features", one common pool for everything you create. Its FAQ gives these rates:</p>
@@ -2209,6 +2212,7 @@ ARTICLES = [
 <li><strong>Syren:</strong> a 1-minute video "typically uses 1,000-2,000 credits", and actual usage may vary.</li>
 </ul>
 <p>Synthesia's own conversion on the plan table: Starter's credits make up to about 12 minutes of Studio video a month (about 150 minutes a year on the yearly plan), and Pro's or Team's entry level up to about 60 minutes a month (about 720 a year). The free allowance of 10 minutes of Studio video a month comes on top of paid credits, per the page.</p>
+<p>Synthesia's help center ("What are credits, and how do they work on self-serve plans?") counts the same allowances differently: it says every plan keeps Basic's 500 credits a month, so Starter totals 1,750 credits a month and Pro 6,500, the 1,250 and 6,000 shown on the pricing page being the extra credits, and it gives each workspace 10 free survey responses a month where the pricing page says 3.</p>
 <p>Three rules to know before you pick. Unused credits do not roll over: the allowance resets each billing period, while yearly plans get the year's credits upfront. If you run out, video creation and survey collection pause until the plan renews, unless you buy extra credits or move up a level. Credits bought separately are valid for 12 months.</p>"""),
  ("What a seat buys", """<p>Basic, Starter and Pro are one-editor plans: the table lists 1 editor, plus 3 guests on Starter and 5 on Pro. Guests are there to comment, not to produce. Team is the first plan built for several editors: its price is displayed for 1 member, each added member is listed at $20 a month, up to 5 in total, and everyone draws on the same credit pool. Adding a colleague therefore adds a seat, not credits. Enterprise lists a custom number of members and several workspaces.</p>"""),
  ("Which plan for which profile", """<ul>
@@ -2230,7 +2234,7 @@ ARTICLES = [
 ],
 "how_to_choose": """<p>Count the minutes of new avatar video you really publish in a month, multiply by about 100 credits, then pick the smallest plan that covers it with some margin; you can change plans from Settings at any time, per Synthesia. Check two things before paying: how many people need to edit (Team), and whether your LMS needs SCORM (Enterprise). Compare with <a href="/synthesia-vs-heygen.html">Synthesia vs HeyGen</a> and <a href="/synthesia-vs-invideo.html">Synthesia vs InVideo AI</a>, and see the wider field in our <a href="/best-ai-video-generators.html">best AI video generators</a>.</p>""",
 "faq": [
- ("How much does Synthesia cost per month?", "On December 20, 2026, Synthesia's pricing page showed Basic at $0, Starter at $19 a month, Pro at $89 and Team at $99 for 1 member when billed monthly. Yearly billing was shown at $14, $59 and $79 a month. Enterprise is priced on request."),
+ ("How much does Synthesia cost per month?", "On January 1, 2027, Synthesia's pricing page showed Basic at $0, Starter at $19 a month, Pro at $89 and Team at $99 for 1 member when billed monthly. Yearly billing was shown at $14, $59 and $79 a month. Enterprise is priced on request."),
  ("Is there a free Synthesia plan?", "Yes. The Basic plan is listed at $0 with 500 credits a month and a free allowance of 10 minutes of Studio video creation or dubbing. Videos carry a Synthesia watermark."),
  ("How many minutes of video do Synthesia credits buy?", "Synthesia says a typical finished minute of Studio video uses about 100 credits, more if the avatar is on screen throughout. It lists Starter at up to about 12 minutes a month and Pro at up to about 60."),
  ("Do unused Synthesia credits roll over?", "No. Per the pricing page, the plan's allowance and credits reset each billing period. On annual plans the year's credits are available upfront, and credits bought separately are valid for 12 months."),
@@ -2327,14 +2331,14 @@ ARTICLES = [
   "cons": ["AI notes on the free plan stop after your first 10 meetings (per tl;dv)", "CRM field mapping starts on a paid plan"]},
  {"tool": "Fathom", "label": "Best free alternative", "best_for": "Solo users and small teams who want unlimited recordings and summaries without paying", "free": "Yes, free forever: unlimited recordings and transcriptions (per Fathom)",
   "note": "Generous and easy-drinking, the house wine you pour every day.",
-  "body": "If Fireflies' free storage cap or limited AI summaries are the problem, start with Fathom. Its pricing page describes a free-forever plan with unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls, and a choice of bot capture or bot-free capture, which it labels a beta feature for Mac. It captures Zoom, Google Meet and Microsoft Teams calls. Paid plans add advanced summaries and AI-generated action items, then a shared team workspace with Ask Fathom across team calls, and CRM field sync, Deal View and coaching metrics on the Business plan. The trade-off is languages: Fathom's language page lists seven for transcription and summaries (English, Spanish, French, German, Italian, Dutch and Portuguese), against 100+ on Fireflies. See <a href=\"/fireflies-vs-fathom.html\">Fireflies vs Fathom</a> for the point-by-point view.",
+  "body": "If Fireflies' free storage cap or limited AI summaries are the problem, start with Fathom. Its pricing page describes a free-forever plan with unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls, and a choice of bot capture or bot-free capture, which it labels a beta feature for Mac. It captures Zoom, Google Meet and Microsoft Teams calls. Paid plans add advanced summaries and AI-generated action items, then a shared team workspace with Ask Fathom across team calls, and CRM field sync, Deal View and coaching metrics on the Business plan. The trade-off is languages: Fathom's help center lists transcripts in 38 languages, but translates summaries automatically only for calls in Spanish, Portuguese, German, French, Italian and Dutch, against 100+ transcription languages on Fireflies. See <a href=\"/fireflies-vs-fathom.html\">Fireflies vs Fathom</a> for the point-by-point view.",
   "pros": ["Unlimited recordings and transcriptions on the free plan (per Fathom)", "Instant AI summaries, clips and search across calls", "Bot or bot-free capture"],
-  "cons": ["Seven languages for transcription and summaries (per Fathom)", "CRM field sync sits on the Business plan"]},
+  "cons": ["Automatic summary translation in six languages besides English (per Fathom)", "CRM field sync sits on the Business plan"]},
  {"tool": "Otter.ai", "label": "Best for live transcripts", "best_for": "Students, journalists and teams who read the transcript live or record in person on a phone", "free": "Yes: 300 minutes a month, up to 30 minutes per conversation (per Otter)",
   "note": "A classic, dependable vintage.",
-  "body": "Otter is the pick when the transcript itself is the product. Its pricing page lists live transcription, a notetaker that joins Zoom, Microsoft Teams and Google Meet, and iOS and Android apps for recording a lecture or an interview in the room. The free Basic plan includes 300 transcription minutes per user per month with a 30-minute cap per conversation; Pro raises that to 1,200 minutes and 90 minutes, and Business lists unlimited meeting minutes with a 4-hour cap. Otter lists AI transcription in 17 languages, including English, French, Spanish, German, Japanese and Mandarin Chinese, so it is narrower than Fireflies for multilingual teams. Each plan also includes a monthly number of AI Chat queries. Our <a href=\"/fireflies-vs-otter.html\">Fireflies vs Otter</a> pairing goes deeper.",
+  "body": "Otter is the pick when the transcript itself is the product. Its pricing page lists live transcription, a notetaker that joins Zoom, Microsoft Teams and Google Meet, and iOS and Android apps for recording a lecture or an interview in the room. The free Basic plan includes 300 transcription minutes per user per month with a 30-minute cap per conversation; Pro raises that to 1,200 minutes and 90 minutes, and Business lists unlimited meeting minutes with a 4-hour cap. Otter lists AI transcription in 25 languages, including English, French, Spanish, German, Japanese and Mandarin Chinese, so it is narrower than Fireflies for multilingual teams. Each plan also includes a monthly number of AI Chat queries. Our <a href=\"/fireflies-vs-otter.html\">Fireflies vs Otter</a> pairing goes deeper.",
   "pros": ["Live transcription listed on the free plan", "Phone apps for in-person recording", "Clear, published limits on every plan"],
-  "cons": ["Per-conversation caps on Basic and Pro", "17 languages against 100+ on Fireflies"]},
+  "cons": ["Per-conversation caps on Basic and Pro", "25 languages against 100+ on Fireflies"]},
  {"tool": "Read AI", "label": "Best beyond meetings", "best_for": "People who want one assistant to search meetings, email and chat, with feedback on how they speak", "free": "Yes: 5 meetings a month, up to 1 hour each (per Read AI)",
   "note": "A broad blend that reaches well past the meeting room.",
   "body": "Read AI takes a wider view than Fireflies. It describes itself as an AI assistant that works across your workday: meetings, emails, messages, documents and connected storage, with enterprise search that brings together meeting notes, email threads and Slack or Teams conversations. Ask Read is listed on every plan, including Free. It also puts more weight on the people in the call: Speaker Coach gives feedback on speaking pace, filler words and participant engagement. Read AI works with Zoom, Microsoft Teams and Google Meet, lists apps for Windows, macOS, Android and iOS plus a Chrome extension, and cites 20+ languages. Two limits to know before you switch: the free plan covers 5 meetings a month, and audio and video playback is listed only from the Enterprise plan up. See <a href=\"/fireflies-vs-read-ai.html\">Fireflies vs Read AI</a>.",
@@ -2346,8 +2350,8 @@ ARTICLES = [
 <div class="table-scroll"><table class="compare">
 <tr><th></th><th>Built for</th><th>Free plan</th><th>Languages listed</th><th>Ways to record</th></tr>
 <tr><td>tl;dv</td><td>Multilingual teams, CRM notes, EU data</td><td>Yes; AI notes for your first 10 meetings</td><td>100+</td><td>Bot, bot-free desktop app, extension, mobile app</td></tr>
-<tr><td>Fathom</td><td>Free notes for individuals and small teams</td><td>Yes, free forever: unlimited recordings and transcriptions</td><td>7 for transcription and summaries</td><td>Bot, or bot-free capture (beta, Mac)</td></tr>
-<tr><td>Otter.ai</td><td>Live transcripts, lectures, interviews</td><td>Yes: 300 minutes a month, 30 minutes per conversation</td><td>17</td><td>Notetaker on Zoom, Teams and Meet; iOS and Android apps</td></tr>
+<tr><td>Fathom</td><td>Free notes for individuals and small teams</td><td>Yes, free forever: unlimited recordings and transcriptions</td><td>38 for transcripts; summaries translated automatically in 7</td><td>Bot, or bot-free capture (beta, Mac)</td></tr>
+<tr><td>Otter.ai</td><td>Live transcripts, lectures, interviews</td><td>Yes: 300 minutes a month, 30 minutes per conversation</td><td>25</td><td>Notetaker on Zoom, Teams and Meet; iOS and Android apps</td></tr>
 <tr><td>Read AI</td><td>Search across meetings, email and chat</td><td>Yes: 5 meetings a month, 1 hour each</td><td>20+</td><td>Zoom, Teams and Meet; desktop, mobile and Chrome apps</td></tr>
 <tr><td>Fireflies.ai (for reference)</td><td>Searchable archive, integrations, sales teams</td><td>Yes: 400 minutes of storage per team, limited AI summaries</td><td>100+</td><td>Notetaker on Zoom, Meet and Teams; desktop app</td></tr>
 </table></div>
@@ -2356,7 +2360,7 @@ ARTICLES = [
 ],
 "how_to_choose": """<ul>
 <li><strong>Meetings in several languages, or data that must stay in the EU?</strong> tl;dv; see <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>.</li>
-<li><strong>You just want free, unlimited meeting notes?</strong> Fathom, if your calls are in one of its seven languages.</li>
+<li><strong>You just want free, unlimited meeting notes?</strong> Fathom, if your calls are in one of its 38 transcription languages; it translates summaries automatically only for Spanish, Portuguese, German, French, Italian and Dutch.</li>
 <li><strong>You follow the transcript live, or record classes and interviews on your phone?</strong> Otter.ai.</li>
 <li><strong>You want answers drawn from meetings, email and chat together?</strong> Read AI.</li>
 <li><strong>Notes must land in a CRM?</strong> Compare where each tool puts CRM sync: tl;dv on paid plans, Fathom on Business, Read AI among its premium integrations, Fireflies from Pro.</li>
@@ -2366,7 +2370,7 @@ ARTICLES = [
 "faq": [
  ("What is the best alternative to Fireflies.ai?", "It depends on how you meet: tl;dv for multilingual teams that want EU data storage, Fathom for free unlimited notes, Otter.ai for live transcripts and in-person recording, and Read AI for search across meetings, email and chat."),
  ("Is there a free alternative to Fireflies.ai?", "Yes. Fathom describes a free-forever plan with unlimited recordings and transcriptions. tl;dv, Otter.ai and Read AI also list free plans, each with limits: AI notes for the first 10 meetings on tl;dv, 300 minutes a month on Otter and 5 meetings a month on Read AI."),
- ("Which Fireflies alternative supports the most languages?", "tl;dv cites transcripts and notes in 100+ languages, the same figure Fireflies lists. Read AI cites 20+ languages, Otter.ai lists 17 and Fathom lists seven for transcription and summaries."),
+ ("Which Fireflies alternative supports the most languages?", "tl;dv cites transcripts and notes in 100+ languages, the same figure Fireflies lists. Read AI cites 20+ languages, Otter.ai lists 25 and Fathom lists 38 for transcripts, with summaries translated automatically in seven."),
  ("Can I record meetings without a bot joining the call?", "tl;dv offers a desktop app that records without a bot, and Fathom lists bot-free capture as a beta feature for Mac. Check each vendor's documentation for what is captured, and inform participants yourself."),
 ],
 },
@@ -2374,12 +2378,12 @@ ARTICLES = [
 {
 "slug": "murf-ai-pricing",
 "category": "Pricing",
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "title": "Murf AI Pricing Explained (2026): Every Plan Compared",
 "h1": "Murf AI pricing explained: which plan fits your voiceovers?",
 "description": "Murf AI pricing explained from its official page: Free, Creator, Business and Enterprise, what voice generation hours buy, Dub credits and the API rates.",
 "read": 6,
-"intro": """<p>Murf AI pricing is split into three products: Murf Studio, the voiceover editor most people mean when they say "Murf", Murf Dub for translating videos, and the Murf API for developers. Studio plans are priced by hours of voice generation and by projects, Dub by credits, and the API by characters. This page lists every plan as Murf displayed it on its official pricing page on December 22, 2026, then tells you which one fits which kind of work.</p>
+"intro": """<p>Murf AI pricing is split into three products: Murf Studio, the voiceover editor most people mean when they say "Murf", Murf Dub for translating videos, and the Murf API for developers. Studio plans are priced by hours of voice generation and by projects, Dub by credits, and the API by characters. This page lists every plan as Murf displayed it on its official pricing page on January 1, 2027, then tells you which one fits which kind of work.</p>
 <p>We copy prices and allowances from the official page and re-check them on the 1st of every month. We did not run tests of our own. Prices are in US dollars, as displayed with the page's "Billed Monthly" and "Billed Yearly" toggles.</p>""",
 "verdict": """<ul>
 <li><strong>Just testing the voices:</strong> Free, with 10 minutes of voice generation, enough to hear what Murf sounds like.</li>
@@ -2418,14 +2422,14 @@ ARTICLES = [
  ("Murf Dub and the Murf API", """<p>Dubbing and the API have their own price lists on the same page, separate from Studio plans:</p>
 <ul>
 <li><strong>Murf Dub:</strong> a Free plan with 100 credits (automated dubbing, 2 credits per minute per dub, 2 projects at a time), Pay as you go "starting as low as" $0.25 per credit with no watermarks and 5 projects at a time, and Enterprise on request.</li>
-<li><strong>Murf API:</strong> a free trial with $10 of API credits and 1 instant voice clone, then pay as you go. The FAQ lists Falcon 2.1 text to speech at $0.01 per 1,000 characters, Gen3 text to speech at $0.03 per 1,000 characters, speech to text at $0.12 per hour, the voice changer at $0.1 per minute and translation at $0.02 per 1,000 characters. Murf says purchased API credit never expires.</li>
+<li><strong>Murf API:</strong> a free trial with $10 of API credits and 1 instant voice clone, then pay as you go, with 3 instant voice clones (5 on the API's Enterprise plan). The FAQ lists Falcon 2.1 text to speech at $0.01 per 1,000 characters, Gen3 text to speech at $0.03 per 1,000 characters, speech to text at $0.12 per hour, the voice changer at $0.1 per minute and translation at $0.02 per 1,000 characters. Murf says purchased API credit never expires.</li>
 </ul>
 <p>The comparison table lists 30+ languages and accents for Studio, and the API card lists 200+ voices in 35+ languages and accents.</p>"""),
  ("Is Murf AI worth the price?", """<p>If your work is narration for slides, e-learning or explainer videos, Murf is priced like a studio: you pay for finished hours, and re-takes on the same text are free, which suits people who fine-tune every line. Two points to weigh. Every Studio plan below Enterprise has a single editor seat, so teams pay Enterprise prices for collaboration. And there are no refunds: Murf's FAQ says payments already made are not refundable, so try the free plan first. If you want the most expressive voices, voice cloning on a self-serve plan or dubbing in one subscription, compare with <a href="/elevenlabs-pricing.html">ElevenLabs pricing</a> and our <a href="/best-murf-ai-alternatives.html">Murf AI alternatives</a>.</p>"""),
 ],
 "how_to_choose": """<p>Add up the minutes of finished narration you publish in a month, multiply by 12, and pick the smallest plan whose yearly hours cover it with some margin; Murf says you can move from monthly to yearly at any time. Then check two things: whether you need downloads and commercial use (Creator and up), and whether you invoice as a registered business (Business). Compare with <a href="/elevenlabs-vs-murf.html">ElevenLabs vs Murf</a> and <a href="/murf-vs-wellsaid.html">Murf vs WellSaid</a>, and see the wider field in our <a href="/best-ai-voice-generators.html">best AI voice generators</a>.</p>""",
 "faq": [
- ("How much does Murf AI cost per month?", "On December 22, 2026, Murf's pricing page showed Creator at $29 a month and Business at $99 a month when billed monthly, or $19 and $66 a month when billed yearly ($228 and $792 a year). Free is $0 and Enterprise is priced on request."),
+ ("How much does Murf AI cost per month?", "On January 1, 2027, Murf's pricing page showed Creator at $29 a month and Business at $99 a month when billed monthly, or $19 and $66 a month when billed yearly ($228 and $792 a year). Free is $0 and Enterprise is priced on request."),
  ("Is there a free Murf AI plan?", "Yes. The Free plan lists 10 minutes of voice generation, 10 projects and 1 editor, with no credit card required. The free trial lists no downloads and no commercial rights."),
  ("How many hours of voiceover do Murf plans include?", "Creator lists 2 hours a month or 24 hours a year, Business 8 hours a month or 96 hours a year, and Enterprise unlimited voice generation. Yearly plans have no monthly cap, only a yearly total."),
  ("Does changing the voice use Murf voice generation time?", "No. Murf's FAQ says changing the voice, style, pitch, speed, pauses, emphasis, pronunciation or volume on the same text does not consume voice generation time. Only new or edited text does."),
@@ -2451,9 +2455,9 @@ ARTICLES = [
 "picks": [
  {"tool": "Fireflies.ai", "label": "Best overall alternative",
   "best_for": "Teams that want every call transcribed, searchable and pushed into the rest of their stack",
-  "free": "Yes: unlimited transcription, 400 minutes of storage per team, limited AI summaries (per Fireflies)",
+  "free": "Yes: \"unlimited transcription*\" with conditions (3 transcriptions by default for new accounts), 400 minutes of storage per team, limited AI summaries (per Fireflies)",
   "note": "A full-bodied all-rounder that pairs with almost anything.",
-  "body": """Fireflies is the closest like-for-like replacement for tl;dv, with the same headline language figure: its pricing page lists transcription in 100+ languages on every plan. Its notetaker joins Zoom, Google Meet and Microsoft Teams, and the Free plan already lists real-time notes and live transcriptions, meeting search, the AskFred AI assistant, file upload and a desktop app. Pro adds unlimited AI summaries and more storage per seat; Business adds unlimited storage, conversation intelligence and a multi-language mode; Enterprise adds SSO and SCIM and a HIPAA-ready option with a BAA. The trade-offs: free storage is capped per team, and some AI features are counted in AI credits. Our <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> pairing compares the two point by point, and <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> explains the free plan.""",
+  "body": """Fireflies is the closest like-for-like replacement for tl;dv, with the same headline language figure: its pricing page lists transcription in 100+ languages on every plan. Its notetaker joins Zoom, Google Meet and Microsoft Teams, and the Free plan already lists real-time notes and live transcriptions, meeting search, the AskFred AI assistant, file upload and a desktop app. Pro adds unlimited AI summaries and more storage per seat; Business adds unlimited storage, conversation intelligence and a multi-language mode; Enterprise adds SSO and SCIM and a HIPAA-ready option with a BAA. The trade-offs: free storage is capped per team, accounts created since September 1, 2026 get 3 free transcriptions by default unless the notetaker joins all meetings with a web-conference link and sends recaps to everyone on the invite, and some AI features are counted in AI credits. Our <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a> pairing compares the two point by point, and <a href="/blog/is-fireflies-ai-free.html">is Fireflies.ai free?</a> explains the free plan.""",
   "pros": ["Transcription in 100+ languages on every plan (per Fireflies)", "Real-time notes, search and AskFred listed on the Free plan", "SSO, SCIM and a HIPAA-ready option on Enterprise"],
   "cons": ["Free plan storage capped at 400 minutes per team", "Conversation intelligence starts on Business"]},
  {"tool": "Fathom", "label": "Best free alternative",
@@ -2462,14 +2466,14 @@ ARTICLES = [
   "note": "Generous and easy-drinking, the house wine you pour every day.",
   "body": """If what you want is free notes without a meeting cap, start with Fathom. Its pricing page describes a free-forever plan with unlimited recordings and transcriptions, instant AI call summaries, clips, playlists and search across calls, and a choice of bot capture or bot-free capture, which it labels a beta feature for Mac; AI action items and Ask Fathom are listed as limited use on Free. It captures Zoom, Google Meet and Microsoft Teams calls. Premium adds advanced summaries and AI-generated action items, Team adds a shared workspace with Ask Fathom across team calls and HIPAA compliance with a standard BAA, and Business adds CRM field sync, Deal View and coaching metrics. The trade-off is languages: Fathom's help center lists transcripts in 38 languages but translated summaries in seven (English, Spanish, Portuguese, German, French, Italian and Dutch), against 100+ on tl;dv. See <a href="/tldv-vs-fathom.html">tl;dv vs Fathom</a> for the direct comparison.""",
   "pros": ["Unlimited recordings and transcriptions on the free plan (per Fathom)", "Instant AI summaries, clips and search across calls", "Bot or bot-free capture"],
-  "cons": ["Summaries in seven languages (per Fathom's help center)", "CRM field sync sits on the Business plan"]},
+  "cons": ["Automatic summary translation in six languages besides English (per Fathom's help center)", "CRM field sync sits on the Business plan"]},
  {"tool": "Otter.ai", "label": "Best for live transcripts",
   "best_for": "Students, journalists and teams who read the transcript live or record in person on a phone",
   "free": "Yes: 300 minutes a month, up to 30 minutes per conversation (per Otter)",
   "note": "A classic, dependable vintage.",
-  "body": """Otter is the pick when the transcript itself is the product. Its pricing page lists live transcription, a notetaker for Zoom, Microsoft Teams and Google Meet, and iOS and Android apps on the free Basic plan, so you can record a lecture or an interview in the room. Basic includes 300 meeting transcription minutes per user per month with a 30-minute cap per conversation; Pro raises that to 1,200 minutes and 90 minutes, and Business lists unlimited meeting transcription with a 4-hour cap. Each plan also includes a set number of AI Chat queries. Otter lists AI transcription in 17 languages, including English, French, Spanish, Japanese, Mandarin Chinese and German, so it is narrower than tl;dv for multilingual teams. Our <a href="/tldv-vs-otter.html">tl;dv vs Otter</a> pairing goes deeper.""",
+  "body": """Otter is the pick when the transcript itself is the product. Its pricing page lists live transcription, a notetaker for Zoom, Microsoft Teams and Google Meet, and iOS and Android apps on the free Basic plan, so you can record a lecture or an interview in the room. Basic includes 300 meeting transcription minutes per user per month with a 30-minute cap per conversation; Pro raises that to 1,200 minutes and 90 minutes, and Business lists unlimited meeting transcription with a 4-hour cap. Each plan also includes a set number of AI Chat queries. Otter lists AI transcription in 25 languages, including English, French, Spanish, Japanese, Mandarin Chinese and German, so it is narrower than tl;dv for multilingual teams. Our <a href="/tldv-vs-otter.html">tl;dv vs Otter</a> pairing goes deeper.""",
   "pros": ["Live transcription listed on the free plan", "Phone apps for in-person recording", "Clear, published limits on every plan"],
-  "cons": ["Per-conversation caps on Basic and Pro", "17 languages against 100+ on tl;dv"]},
+  "cons": ["Per-conversation caps on Basic and Pro", "25 languages against 100+ on tl;dv"]},
  {"tool": "Read AI", "label": "Best beyond meetings",
   "best_for": "People who want one assistant to search meetings, email and chat, with feedback on how they speak",
   "free": "Yes: 5 meetings a month, up to 1 hour each (per Read AI)",
@@ -2482,9 +2486,9 @@ ARTICLES = [
  ("Side by side", """<p>The four alternatives solve different problems, so compare them on how you meet rather than on feature counts alone.</p>
 <div class="table-scroll"><table class="compare">
 <tr><th></th><th>Built for</th><th>Free plan</th><th>Languages listed</th><th>Ways to record</th></tr>
-<tr><td>Fireflies.ai</td><td>Searchable archive, integrations, sales teams</td><td>Yes: unlimited transcription, 400 minutes of storage per team, limited AI summaries</td><td>100+</td><td>Notetaker on Zoom, Meet and Teams; desktop app; file upload</td></tr>
+<tr><td>Fireflies.ai</td><td>Searchable archive, integrations, sales teams</td><td>Yes: 400 minutes of storage per team, limited AI summaries; 3 transcriptions by default for new accounts</td><td>100+</td><td>Notetaker on Zoom, Meet and Teams; desktop app; file upload</td></tr>
 <tr><td>Fathom</td><td>Free notes for individuals and small teams</td><td>Yes, free forever: unlimited recordings and transcriptions</td><td>38 for transcripts, 7 for summaries</td><td>Bot, or bot-free capture (beta, Mac)</td></tr>
-<tr><td>Otter.ai</td><td>Live transcripts, lectures, interviews</td><td>Yes: 300 minutes a month, 30 minutes per conversation</td><td>17</td><td>Notetaker on Zoom, Teams and Meet; iOS and Android apps</td></tr>
+<tr><td>Otter.ai</td><td>Live transcripts, lectures, interviews</td><td>Yes: 300 minutes a month, 30 minutes per conversation</td><td>25</td><td>Notetaker on Zoom, Teams and Meet; iOS and Android apps</td></tr>
 <tr><td>Read AI</td><td>Search across meetings, email and chat</td><td>Yes: 5 meetings a month, 1 hour each</td><td>20+</td><td>Zoom, Teams and Meet; desktop, mobile and Chrome apps</td></tr>
 <tr><td>tl;dv (for reference)</td><td>Multilingual teams, CRM notes, EU data</td><td>Yes, free forever; paid plans add AI features, integrations and admin controls</td><td>100+</td><td>Bot, bot-free desktop app, mobile app, Chrome extension, file upload, meeting link</td></tr>
 </table></div>
@@ -2493,7 +2497,7 @@ ARTICLES = [
 ],
 "how_to_choose": """<ul>
 <li><strong>You want one searchable archive wired into many tools?</strong> Fireflies.ai; see <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>.</li>
-<li><strong>You just want free, unlimited meeting notes?</strong> Fathom, if your summaries can be in one of its seven languages; see <a href="/tldv-vs-fathom.html">tl;dv vs Fathom</a>.</li>
+<li><strong>You just want free, unlimited meeting notes?</strong> Fathom, if your calls are in one of its 38 transcription languages (it translates summaries automatically for six besides English); see <a href="/tldv-vs-fathom.html">tl;dv vs Fathom</a>.</li>
 <li><strong>You follow the transcript live, or record classes and interviews on your phone?</strong> Otter.ai; see <a href="/tldv-vs-otter.html">tl;dv vs Otter</a>.</li>
 <li><strong>You want answers drawn from meetings, email and chat together?</strong> Read AI.</li>
 <li><strong>Meetings in many languages, or data that must stay in the EU?</strong> Stay with tl;dv: none of the four matches both its 100+ languages and its EU hosting statement on the pages we read.</li>
@@ -2503,7 +2507,7 @@ ARTICLES = [
 "faq": [
  ("What is the best alternative to tl;dv?", "It depends on how you meet: Fireflies.ai for a searchable archive with many integrations, Fathom for free unlimited notes, Otter.ai for live transcripts and in-person recording, and Read AI for search across meetings, email and chat."),
  ("Is there a free alternative to tl;dv?", "Yes. Fathom describes a free-forever plan with unlimited recordings and transcriptions. Fireflies.ai, Otter.ai and Read AI also list free plans, each with limits: 400 minutes of storage per team on Fireflies, 300 minutes a month on Otter and 5 meetings a month on Read AI."),
- ("Which tl;dv alternative supports the most languages?", "Fireflies.ai lists transcription in 100+ languages, the same figure tl;dv cites. Fathom lists transcripts in 38 languages and summaries in seven, Read AI cites 20+ and Otter.ai lists 17."),
+ ("Which tl;dv alternative supports the most languages?", "Fireflies.ai lists transcription in 100+ languages, the same figure tl;dv cites. Fathom lists transcripts in 38 languages and translates summaries automatically in six besides English, Read AI cites 20+ and Otter.ai lists 25."),
  ("Which alternative keeps meeting data in the EU?", "On the pages we read, tl;dv is the one that states meetings, transcripts and notes are stored and processed inside the European Union. Read AI lists EU hosting on its Enterprise+ plan. Check each vendor's trust or security page if data location is a requirement."),
 ],
 },
@@ -2583,12 +2587,12 @@ ARTICLES = [
 {
 "slug": "fireflies-pricing",
 "category": "Pricing",
-"checked": "2026-12-24",
+"checked": "2027-01-01",
 "title": "Fireflies.ai Pricing Explained (2026): Every Plan Compared",
 "h1": "Fireflies.ai pricing explained: which plan fits your meetings?",
 "description": "Fireflies.ai pricing explained from its official page: Free, Pro, Business and Enterprise, per-seat prices, storage, AI credits and which plan to pick.",
 "read": 7,
-"intro": """<p>Fireflies.ai pricing is per seat: on a paid plan, every teammate you add to your Fireflies workspace counts as a seat, and the plan sets how many minutes you can store, how long the notetaker stays in a call and which team features you get. On top of the plans sits a second meter, AI credits, which pay for advanced features such as AI Skills and the personal assistant. This page lists every plan as Fireflies displayed it on its official pricing page on December 24, 2026, adds what its help center says about credits and limits, then tells you which plan fits which kind of work.</p>
+"intro": """<p>Fireflies.ai pricing is per seat: on a paid plan, every teammate you add to your Fireflies workspace counts as a seat, and the plan sets how many minutes you can store, how long the notetaker stays in a call and which team features you get. On top of the plans sits a second meter, AI credits, which pay for advanced features such as AI Skills and the personal assistant. This page lists every plan as Fireflies displayed it on its official pricing page on January 1, 2027, adds what its help center says about credits and limits, then tells you which plan fits which kind of work.</p>
 <p>We copy prices and allowances from the official pages and re-check them on the 1st of every month. We did not run tests of our own. Prices are in US dollars, per seat and per month, as displayed with the page's "Monthly" and "Annual" toggles.</p>""",
 "verdict": """<ul>
 <li><strong>Trying an AI note taker:</strong> Free, with 400 minutes of storage for the whole team. Read the conditions below: by default it includes 3 meeting transcriptions.</li>
@@ -2616,7 +2620,7 @@ ARTICLES = [
 <li><strong>Extra credits are a subscription add-on, on paid plans only</strong>, billed monthly or annually (20% lower):</li>
 </ul>
 <div class="table-scroll"><table class="compare"><tr><th>Credits a month</th><th>Billed monthly</th><th>Billed annually</th></tr><tr><td>50</td><td>$5</td><td>$4/month</td></tr><tr><td>200</td><td>$20</td><td>$16/month</td></tr><tr><td>1,000</td><td>$90</td><td>$72/month</td></tr><tr><td>2,500</td><td>$200</td><td>$160/month</td></tr><tr><td>5,000</td><td>$375</td><td>$300/month</td></tr><tr><td>7,500</td><td>$450</td><td>$360/month</td></tr><tr><td>10,000</td><td>$600</td><td>$480/month</td></tr></table></div>
-<p class="small-note">As listed in Fireflies' help article "AI Credits Pricing and Overview" on December 24, 2026. Unused purchased credits do not carry over to the next billing cycle.</p>
+<p class="small-note">As listed in Fireflies' help article "AI Credits Pricing and Overview" on January 1, 2027. Unused purchased credits do not carry over to the next billing cycle.</p>
 <p>The detail to know before you pay: when a paid plan's included credits run out and you have no credits subscription, the help center says Fireflies "automatically subscribes you to the lowest AI credits tier ($5/month for 50 credits)". Subscribers then move up a tier automatically when they run out, because Auto-Upgrade is on by default. You can switch it off in Settings, then Billing. Free users see a paywall instead, with no automatic charge. AI credits are non-refundable, except that Fireflies says it refunds an Auto-Upgrade charge if you contact it within 14 days.</p>"""),
  ("Storage, recording and upload limits", """<ul>
 <li><strong>Storage is a total, not a monthly allowance.</strong> Free stores 400 minutes per team, Pro 8,000 minutes per seat, Business and Enterprise are unlimited. When you hit the cap, Fireflies keeps capturing meetings, but the new ones stay locked until you upgrade or free up space.</li>
@@ -2636,7 +2640,7 @@ ARTICLES = [
 ],
 "how_to_choose": """<p>Count the people who need their own seat (the others can read recap links for free), then estimate how many minutes of meetings you will keep: under 400 for the whole team, Free can work; up to 8,000 per person, Pro; beyond, Business. Then check two things: whether your calls run longer than 2 hours (Business stays 3, Enterprise 4), and whether you will use AI Skills or the Personal Assistant, which spend AI credits. Compare with <a href="/fireflies-vs-otter.html">Fireflies vs Otter</a> and <a href="/tldv-vs-fireflies.html">tl;dv vs Fireflies</a>, and see the wider field in our <a href="/best-ai-meeting-note-takers.html">best AI meeting note takers</a>.</p>""",
 "faq": [
- ("How much does Fireflies.ai cost per month?", "On December 24, 2026, Fireflies' pricing page showed Pro at $18 per seat a month billed monthly or $10 billed annually, Business at $29 or $19, and Enterprise at $39 per seat a month, billed annually only. Free is $0."),
+ ("How much does Fireflies.ai cost per month?", "On January 1, 2027, Fireflies' pricing page showed Pro at $18 per seat a month billed monthly or $10 billed annually, Business at $29 or $19, and Enterprise at $39 per seat a month, billed annually only. Free is $0."),
  ("Is Fireflies.ai free?", "Yes, there is a Free plan with 400 minutes of storage per team, limited AI summaries and 20 one-time AI credits. Fireflies' help center says it includes 3 meeting transcriptions by default, with unlimited transcription for eligible meetings only when the notetaker auto-joins all meetings with a web-conference link and sends recaps to everyone on the invite."),
  ("What are Fireflies AI credits?", "They pay for advanced features such as AI Skills, soundbites, Voice Agents, Sales Assist and the Personal Assistant; transcription itself is not charged in credits. Each plan includes one-time credits (20 on Free and Pro, 30 on Business, 50 on Enterprise), shared by the team, and paid plans can buy more, from 50 credits for $5 a month."),
  ("Can Fireflies charge me automatically for AI credits?", "On paid plans, yes. Fireflies' help center says that when your plan credits run out and you have no credits subscription, it subscribes you to the lowest tier, 50 credits for $5 a month, and that Auto-Upgrade, on by default, moves subscribers to the next tier. You can turn Auto-Upgrade off in Settings, then Billing. Free users see a paywall instead."),
@@ -2778,77 +2782,76 @@ ARTICLES = [
 {
 "slug": "invideo-ai-pricing",
 "category": "Pricing",
-"checked": "2026-12-26",
+"checked": "2027-01-01",
 "title": "InVideo AI Pricing Explained (2026): Every Plan Compared",
 "h1": "InVideo AI pricing explained: which plan fits the videos you make?",
 "description": "InVideo AI pricing explained from its official pages: Starter, Plus, Max, Team, Scale, Enterprise, the Christmas sale, credits, seats and which plan to pick.",
 "read": 8,
-"intro": """<p>InVideo AI pricing is per seat and counted in credits: every paid plan gives each seat a monthly credit allowance, which pays for video generation, image and audio models and agent workflows, while edits and exports are free. When we read the official pricing page on December 26, 2026, it was running a "Christmas sale" ("Up to 75% off", with a countdown), so the annual prices below are temporary sale prices, shown next to the regular price the page displayed ("Was $20"). This page lists every plan as InVideo showed it that day, adds what its help center says about credits, seats, cancellations and refunds, then tells you which plan fits which kind of work.</p>
+"intro": """<p>InVideo AI pricing is per seat and counted in credits: every paid plan gives each seat a monthly credit allowance, which pays for video generation, image and audio models and agent workflows, while edits and exports are free. When we read the official pricing page on January 1, 2027, it was still running its "Christmas sale" ("Up to 75% off", with a countdown), so the annual prices below include discounts, shown next to the regular price the page displayed ("Was $20"). Per the page's own data, the discounts on Starter and Plus are permanent, while Max's is a first-year offer that ends on January 2, 2027 at 08:15 UTC. This page lists every plan as InVideo showed it that day, adds what its help center says about credits, seats, cancellations and refunds, then tells you which plan fits which kind of work.</p>
 <p>We copy prices and allowances from the official pages and re-check them on the 1st of every month. We did not run tests of our own. Prices are in US dollars and per seat. InVideo's help center says plans differ by region, so the page may show you other plans or prices; the pages we read do not say whether taxes are included.</p>""",
 "verdict": """<ul>
-<li><strong>Trying the tool:</strong> the Free plan, listed in the help center at $0 with a limited allowance that resets weekly. The pricing page itself shows only paid plans.</li>
+<li><strong>Trying the tool:</strong> the pricing page shows only paid plans, and the help center no longer describes a free allowance; the pricing FAQ only says that a cancelled account moves to the Free plan. Check what your account offers before you pay.</li>
 <li><strong>A solo creator making short videos:</strong> Starter, with 400 credits a month and the full editor, but no Seedance 2.5 or 2.6.</li>
 <li><strong>Regular AI video production:</strong> Plus, with 2,000 credits a seat, all models including Seedance in 4K, and 10 free guest seats.</li>
-<li><strong>Heavy generation:</strong> Max, with 5,000 to 10,000 credits a seat and the lowest cost per credit. On December 26 its annual price was 75% off for the first year only.</li>
+<li><strong>Heavy generation:</strong> Max, with 5,000 to 10,000 credits a seat and the lowest cost per credit. On January 1 its annual price was 75% off for the first year only, an offer the page's data ends on January 2, 2027.</li>
 <li><strong>A company team of 5 to 30 people:</strong> Team or Scale, on the page's Business plans tab, or Enterprise for SOC 2, custom SSO and custom credits.</li>
 </ul>""",
 "plans": {"tool": "InVideo AI", "source": "https://invideo.io/pricing/",
- "head": ["Plan", "Billed monthly", "Billed annually, December 26 (Christmas sale)", "Credits a month", "Seats", "What it lists"],
+ "head": ["Plan", "Billed monthly", "Billed annually, January 1 (Christmas sale)", "Credits a month", "Seats", "What it lists"],
  "rows": [
-  ["Free", "$0", "—", "Limited, with a weekly reset", "—", "Not shown on the pricing page. Listed in the help center: when the allowance runs out, you wait for the next weekly reset or upgrade"],
+  ["Free", "Not shown", "—", "Not shown", "—", "Not shown on the pricing page and no longer described in the help center; the pricing FAQ says a cancelled or downgraded account moves to the Free plan"],
   ["Starter", "$20 per seat/month", "$10 per seat/month, billed $120 a year for 1 seat (shown as 50% off; was $20)", "400 per seat", "Up to 5; no guest seats", "Timeline editor, multiplayer editing, color, audio and 3D tools; Agent Two Lite only; Seedance 2.0 Fast and 2.0 Mini, no Seedance 2.5 or 2.6; 100 premium stock footage; 200 GB storage"],
   ["Plus", "$60 per seat/month", "$30 per seat/month, billed $360 a year for 1 seat (shown as 50% off; was $60)", "2,000 per seat", "Up to 10, plus 10 free guest seats with 190 credits each", "Agent Two Lite, Pro and Ultra; all models and features, including Seedance 2.6 and 2.5 in 4K; 200 premium stock footage; 600 GB storage; early access to advanced AI features"],
-  ["Max", "$150 per seat/month with 5,000 credits; $250 with 8,000; $300 with 10,000 (Max 2x)", "$37 per seat/month: \"$450 today for 1 year. Then $1,800/year\" (75% off, \"Limited offer\"; was $150)", "5,000 per seat, or 8,000 or 10,000 as options", "Up to 20, plus 20 free guest seats with 190 credits each", "Agent Two Lite, Pro and Ultra; all models and features, including Seedance 2.6 and 2.5 in 4K; 500 premium stock footage; 2,000 GB storage; early access to advanced AI features; lowest cost per credit (\"60% cheaper\")"],
-  ["Team", "$79 per seat/month", "18% off a yearly price of $948 per seat", "1,600 per seat", "5 to 30 members", "Seedance 2.6 and 2.5, GPT Image 2 and 2.5, Nano Banana Pro and all Seedance models; Agent Two Lite, Pro and Ultra; multiple workspaces; 800 GB storage; 200 premium stock footage per seat; premium 24×7 support; no training on your data"],
-  ["Scale", "$215 per seat/month", "30% off a yearly price of $2,580 per seat", "4,000 per seat", "5 to 30 members", "The same models and agents as Team, 1,600 GB storage, 400 premium stock footage per seat, plus basic SSO, basic indemnification, basic analytics and priority support"],
-  ["Enterprise", "Price not public", "Price not public", "Custom credits per seat", "Unlimited members", "SOC 2, custom SSO, indemnification, admin spend control, a priority queue for faster generations, volume discounts per model, custom capacity and SLA, a shared workspace and credit pool, \"Volume rollover credits\""],
+  ["Max", "$150 per seat/month with 5,000 credits; $250 with 8,000; $300 with 10,000 (Max 2x)", "$37 per seat/month: \"$450 today for 1 year. Then $1,800/year\" (75% off, \"Limited offer\"; was $150)", "5,000 per seat, or 8,000 or 10,000 as options", "Up to 20, plus 20 free guest seats with 190 credits each", "Agent Two Lite, Pro and Ultra; all models and features, including Seedance 2.6 and 2.5 in 4K; 500 premium stock footage; 2,000 GB storage; early access to advanced AI features; lowest cost per credit"],
+  ["Team", "$79 per seat/month", "18% off a yearly price of $948 per seat (about $65 per seat/month)", "1,600 per seat", "5 to 30 members", "All models and features, including all Seedance models; Agent Two Lite, Pro and Ultra; early access to advanced AI features; multiple workspaces; 800 GB storage; 200 premium stock footage per seat; premium 24×7 support; no training on your data"],
+  ["Scale", "$215 per seat/month", "30% off a yearly price of $2,580 per seat (about $150 per seat/month)", "4,000 per seat", "5 to 30 members", "The same models and agents as Team, 1,600 GB storage, 400 premium stock footage per seat, plus basic SSO, basic indemnification, basic analytics and priority support"],
+  ["Enterprise", "Price not public", "Price not public", "Custom credits per seat", "Unlimited members", "SOC 2, custom SSO, indemnification, admin spend control, delegated top-up access, a personal AI educator, a priority queue for faster generations, volume discounts per model, custom capacity and SLA, a shared workspace and credit pool, \"Volume rollover credits\""],
  ],
- "note": "Sale prices were shown with the page's \"Annual\" toggle during a temporary \"Christmas sale\" (\"Up to 75% off\"); \"was\" is the regular price shown next to them. Max's discount covers the first year only; the Starter and Plus cards showed no different renewal price. Monthly prices are those listed in InVideo's help center and used by the page's \"Monthly\" toggle, where Max also gets 10% off the first month (12% with 8,000 or 10,000 credits). The Business plans tab loads in the browser: Team and Scale prices are those of the help center, and their annual discounts those set in the pricing page's plan data. Starter, Plus and Max also showed MiniMax H3 Image and MiniMax H3 Image Highspeed as \"Unlimited until 31st Dec.\""},
+ "note": "Discounted prices were shown with the page's \"Annual\" toggle during its \"Christmas sale\" (\"Up to 75% off\"); \"was\" is the regular price shown next to them. Per the page's plan data, the Starter and Plus discounts are permanent (\"forever\") and Max's 75% covers the first year only, until January 2, 2027 at 08:15 UTC. Monthly prices are those of the page's \"Monthly\" toggle and plan data, where Max also gets 10% off the first month (12% with 8,000 or 10,000 credits); InVideo's help center no longer lists prices. The Business plans tab loads in the browser: Team and Scale prices and their annual discounts are those set in the page's plan data, and the per-month figures are our division of the discounted yearly price by 12."},
 "picks": [],
 "extra": [
- ("What a credit buys", """<p>InVideo's pricing FAQ says credits "work like currency on our platform": they pay for video creation, generative models and other features, "not for downloading content", and "All models are available at their original API pricing." Each model has its own rate. The help center states the rule for video: "Video models are priced per second. Total cost = credits/sec × video duration", with resolution, video input and audio generation changing the rate. Its examples: "A quick Kling 2.6 Standard video might cost 5 credits, while a Veo 3.1 4K video with audio can cost 100+ credits."</p>
-<p>The pricing page converts each plan's credits into examples. Per seat, Starter's 400 credits equal "165 Nano Banana 3 generations" or about 15 Seedance 2 fast videos, Plus's 2,000 equal 829 Nano Banana 3 generations or about 52 Seedance 2 videos, and Max's 5,000 equal 2,074 or about 131. Its comparison table adds per-model rates, such as about 59 credits per 5 seconds of Seedance 2.6 at 720p, about 145 at 1080p and about 236 in 4K, or about 2.41 credits per Nano Banana 3 image at 2K. The help center says you see the credit cost before you confirm each generation.</p>
+ ("What a credit buys", """<p>InVideo's pricing FAQ says credits "work like currency on our platform": they pay for video creation, generative models and other features, "not for downloading content", and "All models are available at their original API pricing." Each model has its own rate. The help center states the rule for video: "Video models charge per second, and the resolution, a video input and generated audio change the rate."</p>
+<p>The pricing page converts each plan's credits into examples. Per seat, Starter's 400 credits equal "165 Nano Banana 3 generations" or about 15 Seedance 2 fast videos, Plus's 2,000 equal 829 Nano Banana 3 generations or about 52 Seedance 2 videos, and Max's 5,000 equal 2,074 or about 131. Its comparison table adds per-model rates, such as about 59 credits per 5 seconds of Seedance 2.6 at 720p, about 145 at 1080p and about 236 in 4K, or about 2.41 credits per Nano Banana 3 image at 2K.</p>
 <ul>
 <li><strong>What is free:</strong> edits on the timeline and exports. You are not charged for downloading content you have already generated. Paid stock costs a small credit charge, or one of your workspace's iStock licenses.</li>
 <li><strong>Monthly reset, no rollover:</strong> the allowance resets on the day of the month you subscribed, on annual plans too, and "Unused credits don't roll over to the next month."</li>
-<li><strong>Running out:</strong> you upgrade or buy extra credits (minimum $5). They are used once plan credits run out, last 12 months, are non-refundable and cannot be used on the Free plan. Larger purchases are discounted; the purchase screen shows your exact discount before you pay.</li>
-<li><strong>Auto-reload is off by default.</strong> A workspace owner or admin can set it to top up when the balance drops below a threshold (at least 200 credits), by at least 500 credits. Turning extra credits on is permanent for the workspace, but each person can pause their own spending or set a monthly limit.</li>
-<li><strong>Rates can change:</strong> InVideo says it can update credit costs "at any time, without prior notice". The help center also says the unlimited image offer has ended: plans that include it keep it until December 31, 2026, after which image generation uses credits.</li>
+<li><strong>Running out:</strong> you upgrade, or buy extra credits without changing your plan or billing cycle. Per the help center, extra credits "expire after a set period, or when your plan ends, whichever comes first", and credits are non-refundable.</li>
+<li><strong>Rates can change:</strong> InVideo says it can update credit costs "at any time, without prior notice". The unlimited image offer some plans carried ended on December 31, 2026: image generation now uses credits, as the plan cards show.</li>
 </ul>"""),
- ("What a seat buys", """<p>"Any teammate you added in your invideo workspace would be counted as a seat", says the pricing FAQ, and per the help center each seat comes with its own monthly credits, so the bill and the credits grow together: the page's plan finder, for example, shows Starter at "$360 up front for 3 seats" on annual billing. Starter allows up to 5 seats and no guests. Plus allows up to 10 seats and Max up to 20, each with free guest seats (10 and 20) carrying 190 credits each. The help center says adding someone to the workspace gives them a guest seat and access to every open project, and that their credits come from your workspace.</p>
+ ("What a seat buys", """<p>"Any teammate you added in your invideo workspace would be counted as a seat", says the pricing FAQ, and per the help center each seat comes with its own monthly credits, so the bill and the credits grow together: the page's plan finder, for example, shows Starter at "$360 up front for 3 seats" on annual billing. Starter allows up to 5 seats and no guests. Plus allows up to 10 seats and Max up to 20, each with free guest seats (10 and 20) carrying 190 credits each. The help center says adding someone to your workspace puts them "on a guest seat or a member seat, with access to every open project", and that their credits come from your workspace.</p>
 <p>On the Business plans tab, Team and Scale are sold for 5 to 30 members, and Enterprise lists unlimited members. InVideo accepts credit cards, Apple Pay and Google Pay; if you subscribe in the iOS or Android app, its help center says Apple or Google sets the price you see.</p>"""),
- ("The Christmas sale, and monthly vs annual billing", """<p>On December 26, the page opened on its "Annual" toggle under a "Christmas sale" banner, "Up to 75% off", with a countdown. What to know before you pay:</p>
+ ("The Christmas sale, and monthly vs annual billing", """<p>On January 1, 2027, the page still opened on its "Annual" toggle under a "Christmas sale" banner, "Up to 75% off", with a countdown. What to know before you pay:</p>
 <ul>
-<li><strong>Max is the plan on sale.</strong> Its card was labelled "75% off" and "Limited offer", with "$450 today for 1 year. Then $1,800/year." The discount covers the first year.</li>
-<li><strong>Starter and Plus showed 50% off</strong> on annual billing, with no different renewal price on their cards.</li>
-<li><strong>Annual billing is paid upfront.</strong> Per the help center, switching from monthly to annual takes effect immediately, charges the full annual price and resets the billing cycle. Switching from annual to monthly happens only when the annual period ends, and you lose the annual discount from then on.</li>
+<li><strong>Max is the plan on sale.</strong> Its card was labelled "75% off" and "Limited offer", with "$450 today for 1 year. Then $1,800/year." The discount covers the first year, and the page's data ends the offer on January 2, 2027 at 08:15 UTC.</li>
+<li><strong>Starter and Plus showed 50% off</strong> on annual billing, a discount the page's data marks as permanent ("forever"); their cards show no different renewal price.</li>
+<li><strong>Annual billing is paid upfront.</strong> Per the help center, an upgrade (monthly to annual included) starts a new billing cycle at once: you pay the new plan in full, less a credit for the unused days of your current plan. Switching from annual to monthly takes effect at the end of the annual period, and you lose the annual discount from then on.</li>
 <li><strong>Another offer after sign-up.</strong> A banner at the top of the page promised "an additional discount on premium plans after signing up", without saying how much.</li>
 </ul>
-<p>The help center's own price table lists yearly prices of $240 for Starter, $720 for Plus and $1,800 for Max ("~$20/mo", "~$60/mo" and "~$150/mo"), and says annual billing gives a lower monthly rate, "up to 40% off on Max". The pricing page showed bigger discounts on December 26, so check it on the day you buy.</p>"""),
+<p>Before discounts, the page's plan data sets the yearly prices at $240 for Starter, $720 for Plus and $1,800 for Max with 5,000 credits. InVideo's help center no longer lists prices and sends readers to the pricing page, which shows the plans for your region, so check it on the day you buy.</p>"""),
  ("Changing plans, cancelling and refunds", """<ul>
 <li><strong>Upgrade:</strong> any time. The pricing FAQ says unused credits from your previous plan roll over to the new one; the help center adds that you pay the new price in full, less a credit for the unused days of your old plan, and that a new billing period starts that day.</li>
 <li><strong>Downgrade or cancel:</strong> your plan stays active until the end of the billing cycle. A downgrade then moves you to the lower plan and a cancellation to the Free plan, and unused paid credits expire, including extra credits.</li>
-<li><strong>Automatic renewal:</strong> paid plans renew at the end of each billing period, with an email reminder before the renewal date, per the help center.</li>
-<li><strong>Refunds:</strong> "Cancelling does NOT trigger a refund." InVideo reviews requests case by case: its help center says a plan can qualify only if you ask within the refund window set in its terms and have not used it in the current billing period, meaning no credits spent and no premium feature used. For App Store purchases, Apple handles the refund.</li>
-<li><strong>No pause:</strong> subscriptions cannot be paused, but you can downgrade to Free and re-upgrade later; your workspace and projects stay intact, and exported videos stay yours.</li>
+<li><strong>Renewal:</strong> plans renew each billing period until you cancel; a renewal charged before you cancel starts a new period, per the help center.</li>
+<li><strong>Refunds:</strong> cancelling stops the renewal; it does not refund the period you paid for. InVideo reviews refund requests one by one, at its discretion: its help center says a plan can qualify only if you ask within the refund window set in its terms and have not used it in the current billing period, meaning no credits spent and no premium feature used. For App Store purchases, Apple handles the refund.</li>
+<li><strong>After cancelling:</strong> your projects stay in your workspace and you can still open and edit them, and your exported videos stay yours, per the help center.</li>
 </ul>"""),
  ("Which plan for which profile", """<ul>
-<li><strong>Curious, or testing prompts:</strong> the Free plan and its weekly allowance, if your account is offered it; read <a href="/blog/is-invideo-ai-free.html">is InVideo AI free?</a></li>
+<li><strong>Curious, or testing prompts:</strong> check what a new account offers before paying, since the pricing page lists no free plan; read <a href="/blog/is-invideo-ai-free.html">is InVideo AI free?</a></li>
 <li><strong>Faceless YouTube channel or social clips on a budget:</strong> Starter, if Seedance 2.0 Fast and 400 credits a month are enough. The help center says the editor itself is the same on every plan.</li>
 <li><strong>Weekly creator or small agency:</strong> Plus, for 2,000 credits a seat, every model including Seedance 2.6 and 2.5 in 4K, and 10 free guest seats for clients or reviewers.</li>
 <li><strong>Studios and ad teams that generate a lot:</strong> Max, for 5,000 to 10,000 credits a seat and the lowest cost per credit. Budget for the renewal price, not only the first-year offer.</li>
 <li><strong>Companies of 5 to 30 people:</strong> Team or Scale, which list multiple workspaces and premium 24×7 support; Scale adds basic SSO and basic indemnification.</li>
 <li><strong>Security reviews and large volumes:</strong> Enterprise, the plan with SOC 2, custom SSO and custom credits. Its price is on request.</li>
 </ul>"""),
- ("Is InVideo AI worth the price?", """<p>If you want one subscription that drafts videos with AI agents and puts many generative models behind a single credit balance, InVideo's paid plans are built for that, and free edits and exports mean you pay only for what you generate. Three points to weigh: credits do not roll over, so a quiet month leaves part of the allowance unused; the cheapest plan has no access to Seedance 2.5 or 2.6; and the most striking annual price on December 26, Max's, was a first-year offer that renews at $1,800 a year per seat. If you start from a script or slides rather than a prompt, compare <a href="/invideo-vs-pictory.html">InVideo AI vs Pictory</a>, and see our <a href="/best-invideo-ai-alternatives.html">InVideo AI alternatives</a>. Before a paid project, check the rights in <a href="/blog/can-you-use-invideo-ai-commercially.html">can you use InVideo AI commercially?</a></p>"""),
+ ("Is InVideo AI worth the price?", """<p>If you want one subscription that drafts videos with AI agents and puts many generative models behind a single credit balance, InVideo's paid plans are built for that, and free edits and exports mean you pay only for what you generate. Three points to weigh: credits do not roll over, so a quiet month leaves part of the allowance unused; the cheapest plan has no access to Seedance 2.5 or 2.6; and the most striking annual price on January 1, Max's, was a first-year offer that renews at $1,800 a year per seat. If you start from a script or slides rather than a prompt, compare <a href="/invideo-vs-pictory.html">InVideo AI vs Pictory</a>, and see our <a href="/best-invideo-ai-alternatives.html">InVideo AI alternatives</a>. Before a paid project, check the rights in <a href="/blog/can-you-use-invideo-ai-commercially.html">can you use InVideo AI commercially?</a></p>"""),
 ],
 "how_to_choose": """<p>Estimate what you will generate in a month, not how many videos you will edit: edits and exports are free, generation is not. Use the page's own conversions (for example, about 52 Seedance 2 videos for Plus's 2,000 credits per seat) and pick the smallest plan that covers your month with some margin. Then check two things: whether you need Seedance 2.5 or 2.6 (from Plus), and how many people need a seat (guest seats come free on Plus and Max). If you need a presenter on screen, compare <a href="/synthesia-vs-invideo.html">Synthesia vs InVideo AI</a>; for the workflow, read <a href="/blog/how-to-make-a-video-with-invideo-ai.html">how to make a video with InVideo AI</a>; and see the wider field in our <a href="/best-ai-video-generators.html">best AI video generators</a>.</p>""",
 "faq": [
- ("How much does InVideo AI cost per month?", "Billed monthly, InVideo's help center lists Starter at $20 per seat a month, Plus at $60 and Max at $150. On December 26, 2026, during a Christmas sale, the pricing page showed annual billing at $10, $30 and $37 per seat a month, Max being $450 for the first year and then $1,800 a year. Team is $79 and Scale $215 per seat a month; Enterprise is priced on request."),
- ("Is InVideo AI free?", "InVideo's help center lists a Free plan at $0 with a limited allowance that resets weekly, but the pricing page shows only paid plans, and InVideo says plans differ by region. Edits and exports are free; generation uses credits."),
- ("Do InVideo AI credits roll over?", "No. Plan credits reset every month on the day you subscribed, annual plans included, and unused credits do not carry over. Extra credits you buy are used after plan credits and last 12 months, but only while you are on a paid plan."),
- ("What is an InVideo guest seat?", "Plus and Max include free guest seats, 10 and 20, with 190 credits each. Per the help center, adding someone to your workspace gives them a guest seat and access to every open project, with their credits coming from your workspace."),
- ("Can I get a refund from InVideo AI?", "Cancelling stops the renewal but does not trigger a refund. InVideo reviews refund requests case by case; its help center says a plan can qualify only if you ask within the refund window in its terms and have not used it in that billing period."),
+ ("How much does InVideo AI cost per month?", "Billed monthly, InVideo's pricing page lists Starter at $20 per seat a month, Plus at $60 and Max at $150. On January 1, 2027, during its Christmas sale, it showed annual billing at $10, $30 and $37 per seat a month, Max being $450 for the first year and then $1,800 a year. Team is $79 and Scale $215 per seat a month billed monthly; Enterprise is priced on request."),
+ ("Is InVideo AI free?", "The pricing page shows only paid plans, and the help center no longer describes a free allowance; the pricing FAQ says a cancelled account moves to the Free plan, and InVideo says plans differ by region. Edits and exports are free; generation uses credits."),
+ ("Do InVideo AI credits roll over?", "No. Plan credits reset every month on the day you subscribed, annual plans included, and unused credits do not carry over. Extra credits you buy expire after a set period or when your plan ends, whichever comes first, per the help center."),
+ ("What is an InVideo guest seat?", "Plus and Max include free guest seats, 10 and 20, with 190 credits each. Per the help center, adding someone to your workspace gives them a guest seat or a member seat and access to every open project, with their credits coming from your workspace."),
+ ("Can I get a refund from InVideo AI?", "Cancelling stops the renewal; the plan stays active until the end of the period you paid for. InVideo reviews refund requests one by one; its help center says a plan can qualify only if you ask within the refund window in its terms and have not used it in that billing period."),
 ],
 },
 # ---------------------------------------------------------------------------
