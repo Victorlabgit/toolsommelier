@@ -361,6 +361,12 @@ def sticky(items):
 AREA_JOB = {"voice": "voiceover", "video": "presenter", "meetings": "meetings", "writing": "writing"}
 
 
+# Rytr n'est plus un outil d'écriture (rytr.me lu le 01/01/2027) : encadré en tête des pages écrites pour l'ancien produit.
+RYTR_NOTE = """<div class="verdict"><h2>Rytr has changed</h2><p>On January 1, 2027, Rytr's official site presents it as an AI relationship manager and follow-up assistant. Its pricing page no longer mentions characters, writing use cases, languages or plagiarism checks. This page was written for the earlier AI writer, so check the official site before you pick Rytr. For writing today, start with <a href="/best-ai-writing-tools.html">our guide to the best AI writing tools</a>; for the new plans, read <a href="/blog/is-rytr-free.html">Is Rytr free?</a></p></div>"""
+CARD_NOW = {"Rytr": {"best_for": "Keeping up with clients and follow-ups from your inbox", "free": "Yes, free forever with 1 connected source and 25 active relationships (per Rytr, January 1, 2027)"}}
+CHANGED = {k: RYTR_NOTE for k in ("jasper-vs-rytr", "rytr-vs-copy-ai", "what-is-rytr-used-for", "does-rytr-have-a-plagiarism-checker")}
+
+
 def render_article(a):
     dt = stamp(a["slug"], a)
     og = og_image(a["slug"], a["category"], a["h1"])
@@ -437,7 +443,7 @@ def render_article(a):
   <div class="card{" duel" if duel else ""}">{hero}</div>
 </div></div>
 <div class="linen{"" if duel else " after-card"}"><div class="wrap">
-{served}
+{CHANGED.get(a["slug"], "")}{served}
 <p class="notice">{NOTICE}</p>
 <div class="paper-grid">
 <aside class="rail"><nav class="toc" aria-label="On this page"><strong>On this page</strong>{''.join(toc)}</nav></aside>
@@ -681,6 +687,7 @@ def render_post(p):
     faq_html = "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in p["faq"])
     t0 = p["tools"][0]
     c0 = CATALOG.card(t0, g)
+    c0 = {**c0, **CARD_NOW[t0]} if c0 and t0 in CARD_NOW else c0
     served = small_card(c0, "The tool in this note", "post") if c0 else ""
     bar = sticky([(t0, "Best for " + lower1(c0["best_for"]), "Try free" if cta_text(t0, c0["free"]).startswith("Try") else "Visit")] if c0 else [])
     body = f"""
@@ -694,7 +701,7 @@ def render_post(p):
   <div class="card plain-pic" aria-hidden="true"><div class="pic">{scene(CATALOG.scene_of(t0))}</div></div>
 </div></div>
 <div class="linen note"><div class="wrap narrow">
-<article>
+<article>{CHANGED.get(p["slug"], "")}
 <p class="notice">{NOTICE}</p>
 <div class="verdict"><h2>The short answer</h2>{tool_links(p['answer'])}</div>
 {served}

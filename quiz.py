@@ -83,7 +83,6 @@ JOBS = {
         ("Synthesia", "Localizes training and company videos; dubbing is on all plans."),
     ]},
     "writing": {"guide": "best-ai-writing-tools", "tools": [
-        ("Rytr", "Our small-budget pick: short-form drafts with a free plan of 10,000 characters a month."),
         ("Jasper", "Brand-consistent content for marketing teams."),
         ("Grammarly", "Everyday writing help in emails and documents, wherever you type, with a free plan."),
         ("Copy.ai", "Automates sales and go-to-market content workflows."),
@@ -122,8 +121,8 @@ BONUSES = [
     ("transcribe", "Notta", "budget", "free", 1, "Free monthly minutes, per Notta."),
     ("translate", "Synthesia", "team", "team", 2, "For training and HR teams localizing courses."),
     ("translate", "HeyGen", "team", "solo", 1, None),
-    ("writing", "Rytr", "budget", "free", 2, "Free plan with a monthly character limit."),
-    ("writing", "Rytr", "team", "solo", 1, None),
+    ("writing", "Grammarly", "budget", "free", 2, "A free plan that works wherever you type."),
+    ("writing", "Grammarly", "team", "solo", 1, None),
     ("writing", "Jasper", "team", "team", 3, "Brand voice shared across a marketing team."),
     ("writing", "Jasper", "budget", "free", -3, None),
     ("writing", "Copy.ai", "team", "team", 1, None),
