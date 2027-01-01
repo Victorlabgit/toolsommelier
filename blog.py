@@ -1025,7 +1025,7 @@ POSTS = [
 <p>If writing is your main need, Rytr's direction now differs from tools such as {{tool:Copy.ai}} or {{tool:Jasper}}. Our <a href="/rytr-vs-copy-ai.html">Rytr vs Copy.ai</a> comparison sets out where each one fits.</p>
 
 <h2>The sommelier's pairing</h2>
-<p>Rytr's Free plan is a fair tasting glass for one person who wants help keeping up with clients: one source, a short list of people, a daily briefing. If you came for an AI writer, read our guide to the <a href="/best-ai-writing-tools.html">best AI writing tools</a> first, which compares Rytr with Jasper, Copy.ai, Writesonic and Grammarly. If the relationship assistant is what you need, start free, see whether the briefings save you time, and only then look at Personal. For marketing copy at scale, the <a href="/best-ai-writing-tools.html">writing tools guide</a> will point you to a better pairing.</p>
+<p>Rytr's Free plan is a fair tasting glass for one person who wants help keeping up with clients: one source, a short list of people, a daily briefing. If you came for an AI writer, read our guide to the <a href="/best-ai-writing-tools.html">best AI writing tools</a> first, which compares Jasper, Copy.ai, Writesonic and Grammarly. If the relationship assistant is what you need, start free, see whether the briefings save you time, and only then look at Personal. For marketing copy at scale, the <a href="/best-ai-writing-tools.html">writing tools guide</a> will point you to a better pairing.</p>
 """,
 "faq": [
 ("Is Rytr free forever?", "Rytr's pricing page labels its Free plan \"free forever\" and its FAQ says you can start without a credit card. Plan contents can change, so check the official pricing page."),
@@ -1200,7 +1200,7 @@ POSTS = [
 </ul>
 
 <h2>Our pairing note</h2>
-<p>The extension suits freelancers, founders and salespeople who write many short messages and follow-ups across Gmail, Slack and LinkedIn. Start on the Free plan, enable it on one site, and see whether the drafts save you time. For what else Rytr does, read <a href="/blog/what-is-rytr-used-for.html">what is Rytr used for?</a> and <a href="/blog/does-rytr-have-a-plagiarism-checker.html">does Rytr have a plagiarism checker?</a> To compare it with other assistants, our <a href="/best-ai-writing-tools.html">guide to the best AI writing tools</a> pairs each tool with a kind of writing, and the <a href="/best-ai-writing-tools.html">AI writing tools comparison</a> links each official pricing page.</p>
+<p>The extension suits freelancers, founders and salespeople who write many short messages and follow-ups across Gmail, Slack and LinkedIn. Start on the Free plan, enable it on one site, and see whether the drafts save you time. For what else Rytr does, read <a href="/blog/what-is-rytr-used-for.html">what is Rytr used for?</a> and <a href="/blog/does-rytr-have-a-plagiarism-checker.html">does Rytr have a plagiarism checker?</a> For longer writing, our <a href="/best-ai-writing-tools.html">guide to the best AI writing tools</a> pairs each tool with a kind of writing, and the <a href="/best-ai-writing-tools.html">AI writing tools comparison</a> links each official pricing page.</p>
 """,
 "faq": [
 ("Is the Rytr Chrome extension free?", "The extension needs a Rytr account, and Rytr has a Free plan it calls free forever. The listing says features depend on your plan and connected services, so the Free plan's limits (for example 25 active relationships) apply."),
