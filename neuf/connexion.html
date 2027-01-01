@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Espace commercial | Tool Sommelier</title>
+<script>window.SERVEUR="https://tool-sommelier.pages.dev"</script><script defer src="https://cloud.umami.is/script.js" data-website-id="ad65cc86-b768-4880-a7d9-c9a12f0486d1"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Retrouvez votre lien de vente, vos clients et vos commissions.">
+<link rel="canonical" href="https://toolsommelier.com/connexion">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tool Sommelier"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Espace commercial"><meta property="og:description" content="Retrouvez votre lien de vente, vos clients et vos commissions."><meta property="og:url" content="https://toolsommelier.com/connexion"><meta property="og:image" content="https://toolsommelier.com/site/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=funnel-display:400,500,600|funnel-sans:400,500,600&display=swap"><link rel="icon" href="/site/icone.svg?v=882cadfe" type="image/svg+xml">
+<link rel="stylesheet" href="/site/commun.css?v=882cadfe">
+<style>
+.entree{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,6vw,110px);align-items:start}.entree h1{font-size:clamp(44px,6vw,92px);line-height:.98}.entree .gris{margin-top:20px;font-size:clamp(19px,1.6vw,22px);max-width:26em}
+.entree form{display:grid;gap:20px;max-width:520px}.secret{position:relative}.secret input{padding-right:104px}.secret button{position:absolute;right:8px;bottom:7px;min-height:40px;padding:0 14px;border:0;border-radius:99px;background:none;color:#000;font:500 16px/1 var(--titre);text-decoration:underline;cursor:pointer}
+.autre{padding:0;border:0;background:none;color:#000;font:inherit;text-align:left;text-decoration:underline;cursor:pointer}.autre:focus-visible,.secret button:focus-visible{outline:3px solid #000;outline-offset:3px}
+@media(max-width:900px){.entree{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="haut"><a class="marque" href="/"><svg width="30" height="30" viewBox="110 90 292 332" aria-hidden="true"><g stroke="currentColor" stroke-width="16"><line x1="170" y1="170" x2="256" y2="140"/><line x1="256" y1="140" x2="342" y2="170"/><line x1="170" y1="170" x2="256" y2="256"/><line x1="342" y1="170" x2="256" y2="256"/><line x1="256" y1="256" x2="170" y2="342"/><line x1="256" y1="256" x2="342" y2="342"/><line x1="170" y1="342" x2="256" y2="372"/><line x1="342" y1="342" x2="256" y2="372"/></g><g fill="#fff" stroke="currentColor" stroke-width="16"><circle cx="170" cy="170" r="24"/><circle cx="342" cy="170" r="24"/><circle cx="170" cy="342" r="24"/><circle cx="342" cy="342" r="24"/><circle cx="256" cy="140" r="18"/><circle cx="256" cy="372" r="18"/></g><circle cx="256" cy="256" r="38" fill="currentColor" stroke="currentColor" stroke-width="16"/></svg>Tool Sommelier</a><span class="menu"><a href="https://toolsommelier.com/conseils/">Conseils</a><a class="btn petit" href="/reserver">Réserver</a></span></header>
+
+<main class="page"><div class="entree">
+  <div><h1>Votre espace commercial</h1><p class="gris" id="dit">Votre lien de vente, vos clients et vos commissions.</p></div>
+  <form id="f" novalidate>
+    <label class="champ"><span>Adresse mail</span><input name="email" type="email" autocomplete="username" maxlength="160" required></label>
+    <label class="champ" id="num" hidden><span>SIRET donné à l’inscription</span><input name="siret" inputmode="numeric" maxlength="20" placeholder="14 chiffres"></label>
+    <div class="secret"><label class="champ"><span id="quel">Mot de passe</span><input name="passe" type="password" autocomplete="current-password" maxlength="200" required></label><button type="button" id="voir" aria-pressed="false">Afficher</button></div>
+    <p class="faute" id="faute" role="alert" hidden></p>
+    <button class="btn" id="go" type="submit">Entrer</button>
+    <p><button class="autre" type="button" id="autre">Première connexion ? Choisir mon mot de passe</button></p>
+    <p class="gris petit-t" style="margin:0">Mot de passe oublié ? Écrivez à <a href="mailto:contact@toolsommelier.com">contact@toolsommelier.com</a>. Pas encore commercial ? <a href="/commerciaux#inscription">L’inscription est ici</a>.</p>
+  </form>
+</div></main><footer class="bas"><a href="/">Accueil</a><a href="/exemple">Un exemple de plan</a><a href="https://toolsommelier.com/conseils/">Conseils</a><a href="/conditions">Conditions de vente</a><a href="/connexion">Espace commercial</a><a href="/confidentialite">Confidentialité</a><a href="/mentions">Mentions légales</a><a href="mailto:contact@toolsommelier.com">contact@toolsommelier.com</a></footer>
+<script src="/site/commun.js?v=882cadfe"></script>
+<script>
+{
+  const f = $("#f"), faute = $("#faute"); let premiere = false;
+  const dire = (t, champ) => { faute.textContent = fr(t); faute.hidden = false; champ?.focus(); };
+  const mode = p => {
+    premiere = p; faute.hidden = true; $("#num").hidden = !p; f.siret.required = p; f.passe.autocomplete = p ? "new-password" : "current-password";
+    $("#quel").textContent = fr(p ? "Choisissez un mot de passe (8 caractères au moins)" : "Mot de passe"); $("#go").textContent = p ? "Enregistrer et entrer" : "Entrer";
+    $("#autre").textContent = fr(p ? "J'ai déjà un mot de passe" : "Première connexion ? Choisir mon mot de passe");
+    $("#dit").textContent = fr(p ? "Une seule fois : on vérifie que c'est bien vous avec votre SIRET, puis vous entrez avec votre mail et ce mot de passe." : "Votre lien de vente, vos clients et vos commissions.");
+  };
+  $("#autre").addEventListener("click", () => { mode(!premiere); (f.email.value ? (premiere ? f.siret : f.passe) : f.email).focus(); });
+  $("#voir").addEventListener("click", e => { const v = f.passe.type === "password"; f.passe.type = v ? "text" : "password"; e.currentTarget.textContent = v ? "Masquer" : "Afficher"; e.currentTarget.setAttribute("aria-pressed", v); });
+  if (location.hash === "#premiere") mode(true);
+  f.addEventListener("submit", async e => {
+    e.preventDefault(); faute.hidden = true;
+    if (!f.email.value.trim()) return dire("Il manque votre adresse mail.", f.email);
+    if (premiere && f.siret.value.replace(/\D/g, "").length !== 14) return dire("Le SIRET compte 14 chiffres.", f.siret);
+    if (!f.passe.value) return dire("Il manque le mot de passe.", f.passe);
+    if (premiere && f.passe.value.length < 8) return dire("Choisissez au moins 8 caractères.", f.passe);
+    const b = $("#go"), avant = b.textContent; b.disabled = true; b.textContent = "Un instant…";
+    try { const passe = await empreinte(f.email.value, f.passe.value), r = await api(premiere ? "acces" : "connexion", { email: f.email.value, passe, ...(premiere ? { siret: f.siret.value } : {}) }); location.href = SERVEUR + r.espace; }
+    catch (x) { dire(x.message); b.disabled = false; b.textContent = avant; }
+  });
+}
+</script>
+</body>
+</html>

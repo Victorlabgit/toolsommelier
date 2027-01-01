@@ -16,6 +16,12 @@ async function api(chemin, corps, tetes) {
   let r; try { r = await fetch(SERVEUR + "/api/" + chemin, corps ? { method: "POST", headers: { "content-type": tetes ? "text/plain" : "application/json", ...tetes }, body: tetes ? corps : JSON.stringify(corps) } : { cache: "no-store" }); } catch { throw new Error("Pas de réseau. Vérifiez votre connexion, puis réessayez."); }
   const o = await r.json().catch(() => ({})); if (!r.ok) { const e = new Error(fr(o.erreur ?? "Une erreur est survenue. Réessayez dans un instant.")); e.statut = r.status; throw e; } return o;
 }
+// Le mot de passe ne quitte jamais le navigateur : on envoie une empreinte longue à calculer, liée à l'adresse mail.
+const empreinte = async (mail, passe) => {
+  const e = new TextEncoder(), k = await crypto.subtle.importKey("raw", e.encode(passe.normalize("NFKC")), "PBKDF2", false, ["deriveBits"]);
+  const b = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: e.encode("toolsommelier.com|" + mail.trim().toLowerCase()), iterations: 300000 }, k, 256);
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("");
+};
 const copier = async (texte, bouton) => { const avant = bouton.textContent; try { await navigator.clipboard.writeText(texte); bouton.textContent = "Copié"; } catch { bouton.textContent = "Copie impossible"; } setTimeout(() => { bouton.textContent = avant; }, 1800); };
 
 // Un tableau qui se lit aussi sur téléphone : là, chaque ligne devient une petite fiche.

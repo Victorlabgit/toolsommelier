@@ -8,8 +8,8 @@
 <meta name="description" content="Vendez un diagnostic IA à prix fixe aux entreprises : 20 % par vente, aucune avance, aucun objectif.">
 <link rel="canonical" href="https://toolsommelier.com/commerciaux">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Tool Sommelier"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Commerciaux indépendants"><meta property="og:description" content="Vendez un diagnostic IA à prix fixe aux entreprises : 20 % par vente, aucune avance, aucun objectif."><meta property="og:url" content="https://toolsommelier.com/commerciaux"><meta property="og:image" content="https://toolsommelier.com/site/partage-commerciaux.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=funnel-display:400,500,600|funnel-sans:400,500,600&display=swap"><link rel="icon" href="/site/icone.svg?v=3b36339d" type="image/svg+xml">
-<link rel="stylesheet" href="/site/commun.css?v=3b36339d">
+<link rel="preconnect" href="https://fonts.bunny.net"><link rel="stylesheet" href="https://fonts.bunny.net/css?family=funnel-display:400,500,600|funnel-sans:400,500,600&display=swap"><link rel="icon" href="/site/icone.svg?v=882cadfe" type="image/svg+xml">
+<link rel="stylesheet" href="/site/commun.css?v=882cadfe">
 <style>
 .une{padding:clamp(120px,15vh,190px) var(--marge) clamp(44px,6vw,90px);margin-top:-80px}.une .large,.large{max-width:1240px;margin:auto}
 .une h1{font-size:clamp(44px,7vw,116px);line-height:.95;max-width:9.5em}.une p{margin-top:22px;font-size:clamp(19px,1.8vw,24px);line-height:1.4;max-width:34em}
@@ -57,11 +57,12 @@
     <li><h3>Vous êtes payé</h3><p>Par virement, sur facture, 30 jours après le paiement du client.</p></li>
   </ol></div></section>
 
-  <section class="sec" id="inscription"><div class="large inscrire"><div><h2>Devenir commercial</h2>
+  <section class="sec" id="inscription"><div class="large inscrire"><div><h2>Devenir commercial</h2><p style="margin-top:16px">Déjà inscrit ? <a href="/connexion">Ouvrir votre espace</a></p>
     <dl class="savoir"><div><dt>Je vends déjà autre chose</dt><dd>C’est l’idéal. Aucune exclusivité : vous l’ajoutez à votre carte, sauf produit concurrent.</dd></div><div><dt>Je dois m’y connaître en IA ?</dt><dd>Non. L’argumentaire tient en une page, et l’exemple parle tout seul.</dd></div><div><dt>Qui paie mes déplacements ?</dt><dd>Vous, comme tout indépendant. Beaucoup de patrons acceptent aussi un appel en visio.</dd></div></dl></div>
     <form id="f" novalidate>
       <div class="paire"><label class="champ"><span>Nom et prénom</span><input name="nom" autocomplete="name" maxlength="100" required></label><label class="champ"><span>SIRET</span><input name="siret" inputmode="numeric" maxlength="20" placeholder="14 chiffres" required></label></div>
       <div class="paire"><label class="champ"><span>Mail</span><input name="email" type="email" autocomplete="email" maxlength="160" required></label><label class="champ"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel" maxlength="40" required></label></div>
+      <label class="champ"><span>Mot de passe, 8 caractères au moins</span><input name="passe" type="password" autocomplete="new-password" maxlength="200" required></label>
       <label class="champ"><span>Votre région</span><input name="region" maxlength="80" placeholder="Nantes et la Loire-Atlantique"></label>
       <label class="champ"><span>Ce que vous vendez déjà, et à qui</span><input name="vend" maxlength="200" placeholder="Téléphonie d'entreprise, à des PME du bâtiment"></label>
       <label class="coche"><input type="checkbox" name="accord"><span>J’ai lu et j’accepte le <a href="/contrat-agent" target="_blank">contrat d’agent commercial</a>.</span></label>
@@ -70,8 +71,8 @@
     </form>
   </div></section>
   <div style="height:clamp(64px,8vw,130px)"></div>
-</main><footer class="bas"><a href="/">Accueil</a><a href="/exemple">Un exemple de plan</a><a href="https://toolsommelier.com/conseils/">Conseils</a><a href="/conditions">Conditions de vente</a><a href="/confidentialite">Confidentialité</a><a href="/mentions">Mentions légales</a><a href="mailto:contact@toolsommelier.com">contact@toolsommelier.com</a></footer>
-<script src="/site/lumiere.js?v=3b36339d"></script><script src="/site/commun.js?v=3b36339d"></script>
+</main><footer class="bas"><a href="/">Accueil</a><a href="/exemple">Un exemple de plan</a><a href="https://toolsommelier.com/conseils/">Conseils</a><a href="/conditions">Conditions de vente</a><a href="/connexion">Espace commercial</a><a href="/confidentialite">Confidentialité</a><a href="/mentions">Mentions légales</a><a href="mailto:contact@toolsommelier.com">contact@toolsommelier.com</a></footer>
+<script src="/site/lumiere.js?v=882cadfe"></script><script src="/site/commun.js?v=882cadfe"></script>
 <script>
 {
   eclairer();
@@ -81,8 +82,9 @@
   f.addEventListener("submit", async e => {
     e.preventDefault(); faute.hidden = true; const vide = $$("input[required]", f).find(i => !i.value.trim());
     if (vide) { faute.textContent = fr(`Il manque : ${vide.closest("label").querySelector("span").textContent.toLowerCase()}.`); faute.hidden = false; vide.focus(); return; }
+    if (f.passe.value.length < 8) { faute.textContent = "Choisissez un mot de passe d\u2019au moins 8 caractères."; faute.hidden = false; f.passe.focus(); return; }
     $("#go").disabled = true;
-    try { const r = await api("agents", { nom: f.nom.value, siret: f.siret.value, email: f.email.value, tel: f.tel.value, region: f.region.value, vend: f.vend.value, accord: f.accord.checked }); location.href = SERVEUR + r.espace; }
+    try { const r = await api("agents", { passe: await empreinte(f.email.value, f.passe.value), nom: f.nom.value, siret: f.siret.value, email: f.email.value, tel: f.tel.value, region: f.region.value, vend: f.vend.value, accord: f.accord.checked }); location.href = SERVEUR + r.espace; }
     catch (x) { faute.textContent = x.message; faute.hidden = false; $("#go").disabled = false; }
   });
 }
