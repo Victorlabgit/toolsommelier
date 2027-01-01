@@ -24,6 +24,56 @@ Jamais de test, d'avis, de client ou de chiffre inventé. Pas de décor de vin. 
 
 CONSEILS = [
 {
+"slug": "par-ou-commencer-avec-l-ia",
+"titre": "J'ai dix salariés : par où commencer avec l'IA ?",
+"seo": "Intégrer l'IA dans une PME : par où commencer",
+"description": "Une tâche, trois volontaires, un mois : la méthode pour essayer l'IA à dix salariés, ce que ça coûte avec le calcul, et quand ne rien changer.",
+"date": "2027-01-01",
+"lecture": 4,
+"teinte": "marque",
+"gagne": ("15 h", "écrire les mails aux clients, dix salariés, une demi-heure par jour chacun"),
+"bref": "<p>Commencez par une tâche, pas par un outil : celle qui revient chaque semaine et prend du temps à plusieurs personnes. Essayez-la un mois avec deux ou trois volontaires, mesurez le temps gagné, puis décidez.</p>",
+"corps": """
+<h2>Par quelle tâche commencer</h2>
+<p>Pendant une semaine, demandez à chacun de noter ce qui lui prend du temps et revient souvent. Dans cette liste, gardez la tâche qui coche trois cases :</p>
+<ul>
+<li>elle revient toutes les semaines ;</li>
+<li>elle occupe plusieurs personnes, ou une personne plusieurs heures ;</li>
+<li>une erreur se voit avant de coûter quelque chose : un brouillon de mail se relit avant l'envoi.</li>
+</ul>
+<p>Écrire des mails, faire le <a href="/conseils/compte-rendu-de-reunion-automatique">compte rendu d'une réunion</a> ou ne plus <a href="/conseils/ne-plus-recopier-les-devis">recopier les devis</a> sont de bons départs.</p>
+
+<h2>Essayer petit, en cinq étapes</h2>
+<ol>
+<li>Choisissez une seule tâche, et deux ou trois volontaires : ceux qui la font le plus.</li>
+<li>Avant tout outil, notez le temps qu'elle leur prend en une semaine.</li>
+<li>Écrivez la règle de décision avant de commencer : on garde si le temps baisse et que la qualité ne baisse pas.</li>
+<li>Essayez quatre semaines, avec un point de quinze minutes chaque vendredi : ce qui a marché, ce qui a raté.</li>
+<li>À la fin, vous élargissez, vous changez d'outil ou vous arrêtez. Les trois sont de bonnes réponses.</li>
+</ol>
+<p>Pendant l'essai, retirez des textes les noms et coordonnées des clients et des salariés : un prochain conseil dira ce qu'on peut confier à une IA.</p>
+
+<h2>Ce que ça coûte pour dix personnes</h2>
+<p>Regardez d'abord ce que vous payez déjà. Si vous avez Microsoft 365, {{outil:Microsoft Copilot|Copilot Chat}} est « inclus sans frais supplémentaires avec les abonnements Microsoft 365 éligibles ». Si vous avez {{outil:Google Workspace}}, l'assistant Gemini est compris dans Gmail dès la première offre. Nous avons lu ces deux pages officielles le 1er janvier 2027.</p>
+<p>Sinon, prenons dix salariés qui écrivent chacun des mails aux clients une demi-heure par jour : 25 heures par semaine en tout. Notre IA estime qu'un assistant comme ChatGPT peut en rendre 15, soit environ 30 200 € de travail par an. C'est une estimation : votre essai donnera le vrai chiffre.</p>
+<p>Sur sa page officielle, lue le 1er janvier 2027, {{outil:ChatGPT|ChatGPT Business}}, la version pour les entreprises, coûte 20 $ par personne et par mois en payant à l'année, 25 $ en payant au mois.</p>
+<table><thead><tr><th>Étape</th><th>Calcul</th><th>Coût</th></tr></thead><tbody>
+<tr><td>L'essai : 3 personnes, 1 mois, payé au mois</td><td>3 × 25 $</td><td>75 $</td></tr>
+<tr><td>Toute l'équipe pendant un an, payé au mois</td><td>10 × 25 $ × 12</td><td>3 000 $</td></tr>
+<tr><td>Toute l'équipe pendant un an, payé à l'année</td><td>10 × 20 $ × 12</td><td>2 400 $</td></tr></tbody></table>
+<p>Si votre essai confirme ne serait-ce que le tiers de ce gain, dix places coûtent bien moins que le temps rendu. Lequel choisir entre ChatGPT, Claude, Copilot et Mistral : ce sera le sujet d'un prochain conseil.</p>
+
+<h2>Quand ne rien changer</h2>
+<p>Si la tâche prend moins d'une heure par semaine à toute l'équipe, gardez vos habitudes : l'installation vous coûtera plus que le gain. Attendez aussi si personne ne fait la tâche deux fois de la même façon. Écrivez d'abord la bonne façon, sinon l'outil copiera le désordre.</p>
+<p>Et gardez une personne pour tout ce qui engage l'entreprise : un prix, un délai, une réponse à un client mécontent, une décision sur un salarié. L'IA écrit le brouillon, quelqu'un relit et signe.</p>
+""",
+"faq": [
+ ("Faut-il un informaticien ?", "Non. Un assistant comme ChatGPT s'utilise dans le navigateur ou sur le téléphone, comme une messagerie. Vous créez l'espace de l'entreprise, puis vous y invitez les volontaires."),
+ ("Un salarié utilise déjà ChatGPT de son côté : que faire ?", "Demandez-lui de vous montrer ce qu'il en fait : ce sera sans doute votre premier volontaire. Faites-le ensuite passer sur l'espace de l'entreprise, où, d'après la page officielle, les données ne servent pas par défaut à entraîner les modèles d'OpenAI."),
+ ("Et si l'essai ne donne rien ?", "Vous aurez payé un mois pour trois personnes, et vous saurez que cette tâche ne s'y prête pas. Passez à la deuxième de votre liste, ou arrêtez là : c'est aussi une réponse."),
+],
+},
+{
 "slug": "repondre-au-telephone-avec-une-ia",
 "titre": "Et si une IA répondait au téléphone à votre place ?",
 "seo": "Répondre au téléphone avec une IA : le guide pour PME",

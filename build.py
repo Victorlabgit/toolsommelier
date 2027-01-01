@@ -161,6 +161,9 @@ LINKS = {
     "Freshdesk":   {"url": "https://www.freshworks.com/freshdesk/", "aff": False},
     "Help Scout":  {"url": "https://www.helpscout.com", "aff": False},
     "Zoho Desk":   {"url": "https://www.zoho.com/desk/", "aff": False},
+    "ChatGPT":     {"url": "https://chatgpt.com/fr-FR/business/", "aff": False},
+    "Microsoft Copilot": {"url": "https://www.microsoft.com/fr-fr/microsoft-365-copilot/business", "aff": False},
+    "Google Workspace": {"url": "https://workspace.google.com/intl/fr/pricing.html", "aff": False},
 }
 
 CATALOG = Catalog(ARTICLES, LINKS)
