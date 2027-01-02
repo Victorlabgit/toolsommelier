@@ -24,6 +24,63 @@ Jamais de test, d'avis, de client ou de chiffre inventé. Pas de décor de vin. 
 
 CONSEILS = [
 {
+"slug": "relancer-les-factures-impayees",
+"titre": "Relancer les impayés me prend trois heures par semaine",
+"seo": "Relance facture impayée : passer à la relance automatique",
+"description": "Votre logiciel de factures peut relancer vos clients à dates fixes. Les réglages, le prix pour un cas réel, les pièges, et quand appeler soi-même.",
+"date": "2027-01-02",
+"lecture": 4,
+"teinte": "dubbing",
+"gagne": ("2 h", "relancer les factures impayées, trois heures par semaine"),
+"bref": "<p>Laissez votre logiciel de factures relancer à votre place : un rappel juste avant l'échéance, puis des e-mails à dates fixes tant que rien n'est payé. Gardez pour vous les appels, les clients en désaccord et la lettre de mise en demeure.</p>",
+"corps": """
+<h2>Ce que fait la relance automatique</h2>
+<p>Vous écrivez une fois vos messages et leur calendrier. Ensuite, chaque facture en retard reçoit le bon message au bon moment. {{outil:Pennylane}}, un logiciel de factures et de comptabilité, décrit ainsi le sien sur sa page d'aide :</p>
+<ul>
+<li>vous choisissez la date du premier e-mail, par exemple deux jours avant l'échéance, puis l'écart entre deux relances ;</li>
+<li>la facture est jointe à chaque e-mail ;</li>
+<li>les relances s'arrêtent dès que le paiement reçu est rattaché à la facture ;</li>
+<li>une étape peut attendre votre accord avant de partir : c'est l'option « Avec validation ».</li>
+</ul>
+<p>Votre logiciel actuel a peut-être déjà cette fonction : cherchez « relances » dans ses réglages avant de changer quoi que ce soit.</p>
+
+<h2>Un calendrier simple</h2>
+<table><thead><tr><th>Quand</th><th>Quoi</th><th>Ton</th></tr></thead><tbody>
+<tr><td>2 jours avant l'échéance</td><td>Un rappel, facture jointe</td><td>Aimable</td></tr>
+<tr><td>3 jours après</td><td>Première relance</td><td>Simple : « sauf erreur de notre part »</td></tr>
+<tr><td>15 jours après</td><td>Deuxième relance</td><td>Ferme, avec les pénalités prévues</td></tr>
+<tr><td>30 jours après</td><td>Un appel, par vous</td><td>Direct</td></tr></tbody></table>
+<p>Un assistant comme {{outil:ChatGPT}} ou {{outil:Microsoft Copilot|Copilot}} écrit ces trois messages en quelques minutes. Décrivez-lui le ton voulu, sans nom de client : il n'a pas besoin de vos données pour écrire un modèle.</p>
+
+<h2>Le prix pour un cas réel</h2>
+<p>Prenons une entreprise où une personne passe trois heures par semaine à relancer. Notre IA estime qu'un outil comme Pennylane peut en rendre deux, soit environ 4 000 € de travail par an. C'est une estimation : tout dépend du nombre de clients qui paient en retard.</p>
+<p>Sur la page officielle de Pennylane, lue le 2 janvier 2027, les relances automatiques commencent avec l'offre Essentiel pour les très petites entreprises : 49 € hors taxes par mois, pour deux utilisateurs et jusqu'à 2 400 factures par an, sans engagement. L'offre Basique, à 29 €, ne les comprend pas.</p>
+<table><thead><tr><th>Votre cas</th><th>Calcul</th><th>Coût par an, hors taxes</th></tr></thead><tbody>
+<tr><td>Vous passez à Pennylane Essentiel</td><td>49 € × 12</td><td>588 €</td></tr>
+<tr><td>Vous avez déjà Pennylane Basique</td><td>20 € de plus par mois × 12</td><td>240 €</td></tr></tbody></table>
+<p>Dans les deux cas, la dépense reste loin sous les 4 000 € estimés. La page annonce 15 jours d'essai gratuit : servez-vous-en pour compter vos vraies relances.</p>
+
+<h2>Trois vérifications avant d'activer</h2>
+<ol>
+<li>Chaque client a une adresse e-mail sur sa fiche, celle de sa comptabilité si possible. Sans adresse, rien ne part.</li>
+<li>Votre banque est reliée au logiciel, ou quelqu'un y note les paiements reçus. Sinon, un client qui a payé reçoit quand même la relance.</li>
+<li>Vos factures portent la date d'échéance et l'indemnité forfaitaire de 40 € pour frais de recouvrement. D'après <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F23211" rel="noopener">service-public.fr</a>, lu le 2 janvier 2027, le délai de paiement doit figurer sur la facture, et entre professionnels cette indemnité s'applique « à chaque facture qui n'a pas été payée dans les délais ».</li>
+</ol>
+<p>Un piège à connaître : chez Pennylane, un paiement partiel n'est pas déduit, et la relance réclame le montant total. Mettez alors la facture en pause et appelez.</p>
+
+<h2>Quand garder une personne</h2>
+<p>Un client conteste le travail, traverse une passe difficile ou vous a prévenu d'un retard : mettez sa facture en pause et prenez le téléphone. Une relance automatique en plein désaccord abîme la relation. Faites de même avec vos plus gros clients.</p>
+<p>Si rien ne bouge, la mise en demeure, la lettre qui exige officiellement le paiement, vient de vous : en recommandé avec accusé de réception, en termes clairs. Pour une somme jusqu'à 5 000 €, un commissaire de justice, l'ancien huissier, peut ensuite proposer à votre client une procédure simplifiée, qu'il est libre d'accepter. Les étapes sont décrites sur <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F38586" rel="noopener">service-public.fr</a>.</p>
+
+<h2>Quand ne rien changer</h2>
+<p>Vous envoyez dix factures par mois et vos clients paient à l'heure ? Un rappel dans votre agenda suffit. Et si vous changez de logiciel de factures cette année, attendez de l'avoir choisi : la relance automatique sera l'un de vos critères.</p>
+""",
+"faq": [
+ ("Mes clients vont-ils mal le prendre ?", "Pas si le ton reste courtois. Un rappel avant l'échéance ressemble à un service, pas à un reproche. Pour un client avec qui vous discutez d'un problème, mettez la relance en pause."),
+ ("Puis-je réclamer les 40 € dans la relance ?", "Entre professionnels, oui. D'après service-public.fr, cette indemnité s'applique à chaque facture payée en retard, et elle doit être prévue dans vos conditions générales de vente. Citez-la dans la deuxième relance, puis décidez de l'exiger ou non."),
+],
+},
+{
 "slug": "par-ou-commencer-avec-l-ia",
 "titre": "J'ai dix salariés : par où commencer avec l'IA ?",
 "seo": "Intégrer l'IA dans une PME : par où commencer",

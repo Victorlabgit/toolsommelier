@@ -164,6 +164,7 @@ LINKS = {
     "ChatGPT":     {"url": "https://chatgpt.com/fr-FR/business/", "aff": False},
     "Microsoft Copilot": {"url": "https://www.microsoft.com/fr-fr/microsoft-365-copilot/business", "aff": False},
     "Google Workspace": {"url": "https://workspace.google.com/intl/fr/pricing.html", "aff": False},
+    "Pennylane":   {"url": "https://www.pennylane.com/fr/tarifs/medium", "aff": False},
 }
 
 CATALOG = Catalog(ARTICLES, LINKS)

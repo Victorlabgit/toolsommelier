@@ -8,6 +8,7 @@
 - [Devenir commercial](https://toolsommelier.com/commerciaux)
 
 ## Conseils (en français)
+- [Relancer les impayés me prend trois heures par semaine](https://toolsommelier.com/conseils/relancer-les-factures-impayees): Votre logiciel de factures peut relancer vos clients à dates fixes. Les réglages, le prix pour un cas réel, les pièges, et quand appeler soi-même.
 - [J'ai dix salariés : par où commencer avec l'IA ?](https://toolsommelier.com/conseils/par-ou-commencer-avec-l-ia): Une tâche, trois volontaires, un mois : la méthode pour essayer l'IA à dix salariés, ce que ça coûte avec le calcul, et quand ne rien changer.
 - [Et si une IA répondait au téléphone à votre place ?](https://toolsommelier.com/conseils/repondre-au-telephone-avec-une-ia): Une IA peut décrocher, renseigner vos clients et prendre un rendez-vous. Ce qu'elle fait, son prix pour dix appels par jour, et quand garder une personne.
 - [Et si personne n'écrivait plus les comptes rendus ?](https://toolsommelier.com/conseils/compte-rendu-de-reunion-automatique): Fathom, tl;dv et Fireflies écrivent le compte rendu pendant la visio. Ce que chaque version gratuite comprend vraiment, et laquelle prendre à quelques-uns.
